@@ -1,0 +1,192 @@
+{
+  "config": {
+    "experiment": "e4b_probe_hint",
+    "model": "gemini-3.5-flash-lite",
+    "split": "dev",
+    "fps": 5,
+    "media_resolution": "high",
+    "prompt_version": "v2",
+    "type_hint_file": "eval/datasets/video_v1_type_hints.json",
+    "confidence_threshold": 0.5,
+    "concurrency": 1,
+    "inter_request_delay": 5,
+    "max_requests": 4,
+    "clip_ids": [
+      "20230222_일반도로진로변경위반_0000000013",
+      "20230222_적색신호시직진_0000000005"
+    ]
+  },
+  "model_name": "gemini-3.5-flash-lite",
+  "dataset_md5": "1a33ca41a192bdf65d7f4035acfbe476",
+  "type_hint_file": "eval/datasets/video_v1_type_hints.json",
+  "type_hint_md5": "3c5f88b0f8b2b6e5b7bdd1b3aaa422f6",
+  "is_partial": false,
+  "stop_reason": "",
+  "processed_clips": 2,
+  "total_target_clips": 2,
+  "total_api_calls": 2,
+  "actual_processing_order": [
+    "20230222_일반도로진로변경위반_0000000013",
+    "20230222_적색신호시직진_0000000005"
+  ],
+  "aggregated_metrics": {
+    "total_clips": 2,
+    "valid_clips_count": 2,
+    "error_clips_count": 0,
+    "error_clip_ids": [],
+    "tp_count": 0,
+    "tn_count": 0,
+    "fn_count": 1,
+    "fp_count": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "strict": {
+      "tp_count": 0,
+      "fn_count": 1,
+      "tn_count": 0,
+      "fp_count": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "iou_all_pos_avg": 0.0,
+    "iou_tp_avg": 0.0,
+    "iou_upper_bound_avg": 0.918918918918919,
+    "start_error_mean": 0.0,
+    "end_error_mean": 0.0,
+    "fpr_by_subtype": {
+      "same_scene": null,
+      "natural": null,
+      "other_category": 1.0
+    },
+    "f1_by_road_type": {
+      "일반도로": 0.0
+    },
+    "f1_by_subtype": {
+      "other_category": null,
+      "일반도로진로변경위반": 0.0
+    },
+    "total_requests": 2,
+    "total_retries": 0,
+    "total_http_requests": 2,
+    "status_code_counts": {
+      "200": 2
+    },
+    "deletion_failures_count": 0,
+    "prompt_tokens": 23794,
+    "candidates_tokens": 332,
+    "total_tokens": 24126,
+    "latency_p50": 20.638201594352722,
+    "latency_p95": 21.718250238895415,
+    "total_cost": null
+  },
+  "clips": [
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000013",
+      "selected_type": "lane_change",
+      "gt_type": "lane_change",
+      "gt_start": 3.6,
+      "gt_end": 10.8,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": false,
+      "latency": 21.838255643844604,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 16517,
+      "candidates_tokens": 67,
+      "total_tokens": 16584,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "FN",
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.918918918918919
+    },
+    {
+      "clip_id": "20230222_적색신호시직진_0000000005",
+      "selected_type": "center_line",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시직진",
+      "cached": false,
+      "latency": 19.43814754486084,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7277,
+      "candidates_tokens": 265,
+      "total_tokens": 7542,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:03.4",
+        "end_time": "00:04.8",
+        "confidence": 0.95,
+        "vehicle_box": [
+          597,
+          268,
+          820,
+          433
+        ],
+        "plate_boxes": [
+          [
+            725,
+            311,
+            753,
+            348
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "주행 중인 검은색 SUV 차량(BMW)이 황색 중앙선(실선)을 넘어 반대 차로 방면으로 침범하여 주행하고 있습니다. 차량의 궤적이 중앙선을 침범하여 지속적으로 이동하는 모습이 명확히 포착됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:03.4",
+          "end_time": "00:04.8",
+          "confidence": 0.95,
+          "vehicle_box": [
+            597,
+            268,
+            820,
+            433
+          ],
+          "plate_boxes": [
+            [
+              725,
+              311,
+              753,
+              348
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "주행 중인 검은색 SUV 차량(BMW)이 황색 중앙선(실선)을 넘어 반대 차로 방면으로 침범하여 주행하고 있습니다. 차량의 궤적이 중앙선을 침범하여 지속적으로 이동하는 모습이 명확히 포착됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    }
+  ]
+}

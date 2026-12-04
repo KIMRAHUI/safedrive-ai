@@ -1,0 +1,13 @@
+# E1b 찔러 보기: 3.8 Flash가 지금 응답하는지 2회 요청으로만 확인 (Claude 작성, 2026-10-08)
+# e1b_flash38_v2_high_hint_dev와 조건이 같아 캐시(2f7469694781)를 함께 쓴다. 성공한 클립은 본 실험에 그대로 쌓인다.
+experiment: e1b_flash38_try2
+model: gemini-3.8-flash
+split: dev
+fps: 5
+media_resolution: high
+prompt_version: v2
+type_hint_file: eval/datasets/video_v1_type_hints.json
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 13
+max_requests: 2

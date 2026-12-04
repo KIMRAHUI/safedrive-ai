@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  backend-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install uv
+        run: curl -sSf https://astral.sh/uv/install.sh | sh
+
+      - name: Sync dependencies
+        run: |
+          cd backend
+          $HOME/.local/bin/uv sync --extra dev
+
+      - name: Ruff check (정리 중, 비차단)
+        continue-on-error: true
+        run: |
+          cd backend
+          $HOME/.local/bin/uv run ruff check .
+
+      - name: Mypy check (정리 중, 비차단)
+        continue-on-error: true
+        run: |
+          cd backend
+          $HOME/.local/bin/uv run mypy app
+
+      - name: Pytest
+        run: |
+          cd backend
+          $HOME/.local/bin/uv run pytest -q -m "not integration"
+
+  frontend-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: |
+          cd frontend
+          npm ci
+
+      - name: Lint (정리 중, 비차단)
+        continue-on-error: true
+        run: |
+          cd frontend
+          npm run lint
+
+      - name: Unit test (Vitest)
+        run: |
+          cd frontend
+          npm test
+
+      - name: Build
+        run: |
+          cd frontend
+          npm run build

@@ -1,0 +1,3718 @@
+{
+  "config": {
+    "experiment": "e4_lite31_v2_high_dev",
+    "model": "gemini-3.1-flash-lite",
+    "split": "dev",
+    "fps": 5,
+    "media_resolution": "high",
+    "prompt_version": "v2",
+    "confidence_threshold": 0.5,
+    "concurrency": 1,
+    "inter_request_delay": 5,
+    "max_requests": 90
+  },
+  "model_name": "gemini-3.1-flash-lite",
+  "dataset_md5": "1a33ca41a192bdf65d7f4035acfbe476",
+  "is_partial": false,
+  "stop_reason": "",
+  "processed_clips": 56,
+  "total_target_clips": 56,
+  "total_api_calls": 11,
+  "actual_processing_order": [
+    "20230222_중앙선주황색실선위반_0000000012",
+    "20230222_중앙선주황색실선위반_0000000013",
+    "20230222_중앙선주황색실선위반_0000000014",
+    "20230222_중앙선주황색실선위반_0000000016",
+    "20230222_중앙선주황색실선위반_0000000018",
+    "20230222_중앙선주황색실선위반_0000000019",
+    "20230222_중앙선주황색이중실선위반_0000000013",
+    "20230222_중앙선주황색이중실선위반_0000000015",
+    "20230222_중앙선주황색이중실선위반_0000000017",
+    "20230222_중앙선주황색이중실선위반_0000000018",
+    "20230222_중앙선주황색이중실선위반_0000000019",
+    "20230222_중앙선주황색이중실선위반_0000000020",
+    "20230222_일반도로진로변경위반_0000000013",
+    "20230222_일반도로진로변경위반_0000000014",
+    "20230222_일반도로진로변경위반_0000000016",
+    "20230222_일반도로진로변경위반_0000000017",
+    "20230222_일반도로진로변경위반_0000000018",
+    "20230222_일반도로진로변경위반_0000000019",
+    "20230222_터널내진로변경위반_0000000008",
+    "20230222_터널내진로변경위반_0000000010",
+    "20230222_터널내진로변경위반_0000000011",
+    "20230222_터널내진로변경위반_0000000013",
+    "20230222_터널내진로변경위반_0000000014",
+    "20230222_터널내진로변경위반_0000000016",
+    "20230222_터널내진로변경위반_0000000017",
+    "20230222_터널내진로변경위반_0000000019",
+    "20230222_터널내진로변경위반_0000000020",
+    "20230222_일반도로진로변경위반_0000000013__neg",
+    "20230222_일반도로진로변경위반_0000000014__neg",
+    "20230222_일반도로진로변경위반_0000000016__neg",
+    "20230222_일반도로진로변경위반_0000000017__neg",
+    "20230222_일반도로진로변경위반_0000000018__neg",
+    "20230222_일반도로진로변경위반_0000000019__neg",
+    "20230222_적색신호시좌회전_0000000003",
+    "20230222_적색신호시좌회전_0000000005",
+    "20230222_적색신호시좌회전_0000000006",
+    "20230222_적색신호시좌회전_0000000007",
+    "20230222_적색신호시좌회전_0000000009",
+    "20230222_적색신호시좌회전_0000000010",
+    "20230222_적색신호시직진_0000000003",
+    "20230222_적색신호시직진_0000000005",
+    "20230222_적색신호시직진_0000000006",
+    "20230222_적색신호시직진_0000000007",
+    "20230222_적색신호시직진_0000000008",
+    "20230222_적색신호시직진_0000000009",
+    "20230222_좌회전신호시직진_0000000001",
+    "20230222_좌회전신호시직진_0000000003",
+    "20230222_좌회전신호시직진_0000000006",
+    "20230222_좌회전신호시직진_0000000008",
+    "20230222_좌회전신호시직진_0000000009",
+    "20230222_좌회전신호시직진_0000000010",
+    "20230222_중앙선주황색이중실선위반_0000000013__neg",
+    "20230222_중앙선주황색이중실선위반_0000000017__neg",
+    "20230222_중앙선주황색이중실선위반_0000000018__neg",
+    "20230222_중앙선주황색이중실선위반_0000000019__neg",
+    "20230222_중앙선주황색이중실선위반_0000000020__neg"
+  ],
+  "aggregated_metrics": {
+    "total_clips": 56,
+    "valid_clips_count": 56,
+    "error_clips_count": 0,
+    "error_clip_ids": [],
+    "tp_count": 17,
+    "tn_count": 6,
+    "fn_count": 10,
+    "fp_count": 30,
+    "precision": 0.3617021276595745,
+    "recall": 0.6296296296296297,
+    "f1": 0.4594594594594595,
+    "strict": {
+      "tp_count": 13,
+      "fn_count": 14,
+      "tn_count": 6,
+      "fp_count": 34,
+      "precision": 0.2765957446808511,
+      "recall": 0.48148148148148145,
+      "f1": 0.35135135135135137
+    },
+    "iou_all_pos_avg": 0.36671523905151865,
+    "iou_tp_avg": 0.5514469121412034,
+    "iou_upper_bound_avg": 0.9505543127560657,
+    "start_error_mean": -0.8470588235294118,
+    "end_error_mean": -1.964705882352941,
+    "fpr_by_subtype": {
+      "same_scene": 0.6363636363636364,
+      "natural": null,
+      "other_category": 0.8888888888888888
+    },
+    "f1_by_road_type": {
+      "일반도로": 0.3157894736842105,
+      "터널": 0.9411764705882353
+    },
+    "f1_by_subtype": {
+      "other_category": null,
+      "same_scene": null,
+      "일반도로진로변경위반": 0.125,
+      "중앙선주황색실선위반": 0.7272727272727272,
+      "중앙선주황색이중실선위반": 0.5714285714285715,
+      "터널내진로변경위반": 0.9411764705882353
+    },
+    "total_requests": 11,
+    "total_retries": 0,
+    "total_http_requests": 11,
+    "status_code_counts": {
+      "200": 11
+    },
+    "deletion_failures_count": 0,
+    "prompt_tokens": 512650,
+    "candidates_tokens": 12514,
+    "total_tokens": 525164,
+    "latency_p50": 24.171112298965454,
+    "latency_p95": 47.41187626123428,
+    "total_cost": null
+  },
+  "clips": [
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000012",
+      "gt_type": "center_line",
+      "gt_start": 0.6,
+      "gt_end": 2.2,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 21.566093683242798,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 5955,
+      "candidates_tokens": 236,
+      "total_tokens": 6191,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          388,
+          508,
+          778,
+          642
+        ],
+        "plate_boxes": [],
+        "lane_marking": "yellow_center",
+        "rationale": "배달 오토바이가 황색 중앙선을 침범하여 반대 차선을 따라 주행하고 있습니다. 영상 시작부터 끝까지 중앙선 위에 위치하거나 반대편 차로를 점유하며 주행하는 모습이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            388,
+            508,
+            778,
+            642
+          ],
+          "plate_boxes": [],
+          "lane_marking": "yellow_center",
+          "rationale": "배달 오토바이가 황색 중앙선을 침범하여 반대 차선을 따라 주행하고 있습니다. 영상 시작부터 끝까지 중앙선 위에 위치하거나 반대편 차로를 점유하며 주행하는 모습이 확인됩니다."
+        }
+      ],
+      "box_iou": 0.47579821069691336,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.4705882352941177,
+      "start_error": -0.6,
+      "end_error": 1.1999999999999997,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.625
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000013",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 9.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 22.0347740650177,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 12555,
+      "candidates_tokens": 270,
+      "total_tokens": 12825,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          500,
+          370,
+          760,
+          570
+        ],
+        "plate_boxes": [
+          [
+            614,
+            465,
+            648,
+            512
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "블랙박스 차량 우측에서 주행하던 검은색 SUV 차량이 진로 변경이 금지된 백색 실선 구간에서 차선을 변경하여 주행 경로에 진입하였습니다. 차량은 백색 실선을 완전히 가로질러 들어오며 위반 행위를 완료하였습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            500,
+            370,
+            760,
+            570
+          ],
+          "plate_boxes": [
+            [
+              614,
+              465,
+              648,
+              512
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "블랙박스 차량 우측에서 주행하던 검은색 SUV 차량이 진로 변경이 금지된 백색 실선 구간에서 차선을 변경하여 주행 경로에 진입하였습니다. 차량은 백색 실선을 완전히 가로질러 들어오며 위반 행위를 완료하였습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FN_FP",
+      "decision": "FN_FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": true,
+      "iou": 0.37777777777777777,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000014",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 12.2,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 20.796756744384766,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 19155,
+      "candidates_tokens": 250,
+      "total_tokens": 19405,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:02.4",
+        "confidence": 0.9,
+        "vehicle_box": [
+          542,
+          545,
+          687,
+          780
+        ],
+        "plate_boxes": [
+          [
+            641,
+            626,
+            672,
+            684
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "흰색 승용차(아반떼 모델)가 도로 중앙의 황색 실선 중앙선을 가로질러 반대편 차로로 좌회전하여 진입하고 있습니다. 황색 실선을 완전히 넘어가는 궤적이 명확히 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:02.4",
+          "confidence": 0.9,
+          "vehicle_box": [
+            542,
+            545,
+            687,
+            780
+          ],
+          "plate_boxes": [
+            [
+              641,
+              626,
+              672,
+              684
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "흰색 승용차(아반떼 모델)가 도로 중앙의 황색 실선 중앙선을 가로질러 반대편 차로로 좌회전하여 진입하고 있습니다. 황색 실선을 완전히 넘어가는 궤적이 명확히 확인됩니다."
+        }
+      ],
+      "box_iou": 0.6097101200389062,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.19672131147540983,
+      "start_error": 0.0,
+      "end_error": -9.799999999999999,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.9836065573770493
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000016",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 11.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 19.03589129447937,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 15195,
+      "candidates_tokens": 248,
+      "total_tokens": 15443,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:02.8",
+        "confidence": 0.95,
+        "vehicle_box": [
+          648,
+          0,
+          796,
+          171
+        ],
+        "plate_boxes": [
+          [
+            745,
+            12,
+            785,
+            96
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 주행 중 황색 중앙선을 침범하여 앞서가는 트럭을 추월하고 있습니다. 영상 시작 시점부터 중앙선을 물고 주행하다가 00:02.8경에 완전히 원래 차선으로 복귀하였습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:02.8",
+          "confidence": 0.95,
+          "vehicle_box": [
+            648,
+            0,
+            796,
+            171
+          ],
+          "plate_boxes": [
+            [
+              745,
+              12,
+              785,
+              96
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 주행 중 황색 중앙선을 침범하여 앞서가는 트럭을 추월하고 있습니다. 영상 시작 시점부터 중앙선을 물고 주행하다가 00:02.8경에 완전히 원래 차선으로 복귀하였습니다."
+        }
+      ],
+      "box_iou": 0.5427677704670477,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.2545454545454545,
+      "start_error": 0.0,
+      "end_error": -8.2,
+      "pred_type": "center_line",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000018",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 9.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 17.46754765510559,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 12555,
+      "candidates_tokens": 61,
+      "total_tokens": 12616,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "FN",
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000019",
+      "gt_type": "center_line",
+      "gt_start": 0.4,
+      "gt_end": 7.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 18.644723415374756,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 9915,
+      "candidates_tokens": 262,
+      "total_tokens": 10177,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.9,
+        "vehicle_box": [
+          572,
+          424,
+          805,
+          613
+        ],
+        "plate_boxes": [
+          [
+            752,
+            498,
+            793,
+            581
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "앞서가는 은색 현대 쏘나타 차량이 중앙선(황색 실선)을 밟은 상태로 주행하고 있습니다. 해당 차량은 영상 시작 시점부터 중앙선 위에 걸쳐 주행하며, 00:03.4 부근까지 중앙선을 완전히 벗어나지 않은 채 이동하고 있습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.9,
+          "vehicle_box": [
+            572,
+            424,
+            805,
+            613
+          ],
+          "plate_boxes": [
+            [
+              752,
+              498,
+              793,
+              581
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "앞서가는 은색 현대 쏘나타 차량이 중앙선(황색 실선)을 밟은 상태로 주행하고 있습니다. 해당 차량은 영상 시작 시점부터 중앙선 위에 걸쳐 주행하며, 00:03.4 부근까지 중앙선을 완전히 벗어나지 않은 채 이동하고 있습니다."
+        }
+      ],
+      "box_iou": 0.8984248040926855,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.42857142857142855,
+      "start_error": -0.4,
+      "end_error": -3.6,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.9428571428571428
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000013",
+      "gt_type": "center_line",
+      "gt_start": 3.0,
+      "gt_end": 6.8,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": true,
+      "latency": 19.648453950881958,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16515,
+      "candidates_tokens": 284,
+      "total_tokens": 16799,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.0",
+        "confidence": 0.9,
+        "vehicle_box": [
+          684,
+          551,
+          778,
+          642
+        ],
+        "plate_boxes": [
+          [
+            763,
+            583,
+            775,
+            614
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 반대 방향 차로에서 주행하다가 황색 중앙선을 침범하여 차선 내로 복귀하였습니다. 중앙선이 명확히 보이는 상황에서 반대 차로로 주행한 점이 교통법규 위반으로 판단됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.0",
+          "confidence": 0.9,
+          "vehicle_box": [
+            684,
+            551,
+            778,
+            642
+          ],
+          "plate_boxes": [
+            [
+              763,
+              583,
+              775,
+              614
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 반대 방향 차로에서 주행하다가 황색 중앙선을 침범하여 차선 내로 복귀하였습니다. 중앙선이 명확히 보이는 상황에서 반대 차로로 주행한 점이 교통법규 위반으로 판단됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FN_FP",
+      "decision": "FN_FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.95
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000015",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 11.4,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": true,
+      "latency": 23.01598072052002,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16515,
+      "candidates_tokens": 281,
+      "total_tokens": 16796,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:11.8",
+        "confidence": 0.95,
+        "vehicle_box": [
+          200,
+          150,
+          350,
+          850
+        ],
+        "plate_boxes": [
+          [
+            310,
+            200,
+            340,
+            260
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "검은색 제네시스 차량이 중앙선(황색 실선)을 침범하여 차선 반대편으로 불법 유턴을 시도하고 있습니다. 해당 차량은 영상 시작부터 종료 시점까지 중앙선 위에 위치하며 회전 기동을 지속하여 명백한 중앙선 침범 위반 사례에 해당합니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:11.8",
+          "confidence": 0.95,
+          "vehicle_box": [
+            200,
+            150,
+            350,
+            850
+          ],
+          "plate_boxes": [
+            [
+              310,
+              200,
+              340,
+              260
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "검은색 제네시스 차량이 중앙선(황색 실선)을 침범하여 차선 반대편으로 불법 유턴을 시도하고 있습니다. 해당 차량은 영상 시작부터 종료 시점까지 중앙선 위에 위치하며 회전 기동을 지속하여 명백한 중앙선 침범 위반 사례에 해당합니다."
+        }
+      ],
+      "box_iou": 0.9273113311307748,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.9661016949152542,
+      "start_error": 0.0,
+      "end_error": 0.40000000000000036,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.9649122807017544
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000017",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 4.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": true,
+      "latency": 40.098581075668335,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16515,
+      "candidates_tokens": 267,
+      "total_tokens": 16782,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          723,
+          485,
+          834,
+          561
+        ],
+        "plate_boxes": [
+          [
+            800,
+            498,
+            816,
+            533
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 교차로 인근에서 황색 중앙선을 가로질러 우측 차로에서 좌측 차로로 진입하고 있습니다. 중앙선을 명확히 밟고 이동하는 모습이 확인되며 이는 중앙선 침범에 해당합니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            723,
+            485,
+            834,
+            561
+          ],
+          "plate_boxes": [
+            [
+              800,
+              498,
+              816,
+              533
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 교차로 인근에서 황색 중앙선을 가로질러 우측 차로에서 좌측 차로로 진입하고 있습니다. 중앙선을 명확히 밟고 이동하는 모습이 확인되며 이는 중앙선 침범에 해당합니다."
+        }
+      ],
+      "box_iou": 0.8020028070978222,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.85,
+      "start_error": 0.0,
+      "end_error": -0.6000000000000001,
+      "pred_type": "center_line",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000018",
+      "gt_type": "center_line",
+      "gt_start": 6.8,
+      "gt_end": 12.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": true,
+      "latency": 22.338841915130615,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16635,
+      "candidates_tokens": 244,
+      "total_tokens": 16879,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:09.6",
+        "confidence": 0.9,
+        "vehicle_box": [
+          680,
+          35,
+          760,
+          140
+        ],
+        "plate_boxes": [],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량(후방 카메라 영상 속 전방 차량)은 황색 중앙선 실선 구간에서 중앙선을 완전히 넘어 주행하고 있습니다. 중앙선 위를 따라 주행하며 반대 방향 차로를 침범한 상태가 영상 시작부터 끝까지 지속되고 있습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:09.6",
+          "confidence": 0.9,
+          "vehicle_box": [
+            680,
+            35,
+            760,
+            140
+          ],
+          "plate_boxes": [],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량(후방 카메라 영상 속 전방 차량)은 황색 중앙선 실선 구간에서 중앙선을 완전히 넘어 주행하고 있습니다. 중앙선 위를 따라 주행하며 반대 방향 차로를 침범한 상태가 영상 시작부터 끝까지 지속되고 있습니다."
+        }
+      ],
+      "box_iou": 0.0,
+      "decision_strict": "FN_FP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.2333333333333333,
+      "start_error": -6.8,
+      "end_error": -2.4000000000000004,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.9615384615384615
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000019",
+      "gt_type": "center_line",
+      "gt_start": 1.0,
+      "gt_end": 6.8,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": true,
+      "latency": 46.362353563308716,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16251,
+      "candidates_tokens": 238,
+      "total_tokens": 16489,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          434,
+          521,
+          513,
+          576
+        ],
+        "plate_boxes": [],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 황색 중앙선이 그어진 교차로 구간에서 차선을 가로질러 반대편 도로로 좌회전하여 진입하였습니다. 중앙선을 명확히 침범하는 궤적을 보이며 교차로를 완전히 통과할 때까지 중앙선 침범 상태를 유지했습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            434,
+            521,
+            513,
+            576
+          ],
+          "plate_boxes": [],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 황색 중앙선이 그어진 교차로 구간에서 차선을 가로질러 반대편 도로로 좌회전하여 진입하였습니다. 중앙선을 명확히 침범하는 궤적을 보이며 교차로를 완전히 통과할 때까지 중앙선 침범 상태를 유지했습니다."
+        }
+      ],
+      "box_iou": 0.37820023014959797,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.35294117647058826,
+      "start_error": -1.0,
+      "end_error": -3.4,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.9666666666666667
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000020",
+      "gt_type": "center_line",
+      "gt_start": 0.6,
+      "gt_end": 10.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": true,
+      "latency": 35.76163125038147,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16515,
+      "candidates_tokens": 259,
+      "total_tokens": 16774,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:02.8",
+        "end_time": "00:04.2",
+        "confidence": 0.9,
+        "vehicle_box": [
+          629,
+          874,
+          856,
+          997
+        ],
+        "plate_boxes": [
+          [
+            794,
+            911,
+            829,
+            966
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 검은색 차량이 주행 중 차선 변경이 금지된 백색 실선을 가로질러 주행 차로를 변경하였습니다. 차체가 완전히 선을 넘어가며 뒷차로로 완전히 진입하는 모습이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:02.8",
+          "end_time": "00:04.2",
+          "confidence": 0.9,
+          "vehicle_box": [
+            629,
+            874,
+            856,
+            997
+          ],
+          "plate_boxes": [
+            [
+              794,
+              911,
+              829,
+              966
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 검은색 차량이 주행 중 차선 변경이 금지된 백색 실선을 가로질러 주행 차로를 변경하였습니다. 차체가 완전히 선을 넘어가며 뒷차로로 완전히 진입하는 모습이 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FN_FP",
+      "decision": "FN_FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": true,
+      "iou": 0.14893617021276598,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.9574468085106382
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000013",
+      "gt_type": "lane_change",
+      "gt_start": 3.6,
+      "gt_end": 10.8,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 49.04684805870056,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16515,
+      "candidates_tokens": 266,
+      "total_tokens": 16781,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:03.2",
+        "confidence": 0.9,
+        "vehicle_box": [
+          300,
+          450,
+          450,
+          550
+        ],
+        "plate_boxes": [
+          [
+            380,
+            485,
+            410,
+            515
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "The vehicle in the center of the lane is moving from the right lane to the left lane in a tunnel section. It straddles the white solid line, which prohibits lane changes, throughout the beginning of the video and eventually completes its transition into the left lane."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:03.2",
+          "confidence": 0.9,
+          "vehicle_box": [
+            300,
+            450,
+            450,
+            550
+          ],
+          "plate_boxes": [
+            [
+              380,
+              485,
+              410,
+              515
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "The vehicle in the center of the lane is moving from the right lane to the left lane in a tunnel section. It straddles the white solid line, which prohibits lane changes, throughout the beginning of the video and eventually completes its transition into the left lane."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FN_FP",
+      "decision": "FN_FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.918918918918919
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000014",
+      "gt_type": "lane_change",
+      "gt_start": 3.2,
+      "gt_end": 10.6,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 28.097127199172974,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16515,
+      "candidates_tokens": 256,
+      "total_tokens": 16771,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:01.8",
+        "confidence": 0.9,
+        "vehicle_box": [
+          470,
+          273,
+          642,
+          397
+        ],
+        "plate_boxes": [
+          [
+            576,
+            299,
+            607,
+            325
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "전방의 흰색 SUV 차량이 차로 변경이 금지된 백색 실선 구간에서 왼쪽 차로에서 오른쪽 차로로 진입하고 있습니다. 영상 시작 시점부터 이미 실선 위에 걸쳐 주행하며 우측 차로로 완전히 이동하였습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:01.8",
+          "confidence": 0.9,
+          "vehicle_box": [
+            470,
+            273,
+            642,
+            397
+          ],
+          "plate_boxes": [
+            [
+              576,
+              299,
+              607,
+              325
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "전방의 흰색 SUV 차량이 차로 변경이 금지된 백색 실선 구간에서 왼쪽 차로에서 오른쪽 차로로 진입하고 있습니다. 영상 시작 시점부터 이미 실선 위에 걸쳐 주행하며 우측 차로로 완전히 이동하였습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FN_FP",
+      "decision": "FN_FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.9249999999999999
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000016",
+      "gt_type": "lane_change",
+      "gt_start": 5.0,
+      "gt_end": 9.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 37.14608979225159,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16515,
+      "candidates_tokens": 288,
+      "total_tokens": 16803,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:09.6",
+        "confidence": 0.9,
+        "vehicle_box": [
+          438,
+          642,
+          638,
+          896
+        ],
+        "plate_boxes": [
+          [
+            576,
+            746,
+            613,
+            838
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "우측 차로에서 주행하던 검은색 승용차(번호판 확인됨)가 진로변경이 금지된 백색 실선 구간에서 지속적으로 좌측으로 차로를 변경하였습니다. 00:00.0부터 이미 선을 물고 주행하기 시작하여 00:09.6경 완전히 차로를 변경하였습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:09.6",
+          "confidence": 0.9,
+          "vehicle_box": [
+            438,
+            642,
+            638,
+            896
+          ],
+          "plate_boxes": [
+            [
+              576,
+              746,
+              613,
+              838
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "우측 차로에서 주행하던 검은색 승용차(번호판 확인됨)가 진로변경이 금지된 백색 실선 구간에서 지속적으로 좌측으로 차로를 변경하였습니다. 00:00.0부터 이미 선을 물고 주행하기 시작하여 00:09.6경 완전히 차로를 변경하였습니다."
+        }
+      ],
+      "box_iou": 0.06268563631610673,
+      "decision_strict": "FN_FP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.4166666666666667,
+      "start_error": -5.0,
+      "end_error": 0.5999999999999996,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000017",
+      "gt_type": "lane_change",
+      "gt_start": 0.0,
+      "gt_end": 4.6,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 46.07817077636719,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 10179,
+      "candidates_tokens": 75,
+      "total_tokens": 10254,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "FN",
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.9199999999999999
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000018",
+      "gt_type": "lane_change",
+      "gt_start": 7.6,
+      "gt_end": 11.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 24.938568592071533,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16515,
+      "candidates_tokens": 271,
+      "total_tokens": 16786,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.9,
+        "vehicle_box": [
+          356,
+          138,
+          518,
+          263
+        ],
+        "plate_boxes": [
+          [
+            475,
+            167,
+            500,
+            237
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 좌측에 위치한 황색 이중 실선 중앙선을 넘어 주행하고 있습니다. 영상 시작 시점부터 이미 중앙선을 침범한 상태였으며, 이후 차선을 따라 진행하며 중앙선 침범 상태를 지속하고 있습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.9,
+          "vehicle_box": [
+            356,
+            138,
+            518,
+            263
+          ],
+          "plate_boxes": [
+            [
+              475,
+              167,
+              500,
+              237
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 좌측에 위치한 황색 이중 실선 중앙선을 넘어 주행하고 있습니다. 영상 시작 시점부터 이미 중앙선을 침범한 상태였으며, 이후 차선을 따라 진행하며 중앙선 침범 상태를 지속하고 있습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FN_FP",
+      "decision": "FN_FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.8823529411764705
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000019",
+      "gt_type": "lane_change",
+      "gt_start": 4.0,
+      "gt_end": 8.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 50.38096761703491,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 12555,
+      "candidates_tokens": 213,
+      "total_tokens": 12768,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:03.2",
+        "confidence": 0.95,
+        "vehicle_box": [
+          520,
+          287,
+          630,
+          389
+        ],
+        "plate_boxes": [],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 터널 진입 전 백색 실선 구간에서 차선을 변경하며 진행하고 있습니다. 실선 위를 주행하며 차로를 가로지르는 모습이 명확하게 포착되었습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:03.2",
+          "confidence": 0.95,
+          "vehicle_box": [
+            520,
+            287,
+            630,
+            389
+          ],
+          "plate_boxes": [],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 터널 진입 전 백색 실선 구간에서 차선을 변경하며 진행하고 있습니다. 실선 위를 주행하며 차로를 가로지르는 모습이 명확하게 포착되었습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FN_FP",
+      "decision": "FN_FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000008",
+      "gt_type": "lane_change",
+      "gt_start": 0.4,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 30.364170789718628,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4575,
+      "candidates_tokens": 263,
+      "total_tokens": 4838,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:01.0",
+        "confidence": 0.95,
+        "vehicle_box": [
+          254,
+          155,
+          408,
+          323
+        ],
+        "plate_boxes": [
+          [
+            356,
+            180,
+            376,
+            234
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "좌측 차로에서 주행하던 차량이 진로변경 제한선인 백색 실선을 넘어 우측 차로로 진입하였습니다. 영상 시작 시점부터 실선을 밟고 주행하다가 00:01.0 경 완전히 차로를 변경하였습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:01.0",
+          "confidence": 0.95,
+          "vehicle_box": [
+            254,
+            155,
+            408,
+            323
+          ],
+          "plate_boxes": [
+            [
+              356,
+              180,
+              376,
+              234
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "좌측 차로에서 주행하던 차량이 진로변경 제한선인 백색 실선을 넘어 우측 차로로 진입하였습니다. 영상 시작 시점부터 실선을 밟고 주행하다가 00:01.0 경 완전히 차로를 변경하였습니다."
+        }
+      ],
+      "box_iou": 0.0,
+      "decision_strict": "FN_FP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.19999999999999998,
+      "start_error": -0.4,
+      "end_error": -2.0,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.8666666666666667
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000010",
+      "gt_type": "lane_change",
+      "gt_start": 0.2,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 21.379099130630493,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4635,
+      "candidates_tokens": 259,
+      "total_tokens": 4894,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:02.8",
+        "confidence": 0.95,
+        "vehicle_box": [
+          626,
+          452,
+          747,
+          537
+        ],
+        "plate_boxes": [
+          [
+            706,
+            477,
+            725,
+            513
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 터널 내 백색 실선 구간에서 차선을 따라 주행하지 않고, 영상 시작부터 종료 시점까지 지속적으로 차선을 밟으며 앞선 차량의 측면으로 진입했습니다. 이는 차선 변경이 금지된 구간에서 발생한 진로변경 위반 사례입니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:02.8",
+          "confidence": 0.95,
+          "vehicle_box": [
+            626,
+            452,
+            747,
+            537
+          ],
+          "plate_boxes": [
+            [
+              706,
+              477,
+              725,
+              513
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 터널 내 백색 실선 구간에서 차선을 따라 주행하지 않고, 영상 시작부터 종료 시점까지 지속적으로 차선을 밟으며 앞선 차량의 측면으로 진입했습니다. 이는 차선 변경이 금지된 구간에서 발생한 진로변경 위반 사례입니다."
+        }
+      ],
+      "box_iou": 0.8119279460631861,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.8666666666666666,
+      "start_error": -0.2,
+      "end_error": -0.20000000000000018,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.9333333333333332
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000011",
+      "gt_type": "lane_change",
+      "gt_start": 0.0,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 23.67693066596985,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4635,
+      "candidates_tokens": 270,
+      "total_tokens": 4905,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:02.8",
+        "confidence": 0.9,
+        "vehicle_box": [
+          570,
+          430,
+          645,
+          495
+        ],
+        "plate_boxes": [
+          [
+            615,
+            455,
+            635,
+            485
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "전방의 흰색 승용차가 터널 내 진로변경 제한선(백색 실선)을 밟으며 주행하고 있습니다. 차량이 선을 가로질러 차선을 유지하지 않고 지속적으로 차선 위를 점유하고 있어 진로변경 위반으로 판단됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:02.8",
+          "confidence": 0.9,
+          "vehicle_box": [
+            570,
+            430,
+            645,
+            495
+          ],
+          "plate_boxes": [
+            [
+              615,
+              455,
+              635,
+              485
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "전방의 흰색 승용차가 터널 내 진로변경 제한선(백색 실선)을 밟으며 주행하고 있습니다. 차량이 선을 가로질러 차선을 유지하지 않고 지속적으로 차선 위를 점유하고 있어 진로변경 위반으로 판단됩니다."
+        }
+      ],
+      "box_iou": 0.7192824574034075,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.9333333333333332,
+      "start_error": 0.0,
+      "end_error": -0.20000000000000018,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000013",
+      "gt_type": "lane_change",
+      "gt_start": 0.0,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 46.86688566207886,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4635,
+      "candidates_tokens": 271,
+      "total_tokens": 4906,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:01.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          405,
+          546,
+          597,
+          702
+        ],
+        "plate_boxes": [
+          [
+            476,
+            621,
+            492,
+            655
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 터널 진입 직후부터 백색 실선 차선 변경 제한 구역 내에서 차선을 밟고 주행하며 옆 차로로 이동하고 있습니다. 터널 내 실선 구간에서의 진로 변경 행위로 명확한 교통법규 위반입니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:01.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            405,
+            546,
+            597,
+            702
+          ],
+          "plate_boxes": [
+            [
+              476,
+              621,
+              492,
+              655
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 터널 진입 직후부터 백색 실선 차선 변경 제한 구역 내에서 차선을 밟고 주행하며 옆 차로로 이동하고 있습니다. 터널 내 실선 구간에서의 진로 변경 행위로 명확한 교통법규 위반입니다."
+        }
+      ],
+      "box_iou": 0.9277567843810404,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.4666666666666666,
+      "start_error": 0.0,
+      "end_error": -1.6,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000014",
+      "gt_type": "lane_change",
+      "gt_start": 0.0,
+      "gt_end": 2.6,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 20.110524892807007,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4635,
+      "candidates_tokens": 265,
+      "total_tokens": 4900,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:01.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          268,
+          642,
+          379,
+          747
+        ],
+        "plate_boxes": [
+          [
+            356,
+            690,
+            372,
+            725
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 터널 내 백색 실선 구간에서 차로 변경을 시도하였습니다. 00:00.0부터 00:01.4 구간 동안 실선을 가로질러 옆 차로로 완전히 진입하는 모습이 확인되었습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:01.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            268,
+            642,
+            379,
+            747
+          ],
+          "plate_boxes": [
+            [
+              356,
+              690,
+              372,
+              725
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 터널 내 백색 실선 구간에서 차로 변경을 시도하였습니다. 00:00.0부터 00:01.4 구간 동안 실선을 가로질러 옆 차로로 완전히 진입하는 모습이 확인되었습니다."
+        }
+      ],
+      "box_iou": 0.18223266678862415,
+      "decision_strict": "FN_FP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.5384615384615384,
+      "start_error": 0.0,
+      "end_error": -1.2000000000000002,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.8666666666666667
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000016",
+      "gt_type": "lane_change",
+      "gt_start": 0.0,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 27.003275632858276,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4635,
+      "candidates_tokens": 258,
+      "total_tokens": 4893,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:02.8",
+        "confidence": 0.9,
+        "vehicle_box": [
+          470,
+          475,
+          598,
+          550
+        ],
+        "plate_boxes": [
+          [
+            578,
+            497,
+            595,
+            526
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "앞서가는 탱크로리 차량이 터널 내 백색 실선 구간에서 차선을 완전히 물고 주행하며 우측 차로로 진로를 변경하였습니다. 실선 구간에서의 차선 변경은 명백한 교통법규 위반입니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:02.8",
+          "confidence": 0.9,
+          "vehicle_box": [
+            470,
+            475,
+            598,
+            550
+          ],
+          "plate_boxes": [
+            [
+              578,
+              497,
+              595,
+              526
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "앞서가는 탱크로리 차량이 터널 내 백색 실선 구간에서 차선을 완전히 물고 주행하며 우측 차로로 진로를 변경하였습니다. 실선 구간에서의 차선 변경은 명백한 교통법규 위반입니다."
+        }
+      ],
+      "box_iou": 0.7009090797398742,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.9333333333333332,
+      "start_error": 0.0,
+      "end_error": -0.20000000000000018,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000017",
+      "gt_type": "lane_change",
+      "gt_start": 0.0,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 30.215149641036987,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4635,
+      "candidates_tokens": 252,
+      "total_tokens": 4887,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:01.0",
+        "confidence": 0.9,
+        "vehicle_box": [
+          300,
+          440,
+          545,
+          575
+        ],
+        "plate_boxes": [
+          [
+            495,
+            475,
+            520,
+            505
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 버스는 터널 내 진로변경이 제한된 백색 실선 구간에서 차선을 물고 주행하며 차로를 변경하였습니다. 영상 시작 시점부터 버스의 차체가 차선을 침범하고 있으며, 01.0초경 완전히 차로 이동을 마치는 모습이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:01.0",
+          "confidence": 0.9,
+          "vehicle_box": [
+            300,
+            440,
+            545,
+            575
+          ],
+          "plate_boxes": [
+            [
+              495,
+              475,
+              520,
+              505
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 버스는 터널 내 진로변경이 제한된 백색 실선 구간에서 차선을 물고 주행하며 차로를 변경하였습니다. 영상 시작 시점부터 버스의 차체가 차선을 침범하고 있으며, 01.0초경 완전히 차로 이동을 마치는 모습이 확인됩니다."
+        }
+      ],
+      "box_iou": 0.9472529427461678,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.3333333333333333,
+      "start_error": 0.0,
+      "end_error": -2.0,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000019",
+      "gt_type": "lane_change",
+      "gt_start": 0.0,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 37.9981324672699,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4635,
+      "candidates_tokens": 46,
+      "total_tokens": 4681,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "FN",
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000020",
+      "gt_type": "lane_change",
+      "gt_start": 0.0,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": true,
+      "latency": 55.561408042907715,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4635,
+      "candidates_tokens": 214,
+      "total_tokens": 4849,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:02.8",
+        "confidence": 0.9,
+        "vehicle_box": [
+          470,
+          468,
+          508,
+          493
+        ],
+        "plate_boxes": [],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 터널 내 백색 실선 구간에서 차로 변경을 시도하고 있습니다. 처음부터 끝까지 실선을 침범하며 주행하고 있어 진로변경 위반으로 판단됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:02.8",
+          "confidence": 0.9,
+          "vehicle_box": [
+            470,
+            468,
+            508,
+            493
+          ],
+          "plate_boxes": [],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 터널 내 백색 실선 구간에서 차로 변경을 시도하고 있습니다. 처음부터 끝까지 실선을 침범하며 주행하고 있어 진로변경 위반으로 판단됩니다."
+        }
+      ],
+      "box_iou": 0.7418315789473667,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.9333333333333332,
+      "start_error": 0.0,
+      "end_error": -0.20000000000000018,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000013__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 32.89460372924805,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 5427,
+      "candidates_tokens": 274,
+      "total_tokens": 5701,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          297,
+          450,
+          448,
+          553
+        ],
+        "plate_boxes": [
+          [
+            413,
+            485,
+            435,
+            516
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "전방의 어두운 SUV 차량이 황색 중앙선을 침범하여 주행하고 있습니다. 차량의 전체 차체가 중앙선을 가로질러 반대편 차로 방향으로 걸쳐 있으며, 영상 시작부터 종료 시점까지 중앙선 위를 주행하며 위반 행위가 지속되고 있습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            297,
+            450,
+            448,
+            553
+          ],
+          "plate_boxes": [
+            [
+              413,
+              485,
+              435,
+              516
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "전방의 어두운 SUV 차량이 황색 중앙선을 침범하여 주행하고 있습니다. 차량의 전체 차체가 중앙선을 가로질러 반대편 차로 방향으로 걸쳐 있으며, 영상 시작부터 종료 시점까지 중앙선 위를 주행하며 위반 행위가 지속되고 있습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000014__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 33.6164276599884,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4899,
+      "candidates_tokens": 227,
+      "total_tokens": 5126,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:01.0",
+        "confidence": 0.9,
+        "vehicle_box": [
+          508,
+          50,
+          617,
+          155
+        ],
+        "plate_boxes": [],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 황색 실선 중앙선을 넘어 반대 차로 방향으로 주행 중입니다. 영상 시작 시점부터 중앙선 위에 걸쳐 주행하며, 이후 반대편 차로로 완전히 진입하는 모습이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:01.0",
+          "confidence": 0.9,
+          "vehicle_box": [
+            508,
+            50,
+            617,
+            155
+          ],
+          "plate_boxes": [],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 황색 실선 중앙선을 넘어 반대 차로 방향으로 주행 중입니다. 영상 시작 시점부터 중앙선 위에 걸쳐 주행하며, 이후 반대편 차로로 완전히 진입하는 모습이 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000016__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 30.288773775100708,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 270,
+      "total_tokens": 7545,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:03.0",
+        "confidence": 0.95,
+        "vehicle_box": [
+          217,
+          597,
+          344,
+          693
+        ],
+        "plate_boxes": [
+          [
+            324,
+            638,
+            340,
+            674
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "영상 시작 시점부터 우측 주행 중이던 검은색 승용차(메르세데스-벤츠)가 진로변경 제한선인 백색 실선을 침범하여 좌측 차로로 진입하고 있습니다. 차량 전체가 실선을 가로질러 완전히 좌측 차로로 이동하는 모습이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:03.0",
+          "confidence": 0.95,
+          "vehicle_box": [
+            217,
+            597,
+            344,
+            693
+          ],
+          "plate_boxes": [
+            [
+              324,
+              638,
+              340,
+              674
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "영상 시작 시점부터 우측 주행 중이던 검은색 승용차(메르세데스-벤츠)가 진로변경 제한선인 백색 실선을 침범하여 좌측 차로로 진입하고 있습니다. 차량 전체가 실선을 가로질러 완전히 좌측 차로로 이동하는 모습이 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000017__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 27.66103506088257,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 4107,
+      "candidates_tokens": 79,
+      "total_tokens": 4186,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "TN",
+      "decision": "TN",
+      "is_tp": false,
+      "is_tn": true,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000018__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 33.204848766326904,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 10707,
+      "candidates_tokens": 218,
+      "total_tokens": 10925,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:02.0",
+        "confidence": 0.9,
+        "vehicle_box": [
+          388,
+          0,
+          642,
+          286
+        ],
+        "plate_boxes": [],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 영상 시작 시점부터 황색 이중 중앙선을 침범하여 주행하고 있었습니다. 00:02.0경 중앙선을 완전히 벗어나 정상적인 차로로 복귀하는 모습이 관찰됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:02.0",
+          "confidence": 0.9,
+          "vehicle_box": [
+            388,
+            0,
+            642,
+            286
+          ],
+          "plate_boxes": [],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 영상 시작 시점부터 황색 이중 중앙선을 침범하여 주행하고 있었습니다. 00:02.0경 중앙선을 완전히 벗어나 정상적인 차로로 복귀하는 모습이 관찰됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000019__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "일반도로진로변경위반",
+      "cached": true,
+      "latency": 23.97636580467224,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 5955,
+      "candidates_tokens": 229,
+      "total_tokens": 6184,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.9,
+        "vehicle_box": [
+          518,
+          289,
+          623,
+          392
+        ],
+        "plate_boxes": [],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 터널 진입 전 점선 구간이 아닌 백색 실선 구간에서 차로 변경을 시도하였습니다. 차체가 실선 위에 걸쳐 주행하며 차로를 완전히 변경하는 모습이 확인되어 진로변경 위반으로 판단됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.9,
+          "vehicle_box": [
+            518,
+            289,
+            623,
+            392
+          ],
+          "plate_boxes": [],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 터널 진입 전 점선 구간이 아닌 백색 실선 구간에서 차로 변경을 시도하였습니다. 차체가 실선 위에 걸쳐 주행하며 차로를 완전히 변경하는 모습이 확인되어 진로변경 위반으로 판단됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시좌회전_0000000003",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시좌회전",
+      "cached": true,
+      "latency": 27.43030595779419,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 6747,
+      "candidates_tokens": 248,
+      "total_tokens": 6995,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:00.6",
+        "confidence": 0.95,
+        "vehicle_box": [
+          531,
+          549,
+          684,
+          617
+        ],
+        "plate_boxes": [
+          [
+            655,
+            576,
+            674,
+            611
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "주황색 차량이 교차로에서 좌회전하는 과정에서 중앙선을 침범하였습니다. 교차로 내 유도선이 없는 상황에서 중앙선을 가로질러 반대편 차선으로 진입하였습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:00.6",
+          "confidence": 0.95,
+          "vehicle_box": [
+            531,
+            549,
+            684,
+            617
+          ],
+          "plate_boxes": [
+            [
+              655,
+              576,
+              674,
+              611
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "주황색 차량이 교차로에서 좌회전하는 과정에서 중앙선을 침범하였습니다. 교차로 내 유도선이 없는 상황에서 중앙선을 가로질러 반대편 차선으로 진입하였습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시좌회전_0000000005",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시좌회전",
+      "cached": true,
+      "latency": 33.085731744766235,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 274,
+      "total_tokens": 7549,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:02.8",
+        "confidence": 0.95,
+        "vehicle_box": [
+          606,
+          353,
+          805,
+          493
+        ],
+        "plate_boxes": [
+          [
+            762,
+            407,
+            787,
+            451
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "교차로 내 노면에 그려진 황색 실선(중앙선)을 은색 세단 차량이 침범하며 좌회전을 수행하고 있습니다. 해당 차량은 차선이 엄격히 규제되는 중앙선 영역을 가로질러 반대편 차로 방향으로 주행을 마쳤습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:02.8",
+          "confidence": 0.95,
+          "vehicle_box": [
+            606,
+            353,
+            805,
+            493
+          ],
+          "plate_boxes": [
+            [
+              762,
+              407,
+              787,
+              451
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "교차로 내 노면에 그려진 황색 실선(중앙선)을 은색 세단 차량이 침범하며 좌회전을 수행하고 있습니다. 해당 차량은 차선이 엄격히 규제되는 중앙선 영역을 가로질러 반대편 차로 방향으로 주행을 마쳤습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시좌회전_0000000006",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시좌회전",
+      "cached": true,
+      "latency": 20.116209506988525,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 266,
+      "total_tokens": 7541,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          535,
+          494,
+          684,
+          603
+        ],
+        "plate_boxes": [
+          [
+            643,
+            526,
+            666,
+            568
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 교차로에서 좌회전을 하기 위해 황색 중앙선이 표시된 구간을 침범하여 주행하였습니다. 이는 반대편 차로로 진입하는 위반 행위로, 황색 실선을 가로질러 궤적을 이동하는 모습이 명확히 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            535,
+            494,
+            684,
+            603
+          ],
+          "plate_boxes": [
+            [
+              643,
+              526,
+              666,
+              568
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 교차로에서 좌회전을 하기 위해 황색 중앙선이 표시된 구간을 침범하여 주행하였습니다. 이는 반대편 차로로 진입하는 위반 행위로, 황색 실선을 가로질러 궤적을 이동하는 모습이 명확히 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시좌회전_0000000007",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시좌회전",
+      "cached": true,
+      "latency": 19.04033088684082,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 231,
+      "total_tokens": 7506,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:03.4",
+        "end_time": "00:03.9",
+        "confidence": 0.9,
+        "vehicle_box": [
+          551,
+          28,
+          775,
+          299
+        ],
+        "plate_boxes": [],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 전방 교차로에서 좌회전을 하기 위해 노면의 황색 중앙선 실선을 가로질러 반대 방향 차로로 진입하고 있습니다. 중앙선 침범은 금지된 행위이므로 위반으로 판단됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:03.4",
+          "end_time": "00:03.9",
+          "confidence": 0.9,
+          "vehicle_box": [
+            551,
+            28,
+            775,
+            299
+          ],
+          "plate_boxes": [],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 전방 교차로에서 좌회전을 하기 위해 노면의 황색 중앙선 실선을 가로질러 반대 방향 차로로 진입하고 있습니다. 중앙선 침범은 금지된 행위이므로 위반으로 판단됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시좌회전_0000000009",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시좌회전",
+      "cached": true,
+      "latency": 23.00137734413147,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 252,
+      "total_tokens": 7527,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:00.6",
+        "confidence": 0.9,
+        "vehicle_box": [
+          242,
+          335,
+          383,
+          535
+        ],
+        "plate_boxes": [
+          [
+            311,
+            432,
+            327,
+            480
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 교차로 인근 백색 실선 구간에서 차로 변경을 시도하였습니다. 차선이 실선으로 표시된 지점에서 옆 차로로 넘어가는 궤적이 확인되어 진로변경 위반으로 판단됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:00.6",
+          "confidence": 0.9,
+          "vehicle_box": [
+            242,
+            335,
+            383,
+            535
+          ],
+          "plate_boxes": [
+            [
+              311,
+              432,
+              327,
+              480
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 교차로 인근 백색 실선 구간에서 차로 변경을 시도하였습니다. 차선이 실선으로 표시된 지점에서 옆 차로로 넘어가는 궤적이 확인되어 진로변경 위반으로 판단됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시좌회전_0000000010",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시좌회전",
+      "cached": true,
+      "latency": 32.17658066749573,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 261,
+      "total_tokens": 7536,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.9,
+        "vehicle_box": [
+          542,
+          467,
+          664,
+          540
+        ],
+        "plate_boxes": [
+          [
+            635,
+            492,
+            653,
+            513
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "노란색 이중 실선으로 구분된 중앙선을 노란색 승합차(학원 차량)가 가로질러 불법 좌회전을 시도하고 있습니다. 차량이 중앙선을 완전히 넘어서 반대편 도로로 진입하는 궤적이 명확히 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.9,
+          "vehicle_box": [
+            542,
+            467,
+            664,
+            540
+          ],
+          "plate_boxes": [
+            [
+              635,
+              492,
+              653,
+              513
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "노란색 이중 실선으로 구분된 중앙선을 노란색 승합차(학원 차량)가 가로질러 불법 좌회전을 시도하고 있습니다. 차량이 중앙선을 완전히 넘어서 반대편 도로로 진입하는 궤적이 명확히 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시직진_0000000003",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시직진",
+      "cached": true,
+      "latency": 24.00857400894165,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7325,
+      "candidates_tokens": 53,
+      "total_tokens": 7378,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "TN",
+      "decision": "TN",
+      "is_tp": false,
+      "is_tn": true,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시직진_0000000005",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시직진",
+      "cached": true,
+      "latency": 17.471547603607178,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 256,
+      "total_tokens": 7531,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          632,
+          458,
+          747,
+          506
+        ],
+        "plate_boxes": [
+          [
+            723,
+            476,
+            739,
+            494
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 황색 중앙선 실선이 설치된 도로에서 중앙선을 침범하여 주행하고 있습니다. 반대편 차선으로 완전히 넘어가 주행을 지속하는 모습이 명확히 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            632,
+            458,
+            747,
+            506
+          ],
+          "plate_boxes": [
+            [
+              723,
+              476,
+              739,
+              494
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 황색 중앙선 실선이 설치된 도로에서 중앙선을 침범하여 주행하고 있습니다. 반대편 차선으로 완전히 넘어가 주행을 지속하는 모습이 명확히 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시직진_0000000006",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시직진",
+      "cached": true,
+      "latency": 17.332464456558228,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 262,
+      "total_tokens": 7537,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.9,
+        "vehicle_box": [
+          504,
+          85,
+          686,
+          313
+        ],
+        "plate_boxes": [
+          [
+            622,
+            175,
+            650,
+            245
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 좌회전 전용 차로인 반대편 차선으로 진입하기 위해 황색 중앙선 실선을 침범하여 주행하고 있습니다. 명확하게 중앙선을 넘어서 좌회전 혹은 불법적인 진입을 시도하는 과정이 관찰됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.9,
+          "vehicle_box": [
+            504,
+            85,
+            686,
+            313
+          ],
+          "plate_boxes": [
+            [
+              622,
+              175,
+              650,
+              245
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 좌회전 전용 차로인 반대편 차선으로 진입하기 위해 황색 중앙선 실선을 침범하여 주행하고 있습니다. 명확하게 중앙선을 넘어서 좌회전 혹은 불법적인 진입을 시도하는 과정이 관찰됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시직진_0000000007",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시직진",
+      "cached": true,
+      "latency": 21.0691180229187,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 243,
+      "total_tokens": 7518,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:01.8",
+        "confidence": 0.9,
+        "vehicle_box": [
+          520,
+          500,
+          615,
+          610
+        ],
+        "plate_boxes": [
+          [
+            570,
+            560,
+            595,
+            605
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 교차로 전방 백색 실선 구간에서 차선을 변경하며 진행하고 있습니다. 백색 실선은 진로 변경이 금지된 구간임에도 불구하고 차선을 가로질러 주행하였습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:01.8",
+          "confidence": 0.9,
+          "vehicle_box": [
+            520,
+            500,
+            615,
+            610
+          ],
+          "plate_boxes": [
+            [
+              570,
+              560,
+              595,
+              605
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 교차로 전방 백색 실선 구간에서 차선을 변경하며 진행하고 있습니다. 백색 실선은 진로 변경이 금지된 구간임에도 불구하고 차선을 가로질러 주행하였습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시직진_0000000008",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시직진",
+      "cached": true,
+      "latency": 18.770085334777832,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 241,
+      "total_tokens": 7516,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:03.2",
+        "confidence": 0.95,
+        "vehicle_box": [
+          515,
+          182,
+          701,
+          345
+        ],
+        "plate_boxes": [
+          [
+            603,
+            198,
+            626,
+            240
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 전방 교차로에서 황색 중앙선을 침범하여 좌회전을 시도하고 있습니다. 차체가 황색 실선을 완전히 가로질러 반대편 차로 방향으로 진입하는 것이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:03.2",
+          "confidence": 0.95,
+          "vehicle_box": [
+            515,
+            182,
+            701,
+            345
+          ],
+          "plate_boxes": [
+            [
+              603,
+              198,
+              626,
+              240
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 전방 교차로에서 황색 중앙선을 침범하여 좌회전을 시도하고 있습니다. 차체가 황색 실선을 완전히 가로질러 반대편 차로 방향으로 진입하는 것이 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_적색신호시직진_0000000009",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "적색신호시직진",
+      "cached": true,
+      "latency": 24.798166275024414,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 70,
+      "total_tokens": 7345,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "TN",
+      "decision": "TN",
+      "is_tp": false,
+      "is_tn": true,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_좌회전신호시직진_0000000001",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "좌회전신호시직진",
+      "cached": false,
+      "latency": 18.487963438034058,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 260,
+      "total_tokens": 7535,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.8",
+        "end_time": "00:02.4",
+        "confidence": 0.9,
+        "vehicle_box": [
+          683,
+          751,
+          805,
+          849
+        ],
+        "plate_boxes": [
+          [
+            776,
+            801,
+            798,
+            840
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "차량이 백색 실선으로 표시된 진로변경 제한 구간에서 차로를 변경하였습니다. 횡단보도 직전 교차로 부근에서 실선을 밟고 우측 차로에서 좌측 차로로 진입하는 모습이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.8",
+          "end_time": "00:02.4",
+          "confidence": 0.9,
+          "vehicle_box": [
+            683,
+            751,
+            805,
+            849
+          ],
+          "plate_boxes": [
+            [
+              776,
+              801,
+              798,
+              840
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "차량이 백색 실선으로 표시된 진로변경 제한 구간에서 차로를 변경하였습니다. 횡단보도 직전 교차로 부근에서 실선을 밟고 우측 차로에서 좌측 차로로 진입하는 모습이 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_좌회전신호시직진_0000000003",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "좌회전신호시직진",
+      "cached": false,
+      "latency": 17.581820964813232,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 233,
+      "total_tokens": 7508,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:01.8",
+        "confidence": 0.9,
+        "vehicle_box": [
+          566,
+          273,
+          616,
+          344
+        ],
+        "plate_boxes": [],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 교차로 직전의 백색 실선(진로변경 제한선) 구간에서 좌측 차로로 차선을 변경하였습니다. 진로변경이 금지된 구간에서 차로를 변경한 명백한 위반 사례입니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:01.8",
+          "confidence": 0.9,
+          "vehicle_box": [
+            566,
+            273,
+            616,
+            344
+          ],
+          "plate_boxes": [],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 교차로 직전의 백색 실선(진로변경 제한선) 구간에서 좌측 차로로 차선을 변경하였습니다. 진로변경이 금지된 구간에서 차로를 변경한 명백한 위반 사례입니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_좌회전신호시직진_0000000006",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "좌회전신호시직진",
+      "cached": false,
+      "latency": 29.891542673110962,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 248,
+      "total_tokens": 7523,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:02.8",
+        "confidence": 0.9,
+        "vehicle_box": [
+          623,
+          762,
+          706,
+          922
+        ],
+        "plate_boxes": [
+          [
+            682,
+            856,
+            702,
+            908
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 전방 교차로 부근 진로변경 제한선인 백색 실선을 넘어서 차로를 변경하였습니다. 주행 궤적을 보았을 때 차로 변경 금지 구역에서 무리하게 차선을 변경하며 앞서가던 차량을 추월하였습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:02.8",
+          "confidence": 0.9,
+          "vehicle_box": [
+            623,
+            762,
+            706,
+            922
+          ],
+          "plate_boxes": [
+            [
+              682,
+              856,
+              702,
+              908
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 전방 교차로 부근 진로변경 제한선인 백색 실선을 넘어서 차로를 변경하였습니다. 주행 궤적을 보았을 때 차로 변경 금지 구역에서 무리하게 차선을 변경하며 앞서가던 차량을 추월하였습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_좌회전신호시직진_0000000008",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "좌회전신호시직진",
+      "cached": false,
+      "latency": 28.34604048728943,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 256,
+      "total_tokens": 7531,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:01.0",
+        "end_time": "00:01.8",
+        "confidence": 0.9,
+        "vehicle_box": [
+          550,
+          0,
+          830,
+          280
+        ],
+        "plate_boxes": [
+          [
+            760,
+            90,
+            810,
+            180
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 백색 실선으로 진로변경이 제한된 구간에서 차선을 가로질러 주행하였습니다. 방향지시등의 점등 여부와 관계없이 실선을 완전히 침범하여 주행 경로를 변경한 것이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:01.0",
+          "end_time": "00:01.8",
+          "confidence": 0.9,
+          "vehicle_box": [
+            550,
+            0,
+            830,
+            280
+          ],
+          "plate_boxes": [
+            [
+              760,
+              90,
+              810,
+              180
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 백색 실선으로 진로변경이 제한된 구간에서 차선을 가로질러 주행하였습니다. 방향지시등의 점등 여부와 관계없이 실선을 완전히 침범하여 주행 경로를 변경한 것이 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_좌회전신호시직진_0000000009",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "좌회전신호시직진",
+      "cached": false,
+      "latency": 18.015999794006348,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 255,
+      "total_tokens": 7530,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:03.4",
+        "confidence": 0.9,
+        "vehicle_box": [
+          504,
+          396,
+          680,
+          999
+        ],
+        "plate_boxes": [
+          [
+            636,
+            736,
+            672,
+            794
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "버스 차량이 진로변경 제한구역인 백색 실선 구간에서 차선을 변경하여 주행하고 있습니다. 차량의 궤적을 볼 때 실선을 완전히 가로질러 우측 차로에서 좌측 차로로 진입하는 모습이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:03.4",
+          "confidence": 0.9,
+          "vehicle_box": [
+            504,
+            396,
+            680,
+            999
+          ],
+          "plate_boxes": [
+            [
+              636,
+              736,
+              672,
+              794
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "버스 차량이 진로변경 제한구역인 백색 실선 구간에서 차선을 변경하여 주행하고 있습니다. 차량의 궤적을 볼 때 실선을 완전히 가로질러 우측 차로에서 좌측 차로로 진입하는 모습이 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_좌회전신호시직진_0000000010",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "other_category",
+      "source_subtype": "좌회전신호시직진",
+      "cached": false,
+      "latency": 18.541959285736084,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 275,
+      "total_tokens": 7550,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:01.8",
+        "confidence": 1.0,
+        "vehicle_box": [
+          510,
+          470,
+          585,
+          540
+        ],
+        "plate_boxes": [
+          [
+            570,
+            492,
+            583,
+            516
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "해당 차량은 교차로에서 좌회전 또는 반대편 도로로 진입하기 위해 중앙선(황색 실선)을 넘어 주행하고 있습니다. 이는 명백한 중앙선 침범 위반 행위에 해당합니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:01.8",
+          "confidence": 1.0,
+          "vehicle_box": [
+            510,
+            470,
+            585,
+            540
+          ],
+          "plate_boxes": [
+            [
+              570,
+              492,
+              583,
+              516
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "해당 차량은 교차로에서 좌회전 또는 반대편 도로로 진입하기 위해 중앙선(황색 실선)을 넘어 주행하고 있습니다. 이는 명백한 중앙선 침범 위반 행위에 해당합니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000013__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": false,
+      "latency": 24.333650588989258,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7539,
+      "candidates_tokens": 60,
+      "total_tokens": 7599,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "TN",
+      "decision": "TN",
+      "is_tp": false,
+      "is_tn": true,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000017__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": false,
+      "latency": 19.090150594711304,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 11235,
+      "candidates_tokens": 220,
+      "total_tokens": 11455,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:02.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          624,
+          755,
+          770,
+          946
+        ],
+        "plate_boxes": [],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 교차로 직전 백색 실선 구간에서 차로 변경을 시도하였습니다. 우측 차로에서 주행 차로로 진입하며 진로변경 제한선을 밟고 넘어가는 모습이 명확하게 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:02.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            624,
+            755,
+            770,
+            946
+          ],
+          "plate_boxes": [],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 교차로 직전 백색 실선 구간에서 차로 변경을 시도하였습니다. 우측 차로에서 주행 차로로 진입하며 진로변경 제한선을 밟고 넘어가는 모습이 명확하게 확인됩니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000018__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": false,
+      "latency": 15.893220663070679,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 9719,
+      "candidates_tokens": 55,
+      "total_tokens": 9774,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "TN",
+      "decision": "TN",
+      "is_tp": false,
+      "is_tn": true,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000019__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": false,
+      "latency": 18.510196924209595,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 7275,
+      "candidates_tokens": 234,
+      "total_tokens": 7509,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.0",
+        "end_time": "00:01.0",
+        "confidence": 0.85,
+        "vehicle_box": [
+          510,
+          650,
+          560,
+          690
+        ],
+        "plate_boxes": [],
+        "lane_marking": "white_solid",
+        "rationale": "해당 차량은 전방 우측에서 주행하던 중 백색 실선(진로변경 제한선)을 가로질러 촬영 차량 앞쪽 차선으로 차로를 변경하였습니다. 차선 변경이 금지된 구간에서 실선을 밟고 넘어가는 모습이 명확하게 포착되었습니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.0",
+          "end_time": "00:01.0",
+          "confidence": 0.85,
+          "vehicle_box": [
+            510,
+            650,
+            560,
+            690
+          ],
+          "plate_boxes": [],
+          "lane_marking": "white_solid",
+          "rationale": "해당 차량은 전방 우측에서 주행하던 중 백색 실선(진로변경 제한선)을 가로질러 촬영 차량 앞쪽 차선으로 차로를 변경하였습니다. 차선 변경이 금지된 구간에서 실선을 밟고 넘어가는 모습이 명확하게 포착되었습니다."
+        }
+      ],
+      "box_iou": null,
+      "decision_strict": "FP",
+      "decision": "FP",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": true,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000020__neg",
+      "gt_type": "none",
+      "gt_start": 0.0,
+      "gt_end": 0.0,
+      "road_type": "일반도로",
+      "negative_kind": "same_scene",
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": false,
+      "latency": 25.525597095489502,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 3315,
+      "candidates_tokens": 97,
+      "total_tokens": 3412,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "TN",
+      "decision": "TN",
+      "is_tp": false,
+      "is_tn": true,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.0
+    }
+  ]
+}

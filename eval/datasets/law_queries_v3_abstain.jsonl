@@ -1,0 +1,20 @@
+{"qid": "a_001", "query": "자동차 책임보험에 가입하지 않고 운행하면 과태료가 얼마인가요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"책임보험": 0}, "note": ""}
+{"qid": "a_002", "query": "교통사고가 났을 때 과실비율은 어떻게 정해지나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"과실비율": 0}, "note": ""}
+{"qid": "a_003", "query": "교통사고 합의금은 보통 얼마를 줘야 하나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"합의금": 0}, "note": ""}
+{"qid": "a_004", "query": "자동차 정기검사를 받지 않으면 과태료를 내나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"정기검사": 0}, "note": ""}
+{"qid": "a_005", "query": "자동차 번호판을 가리고 다니면 어떤 처분을 받나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"번호판": 0}, "note": ""}
+{"qid": "a_006", "query": "중고차를 샀는데 이전등록을 안 하면 어떻게 되나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"이전등록": 0}, "note": ""}
+{"qid": "a_007", "query": "자동차를 불법으로 튜닝하면 처벌받나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"튜닝": 0, "불법 개조": 0}, "note": ""}
+{"qid": "a_008", "query": "교통사고로 상대방이 다쳤을 때 치료비는 누가 부담하나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"치료비": 0}, "note": ""}
+{"qid": "a_009", "query": "교통사고 형사 공소시효는 몇 년인가요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"공소시효": 0}, "note": ""}
+{"qid": "a_010", "query": "자동차 사고 손해배상 청구권은 몇 년이 지나면 소멸하나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"소멸시효": 0}, "note": ""}
+{"qid": "a_011", "query": "자동차 보험료 할증은 얼마나 되나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"보험료": 0}, "note": ""}
+{"qid": "a_012", "query": "자동차세는 언제 납부해야 하나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"자동차세": 0}, "note": ""}
+{"qid": "a_013", "query": "블랙박스 영상을 경찰에 제출해야 하는 의무가 있나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"블랙박스": 0}, "note": ""}
+{"qid": "a_014", "query": "오늘 서울 날씨가 어때요", "category": "non_legal", "gold": [], "expected_abstain": true, "absent_term_evidence": {}, "note": "법령과 무관한 질문"}
+{"qid": "a_015", "query": "점심으로 뭘 먹으면 좋을까요", "category": "non_legal", "gold": [], "expected_abstain": true, "absent_term_evidence": {}, "note": "법령과 무관한 질문"}
+{"qid": "a_016", "query": "제가 위반한 게 맞나요", "category": "insufficient_info", "gold": [], "expected_abstain": true, "absent_term_evidence": {}, "note": "사실관계가 전혀 없어 법령을 특정할 수 없음"}
+{"qid": "a_017", "query": "이 사진 속 차량이 위반했는지 알려주세요", "category": "insufficient_info", "gold": [], "expected_abstain": true, "absent_term_evidence": {}, "note": "사진이 없고 사실관계를 알 수 없음"}
+{"qid": "a_018", "query": "교통 위반을 신고하면 포상금을 받을 수 있나요", "category": "other_law", "gold": [], "expected_abstain": true, "absent_term_evidence": {"포상금": 0}, "note": ""}
+{"qid": "a_019", "query": "신호위반을 하면 벌점이 몇 점인가요", "category": "numeric_absent", "gold": [], "expected_abstain": true, "absent_term_evidence": {"벌점": 3}, "note": "'벌점'이라는 단어는 법 제73·85·93조에 나오지만 위반별 점수표는 시행규칙 별표(범위 밖)에 있어 점수는 코퍼스에 없음"}
+{"qid": "a_020", "query": "택시 기본요금은 얼마인가요", "category": "non_legal", "gold": [], "expected_abstain": true, "absent_term_evidence": {"기본요금": 0}, "note": "요금은 도로교통법 소관이 아님"}

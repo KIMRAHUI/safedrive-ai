@@ -1,0 +1,12 @@
+# E4 프롬프트: e3_lite31_high_dev와 프롬프트만 다르다(v1 -> v2). dev 전체 56클립, 해상도 high.
+# v2의 변경점: 후방 카메라 명시, 황색 선이면 center_line, 판단 순서 3단계, 넘는 도중 시작 처리, 낮은 확신 보고 허용.
+experiment: e4_lite31_v2_high_dev
+model: gemini-3.1-flash-lite
+split: dev
+fps: 5
+media_resolution: high
+prompt_version: v2
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 5
+max_requests: 90

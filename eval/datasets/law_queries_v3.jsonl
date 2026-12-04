@@ -1,0 +1,100 @@
+{"qid": "v3_001", "query": "앞 차가 흰 실선인데도 제 차 앞으로 차선을 갈아탔어요", "violation_type": "lane_change", "category": "lane_change", "style": "colloquial", "gold": ["road_traffic_act:14:5:0"]}
+{"qid": "v3_002", "query": "안전표지로 진로변경이 금지된 구간에서 차로를 변경한 차량을 신고하려고 합니다", "violation_type": "lane_change", "category": "lane_change", "style": "formal", "gold": ["road_traffic_act:14:5:0"]}
+{"qid": "v3_003", "query": "교차로 진입 전 실선 구간에서 우측 차로로 급하게 들어온 승용차가 있었습니다", "violation_type": "lane_change", "category": "lane_change", "style": "situation", "gold": ["road_traffic_act:14:5:0"]}
+{"qid": "v3_004", "query": "진로변경 금지 장소 차로 변경", "violation_type": "lane_change", "category": "lane_change", "style": "keyword", "gold": ["road_traffic_act:14:5:0"]}
+{"qid": "v3_005", "query": "옆 차로에서 방향지시등도 없이 갑자기 들어와서 제가 충돌할 뻔했어요", "violation_type": "lane_change", "category": "lane_change", "style": "colloquial", "gold": ["road_traffic_act:19:3:0"]}
+{"qid": "v3_006", "query": "차로 변경 시 뒤따르는 차의 정상적인 통행에 장애를 준 경우 적용되는 조항", "violation_type": "lane_change", "category": "lane_change", "style": "formal", "gold": ["road_traffic_act:19:3:0"]}
+{"qid": "v3_007", "query": "누런 중앙선을 넘어서 반대 차선으로 추월하는 차가 있었어요", "violation_type": "center_line", "category": "center_line", "style": "colloquial", "gold": ["road_traffic_act:13:3:0"]}
+{"qid": "v3_008", "query": "차마의 운전자가 도로 중앙선의 우측 부분으로 통행하지 않은 사례를 신고합니다", "violation_type": "center_line", "category": "center_line", "style": "formal", "gold": ["road_traffic_act:13:3:0"]}
+{"qid": "v3_009", "query": "좌회전하던 차가 중앙선을 침범해서 마주 오던 제 차와 부딪힐 뻔했습니다", "violation_type": "center_line", "category": "center_line", "style": "situation", "gold": ["road_traffic_act:13:3:0"]}
+{"qid": "v3_010", "query": "중앙선 넘어서 유턴하는 차를 블랙박스로 찍었습니다", "violation_type": "center_line", "category": "center_line", "style": "colloquial", "gold": ["road_traffic_act:13:3:0"]}
+{"qid": "v3_011", "query": "중앙선 침범 예외 도로가 일방통행인 경우", "violation_type": "center_line", "category": "center_line", "style": "keyword", "gold": ["road_traffic_act:13:4:1"]}
+{"qid": "v3_012", "query": "도로 우측 부분의 폭이 6미터가 되지 않는 도로에서 중앙이나 좌측을 통행할 수 있는 경우", "violation_type": "center_line", "category": "center_line", "style": "formal", "gold": ["road_traffic_act:13:4:3"]}
+{"qid": "v3_013", "query": "빨간불인데 그냥 지나간 차가 있었어요", "violation_type": "other", "category": "signal", "style": "colloquial", "gold": ["road_traffic_act:5:1:0"]}
+{"qid": "v3_014", "query": "교통안전시설이 표시하는 신호를 따르지 않고 교차로를 통과한 차량을 신고합니다", "violation_type": "other", "category": "signal", "style": "formal", "gold": ["road_traffic_act:5:1:0"]}
+{"qid": "v3_015", "query": "경찰관이 손으로 정지 신호를 보냈는데 무시하고 지나갔습니다", "violation_type": "other", "category": "signal", "style": "situation", "gold": ["road_traffic_act:5:1:0", "road_traffic_act:5:2:0"]}
+{"qid": "v3_016", "query": "신호 지시 위반 범칙금", "violation_type": "other", "category": "signal", "style": "keyword", "gold": ["enforcement_decree:annex8:4"]}
+{"qid": "v3_017", "query": "황색 신호에 속도를 높여서 교차로로 들어가던 차가 신호 위반인지 궁금해요", "violation_type": "other", "category": "signal", "style": "colloquial", "gold": ["road_traffic_act:5:1:0"]}
+{"qid": "v3_018", "query": "횡단보도에 사람이 건너고 있는데 안 멈추고 지나갔어요", "violation_type": "other", "category": "pedestrian", "style": "colloquial", "gold": ["road_traffic_act:27:1:0"]}
+{"qid": "v3_019", "query": "횡단보도를 통행하고 있는 보행자가 있을 때 일시정지하지 않은 운전자", "violation_type": "other", "category": "pedestrian", "style": "formal", "gold": ["road_traffic_act:27:1:0"]}
+{"qid": "v3_020", "query": "우회전하면서 신호에 따라 건너는 보행자 앞을 막고 지나갔습니다", "violation_type": "other", "category": "pedestrian", "style": "situation", "gold": ["road_traffic_act:27:2:0"]}
+{"qid": "v3_021", "query": "횡단보도가 없는 길에서 사람이 건너고 있었는데 차가 그냥 지나갔어요", "violation_type": "other", "category": "pedestrian", "style": "colloquial", "gold": ["road_traffic_act:27:5:0"]}
+{"qid": "v3_022", "query": "안전지대 보행자 옆을 지날 때 서행 의무", "violation_type": "other", "category": "pedestrian", "style": "keyword", "gold": ["road_traffic_act:27:4:0"]}
+{"qid": "v3_023", "query": "보행자 통행 방해 또는 보호 불이행의 범칙금액", "violation_type": "other", "category": "pedestrian", "style": "formal", "gold": ["enforcement_decree:annex8:27"]}
+{"qid": "v3_024", "query": "신호 없는 교차로 부근을 건너는 사람을 차가 막았습니다", "violation_type": "other", "category": "pedestrian", "style": "situation", "gold": ["road_traffic_act:27:3:0"]}
+{"qid": "v3_025", "query": "스쿨존에서 횡단보도 앞에 안 서고 지나간 차를 봤어요", "violation_type": "other", "category": "school_zone", "style": "colloquial", "gold": ["road_traffic_act:27:7:0"]}
+{"qid": "v3_026", "query": "어린이 보호구역에서 운전자가 지켜야 할 의무를 알고 싶습니다", "violation_type": "other", "category": "school_zone", "style": "formal", "gold": ["road_traffic_act:12:3:0"]}
+{"qid": "v3_027", "query": "어린이 보호구역 신호기가 없는 횡단보도 일시정지", "violation_type": "other", "category": "school_zone", "style": "keyword", "gold": ["road_traffic_act:27:7:0"]}
+{"qid": "v3_028", "query": "어린이보호구역 안 도로에 주차해 둔 차를 신고하려고 합니다", "violation_type": "other", "category": "school_zone", "style": "situation", "gold": ["road_traffic_act:32:0:8"]}
+{"qid": "v3_029", "query": "앞차에 너무 바짝 붙어서 따라오는 차가 무서웠어요", "violation_type": "other", "category": "distance", "style": "colloquial", "gold": ["road_traffic_act:19:1:0"]}
+{"qid": "v3_030", "query": "앞차가 갑자기 정지할 경우 충돌을 피할 수 있는 거리를 확보하지 않은 차량", "violation_type": "other", "category": "distance", "style": "formal", "gold": ["road_traffic_act:19:1:0"]}
+{"qid": "v3_031", "query": "앞에서 이유 없이 급브레이크를 밟아서 제가 추돌할 뻔했습니다", "violation_type": "other", "category": "distance", "style": "situation", "gold": ["road_traffic_act:19:4:0"]}
+{"qid": "v3_032", "query": "급제동 금지 위반", "violation_type": "other", "category": "distance", "style": "keyword", "gold": ["road_traffic_act:19:4:0"]}
+{"qid": "v3_033", "query": "일반도로 안전거리 미확보 범칙금", "violation_type": "other", "category": "distance", "style": "formal", "gold": ["enforcement_decree:annex8:60"]}
+{"qid": "v3_034", "query": "자전거 옆을 아슬아슬하게 붙어서 지나간 차가 있었어요", "violation_type": "other", "category": "distance", "style": "colloquial", "gold": ["road_traffic_act:19:2:0"]}
+{"qid": "v3_035", "query": "오른쪽으로 추월하는 차가 있었어요", "violation_type": "other", "category": "overtaking", "style": "colloquial", "gold": ["road_traffic_act:21:1:0"]}
+{"qid": "v3_036", "query": "앞지르기를 하려는 모든 차의 운전자는 앞차의 좌측으로 통행하여야 하는 규정", "violation_type": "other", "category": "overtaking", "style": "formal", "gold": ["road_traffic_act:21:1:0"]}
+{"qid": "v3_037", "query": "터널 안에서 앞차를 추월하는 차를 봤습니다", "violation_type": "other", "category": "overtaking", "style": "situation", "gold": ["road_traffic_act:22:3:0"]}
+{"qid": "v3_038", "query": "교차로에서 앞지르기하는 차가 있었어요", "violation_type": "other", "category": "overtaking", "style": "colloquial", "gold": ["road_traffic_act:22:3:0"]}
+{"qid": "v3_039", "query": "앞차가 다른 차를 앞지르고 있는 경우 앞지르기가 금지되는지", "violation_type": "other", "category": "overtaking", "style": "formal", "gold": ["road_traffic_act:22:1:0"]}
+{"qid": "v3_040", "query": "제가 추월당하는 중에 뒤차가 속도를 올려 앞을 가로막았어요", "violation_type": "other", "category": "overtaking", "style": "situation", "gold": ["road_traffic_act:21:4:0"]}
+{"qid": "v3_041", "query": "끼어들기 금지 위반 범칙금", "violation_type": "other", "category": "overtaking", "style": "keyword", "gold": ["enforcement_decree:annex8:49"]}
+{"qid": "v3_042", "query": "서행하고 있는 차 앞으로 끼어든 차가 있었어요", "violation_type": "other", "category": "overtaking", "style": "colloquial", "gold": ["road_traffic_act:23:0:0", "road_traffic_act:22:2:0"]}
+{"qid": "v3_043", "query": "우회전할 때 도로 가장자리가 아니라 넓게 돌아서 들어온 차가 있었어요", "violation_type": "other", "category": "intersection", "style": "colloquial", "gold": ["road_traffic_act:25:1:0"]}
+{"qid": "v3_044", "query": "교차로에서 좌회전하려는 운전자가 지켜야 할 통행방법", "violation_type": "other", "category": "intersection", "style": "formal", "gold": ["road_traffic_act:25:2:0"]}
+{"qid": "v3_045", "query": "정지선 앞에서 서야 하는데 교차로 안에 들어와 꼼짝 못 하고 있는 차", "violation_type": "other", "category": "intersection", "style": "situation", "gold": ["road_traffic_act:25:5:0"]}
+{"qid": "v3_046", "query": "신호 없는 교차로 우측도로 차에 양보", "violation_type": "other", "category": "intersection", "style": "keyword", "gold": ["road_traffic_act:26:3:0"]}
+{"qid": "v3_047", "query": "신호 없는 교차로에서 좌회전하던 차가 직진하는 제 차를 못 가게 막았어요", "violation_type": "other", "category": "intersection", "style": "colloquial", "gold": ["road_traffic_act:26:4:0"]}
+{"qid": "v3_048", "query": "기차 건널목에서 차단기가 내려오는데 그냥 지나간 차가 있어요", "violation_type": "other", "category": "railroad", "style": "colloquial", "gold": ["road_traffic_act:24:2:0"]}
+{"qid": "v3_049", "query": "철길 건널목 앞에서 일시정지하지 않고 통과한 운전자", "violation_type": "other", "category": "railroad", "style": "formal", "gold": ["road_traffic_act:24:1:0"]}
+{"qid": "v3_050", "query": "소화전 바로 앞에 차가 세워져 있어요", "violation_type": "other", "category": "parking", "style": "colloquial", "gold": ["road_traffic_act:32:0:6"]}
+{"qid": "v3_051", "query": "횡단보도로부터 10미터 이내에 정차하거나 주차한 차량", "violation_type": "other", "category": "parking", "style": "formal", "gold": ["road_traffic_act:32:0:5"]}
+{"qid": "v3_052", "query": "교차로 모퉁이에 불법 주차된 차 때문에 시야가 가려요", "violation_type": "other", "category": "parking", "style": "situation", "gold": ["road_traffic_act:32:0:2"]}
+{"qid": "v3_053", "query": "버스 정류장 바로 앞에 주차한 차가 있어서 버스가 못 서요", "violation_type": "other", "category": "parking", "style": "colloquial", "gold": ["road_traffic_act:32:0:4"]}
+{"qid": "v3_054", "query": "안전지대 사방 10미터 이내 정차 금지", "violation_type": "other", "category": "parking", "style": "keyword", "gold": ["road_traffic_act:32:0:3"]}
+{"qid": "v3_055", "query": "터널 안이나 다리 위에 차를 주차한 경우 적용되는 법 조항", "violation_type": "other", "category": "parking", "style": "formal", "gold": ["road_traffic_act:33:0:0"]}
+{"qid": "v3_056", "query": "인도 위에 차를 올려놓고 주차했어요", "violation_type": "other", "category": "parking", "style": "colloquial", "gold": ["road_traffic_act:32:0:1"]}
+{"qid": "v3_057", "query": "정차 주차 금지 위반 범칙금 승용차", "violation_type": "other", "category": "parking", "style": "keyword", "gold": ["enforcement_decree:annex8:29"]}
+{"qid": "v3_058", "query": "도로 우측 가장자리가 아니라 차도 한가운데 비스듬히 주차한 차", "violation_type": "other", "category": "parking", "style": "situation", "gold": ["road_traffic_act:34:0:0"]}
+{"qid": "v3_059", "query": "운전 중에 휴대폰 보면서 가는 차를 봤어요", "violation_type": "other", "category": "driver_duty", "style": "colloquial", "gold": ["road_traffic_act:49:1:10"]}
+{"qid": "v3_060", "query": "운전 중 휴대용 전화 사용 범칙금", "violation_type": "other", "category": "driver_duty", "style": "formal", "gold": ["enforcement_decree:annex8:15"]}
+{"qid": "v3_061", "query": "정차해 있던 차에서 문을 갑자기 열어서 오토바이가 부딪힐 뻔했어요", "violation_type": "other", "category": "driver_duty", "style": "situation", "gold": ["road_traffic_act:49:1:7"]}
+{"qid": "v3_062", "query": "차에서 안전벨트 안 매고 가는 걸 봤습니다", "violation_type": "other", "category": "driver_duty", "style": "colloquial", "gold": ["road_traffic_act:50:1:0"]}
+{"qid": "v3_063", "query": "운전자가 화물 적재함에 사람을 태우고 운행하는 행위", "violation_type": "other", "category": "driver_duty", "style": "formal", "gold": ["road_traffic_act:49:1:12"]}
+{"qid": "v3_064", "query": "트럭이 짐을 제대로 묶지 않아 도로에 짐이 떨어졌습니다", "violation_type": "other", "category": "driver_duty", "style": "situation", "gold": ["road_traffic_act:39:4:0"]}
+{"qid": "v3_065", "query": "차 안에서 아이를 안고 운전하는 사람이 있었어요", "violation_type": "other", "category": "driver_duty", "style": "colloquial", "gold": ["road_traffic_act:39:5:0"]}
+{"qid": "v3_066", "query": "여러 대가 줄지어서 도로에서 곡예 운전하며 달리고 있어요", "violation_type": "other", "category": "reckless", "style": "colloquial", "gold": ["road_traffic_act:46:1:0"]}
+{"qid": "v3_067", "query": "신호위반 중앙선 침범 급제동을 연달아 하여 다른 사람에게 위협을 가하는 난폭운전", "violation_type": "other", "category": "reckless", "style": "formal", "gold": ["road_traffic_act:46의3:0:0"]}
+{"qid": "v3_068", "query": "오토바이 수십 대가 떼를 지어 도로를 막고 폭주합니다", "violation_type": "other", "category": "reckless", "style": "situation", "gold": ["road_traffic_act:46:1:0", "road_traffic_act:150:0:1"]}
+{"qid": "v3_069", "query": "공동 위험행위 처벌", "violation_type": "other", "category": "reckless", "style": "keyword", "gold": ["road_traffic_act:150:0:1"]}
+{"qid": "v3_070", "query": "술 마시고 운전하는 것 같은 차가 비틀거리며 가요", "violation_type": "other", "category": "drunk_license", "style": "colloquial", "gold": ["road_traffic_act:44:1:0"]}
+{"qid": "v3_071", "query": "운전이 금지되는 술에 취한 상태의 혈중알코올농도 기준", "violation_type": "other", "category": "drunk_license", "style": "formal", "gold": ["road_traffic_act:44:4:0"]}
+{"qid": "v3_072", "query": "무면허 운전 금지", "violation_type": "other", "category": "drunk_license", "style": "keyword", "gold": ["road_traffic_act:43:0:0"]}
+{"qid": "v3_073", "query": "약을 먹고 졸린 상태로 운전하는 운전자는 어떤 규정에 해당하나요", "violation_type": "other", "category": "drunk_license", "style": "situation", "gold": ["road_traffic_act:45:1:0"]}
+{"qid": "v3_074", "query": "고속도로 갓길로 달려서 앞서가는 차가 있었어요", "violation_type": "other", "category": "highway", "style": "colloquial", "gold": ["road_traffic_act:60:1:0"]}
+{"qid": "v3_075", "query": "고속도로에서 자동차의 운전자가 정차하거나 주차시켜서는 안 되는 경우", "violation_type": "other", "category": "highway", "style": "formal", "gold": ["road_traffic_act:64:0:0"]}
+{"qid": "v3_076", "query": "고속도로에 사람이 걸어서 건너가고 있었습니다", "violation_type": "other", "category": "highway", "style": "situation", "gold": ["road_traffic_act:63:0:0"]}
+{"qid": "v3_077", "query": "고속도로 진입 시 우선순위", "violation_type": "other", "category": "highway", "style": "keyword", "gold": ["road_traffic_act:65:1:0"]}
+{"qid": "v3_078", "query": "사고 내고 그냥 도망간 차가 있어요", "violation_type": "other", "category": "accident", "style": "colloquial", "gold": ["road_traffic_act:54:1:0", "road_traffic_act:148:0:0"]}
+{"qid": "v3_079", "query": "교통사고 발생 시 운전자가 즉시 정차하여 취해야 할 조치", "violation_type": "other", "category": "accident", "style": "formal", "gold": ["road_traffic_act:54:1:0"]}
+{"qid": "v3_080", "query": "주차된 차를 긁고 연락처도 안 남기고 갔습니다", "violation_type": "other", "category": "accident", "style": "situation", "gold": ["road_traffic_act:54:1:0", "road_traffic_act:156:0:10"]}
+{"qid": "v3_081", "query": "범칙금 납부통고서를 받으면 며칠 이내에 내야 하나요", "violation_type": "other", "category": "penalty", "style": "formal", "gold": ["road_traffic_act:164:1:0"]}
+{"qid": "v3_082", "query": "납부기간에 범칙금을 내지 않은 경우 가산금", "violation_type": "other", "category": "penalty", "style": "formal", "gold": ["road_traffic_act:164:2:0"]}
+{"qid": "v3_083", "query": "통고처분이란 무엇인가요", "violation_type": "other", "category": "penalty", "style": "formal", "gold": ["road_traffic_act:163:1:0"]}
+{"qid": "v3_084", "query": "범칙행위 범칙자 범칙금 정의", "violation_type": "other", "category": "penalty", "style": "keyword", "gold": ["road_traffic_act:162:1:0", "road_traffic_act:162:2:0", "road_traffic_act:162:3:0"]}
+{"qid": "v3_085", "query": "20만원 이하의 벌금이나 구류 또는 과료에 처하는 경우", "violation_type": "other", "category": "penalty", "style": "formal", "gold": ["road_traffic_act:156:0:0", "road_traffic_act:157:0:0"]}
+{"qid": "v3_086", "query": "좌석안전띠 미착용 범칙금", "violation_type": "other", "category": "penalty", "style": "keyword", "gold": ["enforcement_decree:annex8:56"]}
+{"qid": "v3_087", "query": "무인 단속 장비에 적발된 경우 운전자를 알 수 없을 때 차 소유자에게 과태료를 부과하는 규정", "violation_type": "other", "category": "penalty", "style": "formal", "gold": ["road_traffic_act:160:3:0"]}
+{"qid": "v3_088", "query": "중앙선 침범 통행구분 위반 범칙금", "violation_type": "other", "category": "penalty", "style": "keyword", "gold": ["enforcement_decree:annex8:5"]}
+{"qid": "v3_089", "query": "진로변경 금지 장소 진로변경 범칙금", "violation_type": "other", "category": "penalty", "style": "keyword", "gold": ["enforcement_decree:annex8:45"]}
+{"qid": "v3_090", "query": "철길건널목 통과방법 위반 범칙금 승용자동차", "violation_type": "other", "category": "penalty", "style": "formal", "gold": ["enforcement_decree:annex8:10"]}
+{"qid": "v3_091", "query": "도로교통법에서 중앙선이란 무엇인가", "violation_type": "other", "category": "definition", "style": "formal", "gold": ["road_traffic_act:2:0:5"]}
+{"qid": "v3_092", "query": "차로와 차선의 뜻", "violation_type": "other", "category": "definition", "style": "formal", "gold": ["road_traffic_act:2:0:6", "road_traffic_act:2:0:7"]}
+{"qid": "v3_093", "query": "횡단보도의 정의", "violation_type": "other", "category": "definition", "style": "formal", "gold": ["road_traffic_act:2:0:12"]}
+{"qid": "v3_094", "query": "서행의 뜻", "violation_type": "other", "category": "definition", "style": "formal", "gold": ["road_traffic_act:2:0:28"]}
+{"qid": "v3_095", "query": "일시정지의 정의", "violation_type": "other", "category": "definition", "style": "formal", "gold": ["road_traffic_act:2:0:30"]}
+{"qid": "v3_096", "query": "안전지대는 어떤 곳을 말하나요", "violation_type": "other", "category": "definition", "style": "formal", "gold": ["road_traffic_act:2:0:14"]}
+{"qid": "v3_097", "query": "신호도 무시하고 중앙선까지 넘으면서 마구 달리는 차를 계속 신고하고 싶어요", "violation_type": "other", "category": "hard", "style": "situation", "gold": ["road_traffic_act:46의3:0:0", "road_traffic_act:46의3:0:1", "road_traffic_act:46의3:0:2"]}
+{"qid": "v3_098", "query": "실선인데 오른쪽에서 끼어들면서 앞차를 추월까지 했어요", "violation_type": "lane_change", "category": "hard", "style": "situation", "gold": ["road_traffic_act:14:5:0", "road_traffic_act:21:1:0"]}
+{"qid": "v3_099", "query": "차선 바꾸려고 깜빡이 켰는데 뒤차가 속도를 높여서 못 들어오게 막았어요", "violation_type": "other", "category": "hard", "style": "colloquial", "gold": ["road_traffic_act:19:3:0", "road_traffic_act:21:4:0"]}
+{"qid": "v3_100", "query": "어린이집 앞에서 횡단보도 정지선을 넘어 서 있던 차 때문에 아이들이 돌아서 건넜어요", "violation_type": "other", "category": "hard", "style": "situation", "gold": ["road_traffic_act:27:7:0", "road_traffic_act:12:3:0"]}

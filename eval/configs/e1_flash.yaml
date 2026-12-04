@@ -1,0 +1,9 @@
+experiment: e1_flash
+split: dev
+fps: 5
+media_resolution: low
+prompt_version: v1
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 20
+max_requests: 3

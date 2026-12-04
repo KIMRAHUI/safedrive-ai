@@ -1,0 +1,16 @@
+# E4b 사전 시험: 유형 힌트가 실제로 전달되는지 2개 클립으로 확인 (Claude 작성, 2026-10-08)
+# 양성 1개(lane_change 힌트) + 위반 없는 영상 1개(center_line 힌트)
+experiment: e4b_probe_hint
+model: gemini-3.5-flash-lite
+split: dev
+fps: 5
+media_resolution: high
+prompt_version: v2
+type_hint_file: eval/datasets/video_v1_type_hints.json
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 5
+max_requests: 4
+clip_ids:
+  - "20230222_일반도로진로변경위반_0000000013"
+  - "20230222_적색신호시직진_0000000005"

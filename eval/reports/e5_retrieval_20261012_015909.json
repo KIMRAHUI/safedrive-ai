@@ -1,0 +1,4839 @@
+{
+  "timestamp": "20261012_015909",
+  "dataset": "law_queries_v2.jsonl",
+  "dataset_md5": "74cffadd75215ba3b0d075aba5cbc6ea",
+  "kb_version": 2,
+  "query_embedding_api_calls": 0,
+  "summary_metrics": {
+    "fixed": {
+      "hit@1": 0.425,
+      "hit@3": 0.425,
+      "hit@5": 0.425,
+      "hit@8": 0.425,
+      "mrr": 0.425
+    },
+    "bm25": {
+      "hit@1": 0.075,
+      "hit@3": 0.075,
+      "hit@5": 0.075,
+      "hit@8": 0.075,
+      "mrr": 0.075
+    },
+    "vector": {
+      "hit@1": 0.05,
+      "hit@3": 0.075,
+      "hit@5": 0.075,
+      "hit@8": 0.075,
+      "mrr": 0.0625
+    },
+    "hybrid": {
+      "hit@1": 0.05,
+      "hit@3": 0.075,
+      "hit@5": 0.075,
+      "hit@8": 0.075,
+      "mrr": 0.0625
+    },
+    "type_hybrid": {
+      "hit@1": 0.45,
+      "hit@3": 0.5,
+      "hit@5": 0.5,
+      "hit@8": 0.5,
+      "mrr": 0.4708
+    }
+  },
+  "bundle_comparison": {
+    "fixed": {
+      "coverage": 0.425,
+      "avg_size": 0.6
+    },
+    "hybrid_top8": {
+      "coverage": 0.075,
+      "avg_size": 8.0
+    },
+    "bundle": {
+      "coverage": 0.5,
+      "avg_size": 6.2
+    }
+  },
+  "category_metrics": {
+    "basic_center": {
+      "fixed": 1.0,
+      "bm25": 0.0,
+      "vector": 0.0,
+      "hybrid": 0.0,
+      "type_hybrid": 1.0,
+      "bundle_coverage": 1.0
+    },
+    "basic_lane": {
+      "fixed": 1.0,
+      "bm25": 0.0,
+      "vector": 0.0,
+      "hybrid": 0.0,
+      "type_hybrid": 1.0,
+      "bundle_coverage": 1.0
+    },
+    "definition": {
+      "fixed": 0.0,
+      "bm25": 0.0,
+      "vector": 0.0,
+      "hybrid": 0.0,
+      "type_hybrid": 0.0,
+      "bundle_coverage": 0.0
+    },
+    "exception": {
+      "fixed": 0.2,
+      "bm25": 0.0,
+      "vector": 0.0,
+      "hybrid": 0.0,
+      "type_hybrid": 0.2,
+      "bundle_coverage": 0.2
+    },
+    "penalty": {
+      "fixed": 0.0,
+      "bm25": 0.5,
+      "vector": 0.5,
+      "hybrid": 0.5,
+      "type_hybrid": 0.5,
+      "bundle_coverage": 0.5
+    },
+    "related": {
+      "fixed": 0.0,
+      "bm25": 0.0,
+      "vector": 0.0,
+      "hybrid": 0.0,
+      "type_hybrid": 0.0,
+      "bundle_coverage": 0.0
+    }
+  },
+  "per_query_results": [
+    {
+      "qid": "q01",
+      "query": "실선이 그어진 곳에서 옆 차로로 차선을 바꿨어요",
+      "violation_type": "lane_change",
+      "category": "basic_lane",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:31의2",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:3의3",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:1"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:52"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:31의2",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:3의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:31의2",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:39"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:31의2",
+          "enforcement_decree:annex8:52"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:20",
+        "enforcement_decree:annex8:47"
+      ]
+    },
+    {
+      "qid": "q02",
+      "query": "흰색 실선을 넘어서 제 앞으로 끼어들었습니다",
+      "violation_type": "lane_change",
+      "category": "basic_lane",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:49"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:49",
+          "enforcement_decree:annex8:14",
+          "enforcement_decree:annex8:5의2",
+          "enforcement_decree:annex8:1",
+          "enforcement_decree:annex8:10"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:49",
+        "enforcement_decree:annex8:14",
+        "enforcement_decree:annex8:5의2"
+      ]
+    },
+    {
+      "qid": "q03",
+      "query": "터널 안에서 실선을 무시하고 차로를 변경했어요",
+      "violation_type": "lane_change",
+      "category": "basic_lane",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:33",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:42"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:5"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:52",
+          "enforcement_decree:annex8:22",
+          "enforcement_decree:annex8:39"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:47",
+        "enforcement_decree:annex8:20"
+      ]
+    },
+    {
+      "qid": "q04",
+      "query": "교차로 직전 진로변경 금지 구간에서 차선을 바꿨습니다",
+      "violation_type": "lane_change",
+      "category": "basic_lane",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:25",
+            "enforcement_decree:annex8:26",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:25의2",
+            "enforcement_decree:annex8:29"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:25",
+            "enforcement_decree:annex8:26"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:25",
+            "enforcement_decree:annex8:26",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:25의2",
+            "enforcement_decree:annex8:29"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:25",
+            "enforcement_decree:annex8:26",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:25의2"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:52",
+          "enforcement_decree:annex8:25",
+          "enforcement_decree:annex8:26",
+          "enforcement_decree:annex8:10의2"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:47",
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:52"
+      ]
+    },
+    {
+      "qid": "q05",
+      "query": "고속도로 나들목 앞 실선 구간에서 갑자기 끼어들었어요",
+      "violation_type": "lane_change",
+      "category": "basic_lane",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:43"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:42"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:43"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:49",
+          "enforcement_decree:annex8:42",
+          "enforcement_decree:annex8:14",
+          "enforcement_decree:annex8:5의2",
+          "enforcement_decree:annex8:39"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:49",
+        "enforcement_decree:annex8:42",
+        "enforcement_decree:annex8:14"
+      ]
+    },
+    {
+      "qid": "q06",
+      "query": "진로 변경이 금지된 곳에서 진로를 바꾼 차량을 신고합니다",
+      "violation_type": "lane_change",
+      "category": "basic_lane",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:3의3",
+            "enforcement_decree:annex8:31의2",
+            "enforcement_decree:annex8:30",
+            "enforcement_decree:annex8:49"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:49"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:3의3",
+            "enforcement_decree:annex8:31의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:3의3"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:52",
+          "enforcement_decree:annex8:49",
+          "enforcement_decree:annex8:7",
+          "enforcement_decree:annex8:29"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:47",
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:52"
+      ]
+    },
+    {
+      "qid": "q07",
+      "query": "차선 변경하면 안 되는 흰 실선 구간인데 넘어왔어요",
+      "violation_type": "lane_change",
+      "category": "basic_lane",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:52"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:1"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:52",
+          "enforcement_decree:annex8:64의4",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:67"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:47",
+        "enforcement_decree:annex8:52"
+      ]
+    },
+    {
+      "qid": "q08",
+      "query": "차로를 바꾸면 안 된다는 표시가 있는데 무시하고 들어왔습니다",
+      "violation_type": "lane_change",
+      "category": "basic_lane",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:15의2",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:64의3",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:15의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:49"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:15의2",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:64의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:15의2",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:49"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:15의2",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:52",
+          "enforcement_decree:annex8:65"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:15의2",
+        "enforcement_decree:annex8:47"
+      ]
+    },
+    {
+      "qid": "q09",
+      "query": "중앙선을 넘어서 앞차를 추월했어요",
+      "violation_type": "center_line",
+      "category": "basic_center",
+      "gold": [
+        "road_traffic_act:13:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:3의4",
+            "enforcement_decree:annex8:1의3",
+            "enforcement_decree:annex8:비고"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:62"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:8",
+          "enforcement_decree:annex8:14",
+          "enforcement_decree:annex8:9",
+          "enforcement_decree:annex8:5의2",
+          "enforcement_decree:annex8:24"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:8",
+        "enforcement_decree:annex8:14"
+      ]
+    },
+    {
+      "qid": "q10",
+      "query": "노란 실선을 넘어 반대편 차로로 달렸습니다",
+      "violation_type": "center_line",
+      "category": "basic_center",
+      "gold": [
+        "road_traffic_act:13:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:22"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:7"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:9"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:22",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:8",
+          "enforcement_decree:annex8:39"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:22",
+        "enforcement_decree:annex8:5"
+      ]
+    },
+    {
+      "qid": "q11",
+      "query": "황색 이중 실선을 넘어 유턴했어요",
+      "violation_type": "center_line",
+      "category": "basic_center",
+      "gold": [
+        "road_traffic_act:13:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:12의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:40"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:7",
+          "enforcement_decree:annex8:40",
+          "enforcement_decree:annex8:1",
+          "enforcement_decree:annex8:10",
+          "enforcement_decree:annex8:10의2"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:7",
+        "enforcement_decree:annex8:40",
+        "enforcement_decree:annex8:5"
+      ]
+    },
+    {
+      "qid": "q12",
+      "query": "맞은편 상가로 들어가려고 중앙선을 넘어 좌회전했어요",
+      "violation_type": "center_line",
+      "category": "basic_center",
+      "gold": [
+        "road_traffic_act:13:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:12의2",
+            "enforcement_decree:annex8:12의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:7"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:12의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:7",
+          "enforcement_decree:annex8:1",
+          "enforcement_decree:annex8:10",
+          "enforcement_decree:annex8:10의2",
+          "enforcement_decree:annex8:11"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:7",
+        "enforcement_decree:annex8:1"
+      ]
+    },
+    {
+      "qid": "q13",
+      "query": "배달 오토바이가 중앙선을 넘어 역주행했습니다",
+      "violation_type": "center_line",
+      "category": "basic_center",
+      "gold": [
+        "road_traffic_act:13:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:12의2",
+            "enforcement_decree:annex8:12의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:7"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:12의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:7",
+          "enforcement_decree:annex8:1",
+          "enforcement_decree:annex8:10",
+          "enforcement_decree:annex8:10의2",
+          "enforcement_decree:annex8:11"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:7",
+        "enforcement_decree:annex8:1"
+      ]
+    },
+    {
+      "qid": "q14",
+      "query": "중앙선을 침범해서 마주 오던 차와 부딪힐 뻔했어요",
+      "violation_type": "center_line",
+      "category": "basic_center",
+      "gold": [
+        "road_traffic_act:13:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:3의4",
+            "enforcement_decree:annex8:1의3",
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:45"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:3의4",
+            "enforcement_decree:annex8:1의3",
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:45"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:3의4",
+            "enforcement_decree:annex8:1의3",
+            "enforcement_decree:annex8:비고"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:61",
+          "enforcement_decree:annex8:62",
+          "enforcement_decree:annex8:3",
+          "enforcement_decree:annex8:3의4",
+          "enforcement_decree:annex8:1의3"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:61",
+        "enforcement_decree:annex8:62"
+      ]
+    },
+    {
+      "qid": "q15",
+      "query": "도로 중앙의 오른쪽으로 다니지 않고 반대 차로로 통행했습니다",
+      "violation_type": "center_line",
+      "category": "basic_center",
+      "gold": [
+        "road_traffic_act:13:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:25"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:8"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:12"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:39"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:7",
+          "enforcement_decree:annex8:22",
+          "enforcement_decree:annex8:8"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:20"
+      ]
+    },
+    {
+      "qid": "q16",
+      "query": "앞차가 느리다고 노란 선을 넘어 앞질렀어요",
+      "violation_type": "center_line",
+      "category": "basic_center",
+      "gold": [
+        "road_traffic_act:13:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:3의4"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:9"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:62"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:8",
+          "enforcement_decree:annex8:24",
+          "enforcement_decree:annex8:9",
+          "enforcement_decree:annex8:14",
+          "enforcement_decree:annex8:5의2"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:8",
+        "enforcement_decree:annex8:24",
+        "enforcement_decree:annex8:9"
+      ]
+    },
+    {
+      "qid": "q17",
+      "query": "도로공사 장애물 때문에 실선 구간에서 차로를 바꾼 경우에도 위반인가요",
+      "violation_type": "lane_change",
+      "category": "exception",
+      "gold": [
+        "road_traffic_act:14:5:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:1의3",
+            "enforcement_decree:annex8:1의2",
+            "enforcement_decree:annex8:64의4"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:5"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:1의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:67",
+          "enforcement_decree:annex8:39"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:20",
+        "enforcement_decree:annex8:47"
+      ]
+    },
+    {
+      "qid": "q18",
+      "query": "일방통행 도로에서 도로 왼쪽으로 다니는 건 괜찮나요",
+      "violation_type": "center_line",
+      "category": "exception",
+      "gold": [
+        "road_traffic_act:13:4:1"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:43",
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:60"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:43",
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:60"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:43",
+            "enforcement_decree:annex8:19"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:66",
+          "enforcement_decree:annex8:12",
+          "enforcement_decree:annex8:65",
+          "enforcement_decree:annex8:40",
+          "enforcement_decree:annex8:41"
+        ],
+        "total_chunks": 7,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:66",
+        "enforcement_decree:annex8:12",
+        "enforcement_decree:annex8:65"
+      ]
+    },
+    {
+      "qid": "q19",
+      "query": "도로가 파손돼서 오른쪽으로 갈 수 없어 중앙선을 넘었어요",
+      "violation_type": "center_line",
+      "category": "exception",
+      "gold": [
+        "road_traffic_act:13:4:2"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:40"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:68",
+          "enforcement_decree:annex8:67",
+          "enforcement_decree:annex8:66",
+          "enforcement_decree:annex8:12",
+          "enforcement_decree:annex8:65"
+        ],
+        "total_chunks": 7,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:68",
+        "enforcement_decree:annex8:67"
+      ]
+    },
+    {
+      "qid": "q20",
+      "query": "도로 오른쪽 폭이 좁아 차가 다니기 어려울 때 도로 중앙으로 통행해도 되나요",
+      "violation_type": "center_line",
+      "category": "exception",
+      "gold": [
+        "road_traffic_act:13:4:4"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:3의4"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:3의4"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:66"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:61",
+          "enforcement_decree:annex8:62",
+          "enforcement_decree:annex8:67",
+          "enforcement_decree:annex8:3"
+        ],
+        "total_chunks": 7,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:61",
+        "enforcement_decree:annex8:62"
+      ]
+    },
+    {
+      "qid": "q21",
+      "query": "오른쪽 폭이 6미터가 안 되는 도로에서 앞지르려고 중앙선을 넘었습니다",
+      "violation_type": "center_line",
+      "category": "exception",
+      "gold": [
+        "road_traffic_act:13:4:3"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:12의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:5"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:12의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:19"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:8",
+          "enforcement_decree:annex8:9",
+          "enforcement_decree:annex8:67",
+          "enforcement_decree:annex8:24",
+          "enforcement_decree:annex8:12"
+        ],
+        "total_chunks": 7,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:8",
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:9"
+      ]
+    },
+    {
+      "qid": "q22",
+      "query": "진로변경 금지를 위반하면 어떤 벌칙을 받나요",
+      "violation_type": "lane_change",
+      "category": "penalty",
+      "gold": [
+        "road_traffic_act:156:0:1",
+        "enforcement_decree:annex8:45"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:14:5:0"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:30",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:7"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 0.5,
+          "gold_rank": 2
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:21",
+            "enforcement_decree:annex8:48",
+            "enforcement_decree:annex8:29"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 0.5,
+          "gold_rank": 2
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:14:5:0",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:21",
+            "enforcement_decree:annex8:48"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 0.3333333333333333,
+          "gold_rank": 3
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:14:5:0",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:52",
+          "enforcement_decree:annex8:49",
+          "enforcement_decree:annex8:24",
+          "enforcement_decree:annex8:21"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:47",
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:52"
+      ]
+    },
+    {
+      "qid": "q23",
+      "query": "중앙선 침범은 어떤 벌금이나 처벌을 받나요",
+      "violation_type": "center_line",
+      "category": "penalty",
+      "gold": [
+        "road_traffic_act:156:0:1",
+        "enforcement_decree:annex8:5"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:12의2",
+            "enforcement_decree:annex8:12의3"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:9"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:8"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:10의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 0.5,
+          "gold_rank": 2
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:1",
+          "enforcement_decree:annex8:22",
+          "enforcement_decree:annex8:10",
+          "enforcement_decree:annex8:7"
+        ],
+        "total_chunks": 7,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:1"
+      ]
+    },
+    {
+      "qid": "q24",
+      "query": "고속도로에서 고의로 중앙선을 넘으면 처벌이 어떻게 되나요",
+      "violation_type": "center_line",
+      "category": "penalty",
+      "gold": [
+        "road_traffic_act:153:2:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [
+            "road_traffic_act:13:3:0"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:43",
+            "enforcement_decree:annex8:19"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:22"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:67",
+            "enforcement_decree:annex8:45"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "road_traffic_act:13:3:0",
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:67"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "road_traffic_act:13:3:0",
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:42",
+          "enforcement_decree:annex8:40",
+          "enforcement_decree:annex8:39",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:19"
+        ],
+        "total_chunks": 7,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:42",
+        "enforcement_decree:annex8:40"
+      ]
+    },
+    {
+      "qid": "q25",
+      "query": "범칙행위가 무엇을 말하나요",
+      "violation_type": null,
+      "category": "penalty",
+      "gold": [
+        "road_traffic_act:162:1:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:35",
+            "enforcement_decree:annex8:4",
+            "enforcement_decree:annex8:33",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:27",
+            "enforcement_decree:annex8:21",
+            "enforcement_decree:annex8:4",
+            "enforcement_decree:annex8:31",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:1의3",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:1"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:4",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:27",
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:21",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:4",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:27",
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:21",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:4",
+          "enforcement_decree:annex8:1",
+          "enforcement_decree:annex8:22",
+          "enforcement_decree:annex8:27",
+          "enforcement_decree:annex8:비고"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:4",
+        "enforcement_decree:annex8:1",
+        "enforcement_decree:annex8:22"
+      ]
+    },
+    {
+      "qid": "q26",
+      "query": "범칙금 액수는 어디에 정해져 있나요",
+      "violation_type": null,
+      "category": "penalty",
+      "gold": [
+        "enforcement_decree:93:1:0",
+        "enforcement_decree:annex8:1",
+        "enforcement_decree:annex8:1의2",
+        "enforcement_decree:annex8:1의3",
+        "enforcement_decree:annex8:1의4",
+        "enforcement_decree:annex8:1의5",
+        "enforcement_decree:annex8:2",
+        "enforcement_decree:annex8:3",
+        "enforcement_decree:annex8:3의2",
+        "enforcement_decree:annex8:3의3",
+        "enforcement_decree:annex8:3의4",
+        "enforcement_decree:annex8:4",
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:5의2",
+        "enforcement_decree:annex8:6",
+        "enforcement_decree:annex8:7",
+        "enforcement_decree:annex8:8",
+        "enforcement_decree:annex8:9",
+        "enforcement_decree:annex8:10",
+        "enforcement_decree:annex8:10의2",
+        "enforcement_decree:annex8:11",
+        "enforcement_decree:annex8:12",
+        "enforcement_decree:annex8:12의2",
+        "enforcement_decree:annex8:12의3",
+        "enforcement_decree:annex8:13",
+        "enforcement_decree:annex8:14",
+        "enforcement_decree:annex8:15",
+        "enforcement_decree:annex8:15의2",
+        "enforcement_decree:annex8:15의3",
+        "enforcement_decree:annex8:16",
+        "enforcement_decree:annex8:17",
+        "enforcement_decree:annex8:18",
+        "enforcement_decree:annex8:19",
+        "enforcement_decree:annex8:20",
+        "enforcement_decree:annex8:21",
+        "enforcement_decree:annex8:22",
+        "enforcement_decree:annex8:22의2",
+        "enforcement_decree:annex8:23",
+        "enforcement_decree:annex8:24",
+        "enforcement_decree:annex8:25",
+        "enforcement_decree:annex8:25의2",
+        "enforcement_decree:annex8:26",
+        "enforcement_decree:annex8:27",
+        "enforcement_decree:annex8:28",
+        "enforcement_decree:annex8:29",
+        "enforcement_decree:annex8:30",
+        "enforcement_decree:annex8:31",
+        "enforcement_decree:annex8:31의2",
+        "enforcement_decree:annex8:32",
+        "enforcement_decree:annex8:33",
+        "enforcement_decree:annex8:34",
+        "enforcement_decree:annex8:35",
+        "enforcement_decree:annex8:36",
+        "enforcement_decree:annex8:37",
+        "enforcement_decree:annex8:38",
+        "enforcement_decree:annex8:38의2",
+        "enforcement_decree:annex8:38의3",
+        "enforcement_decree:annex8:39",
+        "enforcement_decree:annex8:40",
+        "enforcement_decree:annex8:41",
+        "enforcement_decree:annex8:42",
+        "enforcement_decree:annex8:43",
+        "enforcement_decree:annex8:44",
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:46",
+        "enforcement_decree:annex8:47",
+        "enforcement_decree:annex8:48",
+        "enforcement_decree:annex8:49",
+        "enforcement_decree:annex8:50",
+        "enforcement_decree:annex8:51",
+        "enforcement_decree:annex8:52",
+        "enforcement_decree:annex8:53",
+        "enforcement_decree:annex8:54",
+        "enforcement_decree:annex8:55",
+        "enforcement_decree:annex8:56",
+        "enforcement_decree:annex8:57",
+        "enforcement_decree:annex8:57의2",
+        "enforcement_decree:annex8:58",
+        "enforcement_decree:annex8:59",
+        "enforcement_decree:annex8:60",
+        "enforcement_decree:annex8:61",
+        "enforcement_decree:annex8:62",
+        "enforcement_decree:annex8:62의2",
+        "enforcement_decree:annex8:63",
+        "enforcement_decree:annex8:64",
+        "enforcement_decree:annex8:64의2",
+        "enforcement_decree:annex8:64의3",
+        "enforcement_decree:annex8:64의4",
+        "enforcement_decree:annex8:65",
+        "enforcement_decree:annex8:66",
+        "enforcement_decree:annex8:67",
+        "enforcement_decree:annex8:68"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:17",
+            "enforcement_decree:annex8:18",
+            "enforcement_decree:annex8:28",
+            "enforcement_decree:annex8:38",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:64의2"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:15의2",
+            "enforcement_decree:annex8:57",
+            "enforcement_decree:annex8:31",
+            "enforcement_decree:annex8:4",
+            "enforcement_decree:annex8:2",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:30"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:4",
+            "enforcement_decree:annex8:30",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:31",
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:15의2",
+            "enforcement_decree:annex8:17",
+            "enforcement_decree:annex8:57"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:4",
+            "enforcement_decree:annex8:30",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:31",
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:15의2",
+            "enforcement_decree:annex8:17",
+            "enforcement_decree:annex8:57"
+          ],
+          "hits": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "8": 1.0
+          },
+          "mrr": 1.0,
+          "gold_rank": 1
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:4",
+          "enforcement_decree:annex8:30",
+          "enforcement_decree:annex8:1",
+          "enforcement_decree:annex8:31",
+          "enforcement_decree:annex8:1의4"
+        ],
+        "total_chunks": 5,
+        "has_gold": 1.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:4",
+        "enforcement_decree:annex8:30",
+        "enforcement_decree:annex8:1"
+      ]
+    },
+    {
+      "qid": "q27",
+      "query": "어린이보호구역에서 위반하면 범칙금이 달라지나요",
+      "violation_type": null,
+      "category": "penalty",
+      "gold": [
+        "enforcement_decree:93:2:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:3의2",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:58",
+            "enforcement_decree:annex8:1의2",
+            "enforcement_decree:annex8:38의2",
+            "enforcement_decree:annex8:57",
+            "enforcement_decree:annex8:27"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:3의2",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:1의2",
+            "enforcement_decree:annex8:58",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:27"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:3의2",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:1의2",
+            "enforcement_decree:annex8:58",
+            "enforcement_decree:annex8:27",
+            "enforcement_decree:annex8:38의2",
+            "enforcement_decree:annex8:57"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:3의2",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:1의2",
+            "enforcement_decree:annex8:58",
+            "enforcement_decree:annex8:27",
+            "enforcement_decree:annex8:38의2",
+            "enforcement_decree:annex8:57"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:3의2",
+          "enforcement_decree:annex8:14",
+          "enforcement_decree:annex8:11",
+          "enforcement_decree:annex8:1의2",
+          "enforcement_decree:annex8:58"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:3의2",
+        "enforcement_decree:annex8:14",
+        "enforcement_decree:annex8:11"
+      ]
+    },
+    {
+      "qid": "q28",
+      "query": "중앙선의 법적인 정의가 뭔가요",
+      "violation_type": null,
+      "category": "definition",
+      "gold": [
+        "road_traffic_act:2:0:5"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:64의2",
+            "enforcement_decree:annex8:1의5",
+            "enforcement_decree:annex8:67"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:5"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:64의2",
+            "enforcement_decree:annex8:1의5",
+            "enforcement_decree:annex8:67"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:5",
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:64의2",
+            "enforcement_decree:annex8:1의5",
+            "enforcement_decree:annex8:67"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:5",
+          "enforcement_decree:annex8:1의4",
+          "enforcement_decree:annex8:66",
+          "enforcement_decree:annex8:68",
+          "enforcement_decree:annex8:64의4"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:5",
+        "enforcement_decree:annex8:1의4",
+        "enforcement_decree:annex8:66"
+      ]
+    },
+    {
+      "qid": "q29",
+      "query": "안전표지란 무엇인가요",
+      "violation_type": null,
+      "category": "definition",
+      "gold": [
+        "road_traffic_act:2:0:16"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:3의3",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:58",
+            "enforcement_decree:annex8:34",
+            "enforcement_decree:annex8:53",
+            "enforcement_decree:annex8:54",
+            "enforcement_decree:annex8:60",
+            "enforcement_decree:annex8:23"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:3의3",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:58",
+            "enforcement_decree:annex8:34",
+            "enforcement_decree:annex8:53",
+            "enforcement_decree:annex8:54",
+            "enforcement_decree:annex8:60",
+            "enforcement_decree:annex8:23"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:3의3",
+            "enforcement_decree:annex8:29",
+            "enforcement_decree:annex8:58",
+            "enforcement_decree:annex8:34",
+            "enforcement_decree:annex8:53",
+            "enforcement_decree:annex8:54",
+            "enforcement_decree:annex8:60",
+            "enforcement_decree:annex8:23"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:3의3",
+          "enforcement_decree:annex8:29",
+          "enforcement_decree:annex8:58",
+          "enforcement_decree:annex8:34",
+          "enforcement_decree:annex8:53"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:3의3",
+        "enforcement_decree:annex8:29",
+        "enforcement_decree:annex8:58"
+      ]
+    },
+    {
+      "qid": "q30",
+      "query": "차로와 차선은 어떻게 다른가요",
+      "violation_type": null,
+      "category": "definition",
+      "gold": [
+        "road_traffic_act:2:0:6",
+        "road_traffic_act:2:0:7"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:45"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:39",
+          "enforcement_decree:annex8:22",
+          "enforcement_decree:annex8:1"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:20",
+        "enforcement_decree:annex8:39"
+      ]
+    },
+    {
+      "qid": "q31",
+      "query": "앞지르기는 법에서 어떤 뜻인가요",
+      "violation_type": null,
+      "category": "definition",
+      "gold": [
+        "road_traffic_act:2:0:29"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:64의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:9"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:64의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:1의4",
+            "enforcement_decree:annex8:66",
+            "enforcement_decree:annex8:68",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:64의2"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:8",
+          "enforcement_decree:annex8:9",
+          "enforcement_decree:annex8:24",
+          "enforcement_decree:annex8:1의4",
+          "enforcement_decree:annex8:66"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:8",
+        "enforcement_decree:annex8:9",
+        "enforcement_decree:annex8:24"
+      ]
+    },
+    {
+      "qid": "q32",
+      "query": "깜빡이를 켜지 않고 차선을 바꿨어요",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "road_traffic_act:38:1:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:12",
+            "enforcement_decree:annex8:12의2",
+            "enforcement_decree:annex8:12의3",
+            "enforcement_decree:annex8:13"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:49"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:49",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:52",
+          "enforcement_decree:annex8:1",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:10",
+          "enforcement_decree:annex8:45"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:52",
+        "enforcement_decree:annex8:1",
+        "enforcement_decree:annex8:47"
+      ]
+    },
+    {
+      "qid": "q33",
+      "query": "차선을 바꾸면서 옆 차로에서 오던 차의 진행을 방해했습니다",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "road_traffic_act:19:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:25의2",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:52"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:25의2",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:47",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:52",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:25의2",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:47",
+          "enforcement_decree:annex8:62",
+          "enforcement_decree:annex8:52",
+          "enforcement_decree:annex8:20"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:47",
+        "enforcement_decree:annex8:62"
+      ]
+    },
+    {
+      "qid": "q34",
+      "query": "터널 안에서 앞차를 앞질렀어요",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "road_traffic_act:22:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:33",
+            "enforcement_decree:annex8:8"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:33"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:14",
+            "enforcement_decree:annex8:5의2",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:33"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:9",
+          "enforcement_decree:annex8:8",
+          "enforcement_decree:annex8:24",
+          "enforcement_decree:annex8:3",
+          "enforcement_decree:annex8:14"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:9",
+        "enforcement_decree:annex8:8",
+        "enforcement_decree:annex8:24"
+      ]
+    },
+    {
+      "qid": "q35",
+      "query": "다리 위에서 다른 차를 추월했습니다",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "road_traffic_act:22:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:3의4",
+            "enforcement_decree:annex8:1의3",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:3의4",
+            "enforcement_decree:annex8:1의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:3",
+            "enforcement_decree:annex8:3의4",
+            "enforcement_decree:annex8:1의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:8",
+          "enforcement_decree:annex8:비고",
+          "enforcement_decree:annex8:9",
+          "enforcement_decree:annex8:62",
+          "enforcement_decree:annex8:24"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:8",
+        "enforcement_decree:annex8:비고",
+        "enforcement_decree:annex8:9"
+      ]
+    },
+    {
+      "qid": "q36",
+      "query": "앞차의 오른쪽으로 앞지르기를 했어요",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "road_traffic_act:21:1:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:9"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:8",
+            "enforcement_decree:annex8:24",
+            "enforcement_decree:annex8:9",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:10",
+            "enforcement_decree:annex8:10의2",
+            "enforcement_decree:annex8:11"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:8",
+          "enforcement_decree:annex8:24",
+          "enforcement_decree:annex8:9",
+          "enforcement_decree:annex8:64의4",
+          "enforcement_decree:annex8:1"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:8",
+        "enforcement_decree:annex8:24",
+        "enforcement_decree:annex8:9"
+      ]
+    },
+    {
+      "qid": "q37",
+      "query": "다른 차의 통행을 방해할 수 있는데 도로에서 유턴했어요",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "road_traffic_act:18:1:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:35",
+            "enforcement_decree:annex8:64의3",
+            "enforcement_decree:annex8:40"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:7"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:35",
+            "enforcement_decree:annex8:64의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:7",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:64의4",
+            "enforcement_decree:annex8:11",
+            "enforcement_decree:annex8:65",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:35",
+            "enforcement_decree:annex8:64의3"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:7",
+          "enforcement_decree:annex8:62",
+          "enforcement_decree:annex8:64의4",
+          "enforcement_decree:annex8:11",
+          "enforcement_decree:annex8:65"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:7",
+        "enforcement_decree:annex8:62",
+        "enforcement_decree:annex8:64의4"
+      ]
+    },
+    {
+      "qid": "q38",
+      "query": "고속도로 갓길로 달렸어요",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "road_traffic_act:60:1:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:43",
+            "enforcement_decree:annex8:23",
+            "enforcement_decree:annex8:20"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:43"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:43",
+            "enforcement_decree:annex8:23",
+            "enforcement_decree:annex8:20"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:19",
+            "enforcement_decree:annex8:42",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:41",
+            "enforcement_decree:annex8:40",
+            "enforcement_decree:annex8:43",
+            "enforcement_decree:annex8:23",
+            "enforcement_decree:annex8:20"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:19",
+          "enforcement_decree:annex8:42",
+          "enforcement_decree:annex8:39",
+          "enforcement_decree:annex8:41",
+          "enforcement_decree:annex8:40"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:19",
+        "enforcement_decree:annex8:42",
+        "enforcement_decree:annex8:39"
+      ]
+    },
+    {
+      "qid": "q39",
+      "query": "느린 속도로 달리면서 뒤차 통행을 막는데 오른쪽 차로로 비켜 주지 않아요",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "enforcement_rule:16:2:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:59",
+            "enforcement_decree:annex8:46"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:45"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:59",
+            "enforcement_decree:annex8:46"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:62",
+            "enforcement_decree:annex8:1",
+            "enforcement_decree:annex8:59",
+            "enforcement_decree:annex8:46"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:39",
+          "enforcement_decree:annex8:22",
+          "enforcement_decree:annex8:62"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:20",
+        "enforcement_decree:annex8:39"
+      ]
+    },
+    {
+      "qid": "q40",
+      "query": "1차로는 어느 차로를 말하나요",
+      "violation_type": null,
+      "category": "related",
+      "gold": [
+        "enforcement_rule:16:3:0"
+      ],
+      "methods": {
+        "fixed": {
+          "retrieved": [],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "bm25": {
+          "retrieved": [
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:60",
+            "enforcement_decree:annex8:62"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "vector": {
+          "retrieved": [
+            "enforcement_decree:annex8:45"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:60",
+            "enforcement_decree:annex8:62"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        },
+        "type_hybrid": {
+          "retrieved": [
+            "enforcement_decree:annex8:45",
+            "enforcement_decree:annex8:비고",
+            "enforcement_decree:annex8:20",
+            "enforcement_decree:annex8:39",
+            "enforcement_decree:annex8:22",
+            "enforcement_decree:annex8:61",
+            "enforcement_decree:annex8:60",
+            "enforcement_decree:annex8:62"
+          ],
+          "hits": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0,
+            "8": 0.0
+          },
+          "mrr": 0.0,
+          "gold_rank": null
+        }
+      },
+      "bundle": {
+        "chunk_ids": [
+          "enforcement_decree:annex8:45",
+          "enforcement_decree:annex8:비고",
+          "enforcement_decree:annex8:20",
+          "enforcement_decree:annex8:39",
+          "enforcement_decree:annex8:22"
+        ],
+        "total_chunks": 5,
+        "has_gold": 0.0
+      },
+      "hybrid_top3": [
+        "enforcement_decree:annex8:45",
+        "enforcement_decree:annex8:비고",
+        "enforcement_decree:annex8:20"
+      ]
+    }
+  ]
+}

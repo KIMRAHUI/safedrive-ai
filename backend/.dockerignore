@@ -1,0 +1,42 @@
+# Git / CI / IDE
+.git/
+.github/
+.idea/
+.vscode/
+
+# Secrets & Environment (uv.lock, pyproject.toml 은 반드시 포함)
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Virtual environments & caches
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Non-runtime directories & test/eval data
+tests/
+data/
+eval/
+experiments/
+test_assets/
+docs/
+
+# Model weights & logs
+*.pt
+**/*.pt
+*.pth
+*.onnx
+*.log
+**/*.log
+logs/

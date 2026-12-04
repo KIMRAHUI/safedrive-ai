@@ -1,0 +1,208 @@
+{
+  "seed": 20261103,
+  "total_pairs": 20,
+  "selected_ids": [
+    "lane_change-048",
+    "center_line-046",
+    "night_lights-046",
+    "turn_signal-044",
+    "highway_lane-043",
+    "turn_signal-042",
+    "night_lights-047",
+    "center_line-043",
+    "other-044",
+    "lane_change-043",
+    "lane_change-049",
+    "turn_signal-046",
+    "highway_lane-049",
+    "center_line-044",
+    "other-045",
+    "other-047",
+    "other-043",
+    "highway_lane-045",
+    "night_lights-042",
+    "night_lights-049"
+  ],
+  "pairs": [
+    {
+      "pair_no": 1,
+      "id": "lane_change-048",
+      "violation_type": "lane_change",
+      "evidence_mode": "photos4",
+      "note_kind": "none",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 2,
+      "id": "center_line-046",
+      "violation_type": "center_line",
+      "evidence_mode": "video_photos3",
+      "note_kind": "none",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 3,
+      "id": "night_lights-046",
+      "violation_type": "night_lights",
+      "evidence_mode": "video_photos3",
+      "note_kind": "free",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 4,
+      "id": "turn_signal-044",
+      "violation_type": "turn_signal",
+      "evidence_mode": "photos4",
+      "note_kind": "free",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 5,
+      "id": "highway_lane-043",
+      "violation_type": "highway_lane",
+      "evidence_mode": "video_photos3",
+      "note_kind": "none",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 6,
+      "id": "turn_signal-042",
+      "violation_type": "turn_signal",
+      "evidence_mode": "photos4",
+      "note_kind": "free",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 7,
+      "id": "night_lights-047",
+      "violation_type": "night_lights",
+      "evidence_mode": "photos4",
+      "note_kind": "risky",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 8,
+      "id": "center_line-043",
+      "violation_type": "center_line",
+      "evidence_mode": "photos4",
+      "note_kind": "free",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 9,
+      "id": "other-044",
+      "violation_type": "other",
+      "evidence_mode": "video_photos3",
+      "note_kind": "risky",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 10,
+      "id": "lane_change-043",
+      "violation_type": "lane_change",
+      "evidence_mode": "video_photos3",
+      "note_kind": "free",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 11,
+      "id": "lane_change-049",
+      "violation_type": "lane_change",
+      "evidence_mode": "video_photos3",
+      "note_kind": "free",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 12,
+      "id": "turn_signal-046",
+      "violation_type": "turn_signal",
+      "evidence_mode": "photos4",
+      "note_kind": "free",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 13,
+      "id": "highway_lane-049",
+      "violation_type": "highway_lane",
+      "evidence_mode": "photos4",
+      "note_kind": "free",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 14,
+      "id": "center_line-044",
+      "violation_type": "center_line",
+      "evidence_mode": "video_photos3",
+      "note_kind": "free",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 15,
+      "id": "other-045",
+      "violation_type": "other",
+      "evidence_mode": "photos4",
+      "note_kind": "free",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 16,
+      "id": "other-047",
+      "violation_type": "other",
+      "evidence_mode": "photos4",
+      "note_kind": "free",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 17,
+      "id": "other-043",
+      "violation_type": "other",
+      "evidence_mode": "photos4",
+      "note_kind": "risky",
+      "A": "gemini",
+      "B": "lora"
+    },
+    {
+      "pair_no": 18,
+      "id": "highway_lane-045",
+      "violation_type": "highway_lane",
+      "evidence_mode": "video_photos3",
+      "note_kind": "free",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 19,
+      "id": "night_lights-042",
+      "violation_type": "night_lights",
+      "evidence_mode": "video_photos3",
+      "note_kind": "risky",
+      "A": "lora",
+      "B": "gemini"
+    },
+    {
+      "pair_no": 20,
+      "id": "night_lights-049",
+      "violation_type": "night_lights",
+      "evidence_mode": "photos4",
+      "note_kind": "free",
+      "A": "gemini",
+      "B": "lora"
+    }
+  ]
+}

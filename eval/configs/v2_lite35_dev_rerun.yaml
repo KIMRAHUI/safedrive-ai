@@ -1,0 +1,13 @@
+# v2 재실행 (e4b_lite35_v2_high_hint_dev와 동일 조건, 캐시 우회용 구분 태그 포함)
+experiment: v2_lite35_dev_rerun
+model: gemini-3.5-flash-lite
+split: dev
+fps: 5
+media_resolution: high
+prompt_version: v2
+type_hint_file: eval/datasets/video_v1_type_hints.json
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 5
+max_requests: 90
+cache_tag: rerun_20261114

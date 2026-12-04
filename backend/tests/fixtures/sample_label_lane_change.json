@@ -1,0 +1,32 @@
+{
+    "Meta": {
+        "Basic File Name": "sample_001.jpg",
+        "Width MAGNITUDE": "1280",
+        "Height MAGNITUDE": "720",
+        "Traffic Case": "진로변경위반"
+    },
+    "condition": {
+        "Weather": "맑음",
+        "DayNights": "주간",
+        "roadType": "일반도로"
+    },
+    "Annotation": {
+        "Image information": {
+            "Image File Width": "1280",
+            "Image File Height": "720"
+        },
+        "annotations": [
+            {
+                "Annotation ID": "0",
+                "Annotation Type": "Bbox",
+                "Object Name": "진로변경 위반 차량(이륜차 포함)",
+                "Bbox Cordinate": [
+                    384,
+                    216,
+                    768,
+                    432
+                ]
+            }
+        ]
+    }
+}

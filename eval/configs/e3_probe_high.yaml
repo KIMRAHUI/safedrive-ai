@@ -1,0 +1,15 @@
+# 해상도 high가 실제로 적용되는지 확인하는 2클립 시험.
+# 기본 해상도에서 일반도로 0013은 입력 4,247토큰, 터널 0008은 1,187토큰이었다.
+experiment: e3_probe_high
+model: gemini-3.5-flash-lite
+split: dev
+fps: 5
+media_resolution: high
+prompt_version: v1
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 5
+max_requests: 4
+clip_ids:
+  - 20230222_일반도로진로변경위반_0000000013
+  - 20230222_터널내진로변경위반_0000000008

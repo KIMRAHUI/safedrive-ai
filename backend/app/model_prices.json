@@ -1,0 +1,31 @@
+{
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 2.5,
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite",
+      "verified_at": "2026-11-30",
+      "note": "사용자가 모델 문서 Pricing 표(Standard, Paid)에서 확인"
+    },
+    "gemini-3.8-flash": {
+      "input_per_1m_usd": 0.75,
+      "output_per_1m_usd": 3.75,
+      "valid_until": "2026-12-31",
+      "next_price": {
+        "effective_from": "2027-01-01",
+        "input_per_1m_usd": 1.5,
+        "output_per_1m_usd": 7.5
+      },
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+      "verified_at": "2026-11-30",
+      "note": "모델 문서 Pricing 표(Standard, Paid)를 Claude가 브라우저로 직접 확인: 입력 0.75/출력 3.75(2026-12-31까지), 2027-01-01부터 1.50/7.50"
+    },
+    "gemini-embedding-2": {
+      "input_per_1m_usd": 0.2,
+      "output_per_1m_usd": null,
+      "source_url": "https://aistudio.google.com/docs/models/gemini-embedding-2",
+      "verified_at": "2026-11-30",
+      "note": "모델 문서 Pricing 표(Standard, Paid)의 Text input price를 Claude가 브라우저로 직접 확인. 토큰이 반환되지 않으면 cost_details를 보내지 않는 현재 동작 유지"
+    }
+  }
+}

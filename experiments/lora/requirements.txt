@@ -1,0 +1,6 @@
+# torch는 setup.ps1에서 CUDA 버전으로 따로 설치합니다.
+transformers>=4.51,<5
+accelerate>=1.0
+peft>=0.13
+datasets>=3.0
+sentencepiece

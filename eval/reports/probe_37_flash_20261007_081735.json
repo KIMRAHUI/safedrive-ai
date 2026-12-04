@@ -1,0 +1,98 @@
+{
+  "config": {
+    "experiment": "probe_37_flash",
+    "model": "gemini-3.7-flash",
+    "split": "dev",
+    "fps": 5,
+    "media_resolution": "low",
+    "prompt_version": "v1",
+    "confidence_threshold": 0.5,
+    "concurrency": 1,
+    "inter_request_delay": 20,
+    "max_requests": 3,
+    "clip_ids": [
+      "20230222_중앙선주황색실선위반_0000000012",
+      "20230222_터널내진로변경위반_0000000008"
+    ]
+  },
+  "model_name": "gemini-3.7-flash",
+  "dataset_md5": "1a33ca41a192bdf65d7f4035acfbe476",
+  "is_partial": true,
+  "stop_reason": "max_requests cap (3) reached",
+  "processed_clips": 1,
+  "total_target_clips": 2,
+  "total_api_calls": 0,
+  "actual_processing_order": [
+    "20230222_중앙선주황색실선위반_0000000012"
+  ],
+  "aggregated_metrics": {
+    "total_clips": 1,
+    "valid_clips_count": 0,
+    "error_clips_count": 1,
+    "error_clip_ids": [
+      "20230222_중앙선주황색실선위반_0000000012"
+    ],
+    "tp_count": 0,
+    "tn_count": 0,
+    "fn_count": 0,
+    "fp_count": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "iou_all_pos_avg": 0.0,
+    "iou_tp_avg": 0.0,
+    "iou_upper_bound_avg": 0.0,
+    "start_error_mean": 0.0,
+    "end_error_mean": 0.0,
+    "fpr_by_subtype": {
+      "same_scene": null,
+      "natural": null,
+      "other_category": null
+    },
+    "f1_by_road_type": {},
+    "f1_by_subtype": {},
+    "total_requests": 0,
+    "total_retries": 0,
+    "total_http_requests": 3,
+    "status_code_counts": {
+      "503": 3
+    },
+    "deletion_failures_count": 0,
+    "prompt_tokens": 0,
+    "candidates_tokens": 0,
+    "total_tokens": 0,
+    "latency_p50": 99.13936281204224,
+    "latency_p95": 99.13936281204224,
+    "total_cost": null
+  },
+  "clips": [
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000012",
+      "gt_type": "center_line",
+      "gt_start": 0.6,
+      "gt_end": 2.2,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": false,
+      "latency": 99.13936281204224,
+      "requests_used": 3,
+      "retries_used": 2,
+      "prompt_tokens": null,
+      "candidates_tokens": null,
+      "total_tokens": null,
+      "decision": "ERROR",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "pred_type": "error",
+      "iou": 0.0,
+      "iou_upper_bound": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "status": "error",
+      "error": "Error code: 503 - {'error': {'message': 'gemini-3.7-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}"
+    }
+  ]
+}

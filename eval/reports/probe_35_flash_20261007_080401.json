@@ -1,0 +1,162 @@
+{
+  "config": {
+    "experiment": "probe_35_flash",
+    "model": "gemini-3.5-flash",
+    "split": "dev",
+    "fps": 5,
+    "media_resolution": "low",
+    "prompt_version": "v1",
+    "confidence_threshold": 0.5,
+    "concurrency": 1,
+    "inter_request_delay": 20,
+    "max_requests": 3,
+    "clip_ids": [
+      "20230222_중앙선주황색실선위반_0000000012",
+      "20230222_터널내진로변경위반_0000000008"
+    ]
+  },
+  "model_name": "gemini-3.5-flash",
+  "dataset_md5": "1a33ca41a192bdf65d7f4035acfbe476",
+  "is_partial": true,
+  "stop_reason": "",
+  "processed_clips": 2,
+  "total_target_clips": 2,
+  "total_api_calls": 1,
+  "actual_processing_order": [
+    "20230222_중앙선주황색실선위반_0000000012",
+    "20230222_터널내진로변경위반_0000000008"
+  ],
+  "aggregated_metrics": {
+    "total_clips": 2,
+    "valid_clips_count": 1,
+    "error_clips_count": 1,
+    "error_clip_ids": [
+      "20230222_터널내진로변경위반_0000000008"
+    ],
+    "tp_count": 1,
+    "tn_count": 0,
+    "fn_count": 0,
+    "fp_count": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "iou_all_pos_avg": 0.45454545454545453,
+    "iou_tp_avg": 0.45454545454545453,
+    "iou_upper_bound_avg": 0.625,
+    "start_error_mean": -0.6,
+    "end_error_mean": -0.6000000000000001,
+    "fpr_by_subtype": {
+      "same_scene": null,
+      "natural": null,
+      "other_category": null
+    },
+    "f1_by_road_type": {
+      "일반도로": 1.0
+    },
+    "f1_by_subtype": {
+      "중앙선주황색실선위반": 1.0
+    },
+    "total_requests": 1,
+    "total_retries": 0,
+    "total_http_requests": 2,
+    "status_code_counts": {
+      "200": 1,
+      "timeout": 1
+    },
+    "deletion_failures_count": 0,
+    "prompt_tokens": 1607,
+    "candidates_tokens": 238,
+    "total_tokens": 2476,
+    "latency_p50": 94.37747395038605,
+    "latency_p95": 142.30021950006486,
+    "total_cost": null
+  },
+  "clips": [
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000012",
+      "gt_type": "center_line",
+      "gt_start": 0.6,
+      "gt_end": 2.2,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": false,
+      "latency": 41.12997889518738,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 1607,
+      "candidates_tokens": 238,
+      "total_tokens": 2476,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:01.6",
+        "confidence": 0.95,
+        "vehicle_box": [
+          360,
+          550,
+          640,
+          760
+        ],
+        "plate_boxes": [],
+        "lane_marking": "yellow_center",
+        "rationale": "우측 차로에서 주행하던 흰색 이륜차가 도로 중앙의 황색 실선(중앙선)을 가로질러 반대편 차로 방향으로 진입하였습니다. 이는 도로교통법상 중앙선 침범에 해당합니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:01.6",
+          "confidence": 0.95,
+          "vehicle_box": [
+            360,
+            550,
+            640,
+            760
+          ],
+          "plate_boxes": [],
+          "lane_marking": "yellow_center",
+          "rationale": "우측 차로에서 주행하던 흰색 이륜차가 도로 중앙의 황색 실선(중앙선)을 가로질러 반대편 차로 방향으로 진입하였습니다. 이는 도로교통법상 중앙선 침범에 해당합니다."
+        }
+      ],
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.45454545454545453,
+      "start_error": -0.6,
+      "end_error": -0.6000000000000001,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.625
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000008",
+      "gt_type": "lane_change",
+      "gt_start": 0.4,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": false,
+      "latency": 147.62496900558472,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": null,
+      "candidates_tokens": null,
+      "total_tokens": null,
+      "decision": "ERROR",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "pred_type": "error",
+      "iou": 0.0,
+      "iou_upper_bound": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "status": "error",
+      "error": "Request timed out. This is a client-side timeout. You can increase the timeout by setting the `timeout` argument on your request or in the client http options."
+    }
+  ]
+}

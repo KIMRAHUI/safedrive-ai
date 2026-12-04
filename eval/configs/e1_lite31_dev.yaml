@@ -1,0 +1,12 @@
+# E1 기준선 (dev 전체 56클립). lite 모델의 무료 일일 한도는 500요청이다(2026-10-07 AI Studio 화면 확인).
+# e1_lite31_mini의 20클립은 캐시에 있어 새 요청은 36개다.
+experiment: e1_lite31_dev
+model: gemini-3.1-flash-lite
+split: dev
+fps: 5
+media_resolution: low
+prompt_version: v1
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 5
+max_requests: 60

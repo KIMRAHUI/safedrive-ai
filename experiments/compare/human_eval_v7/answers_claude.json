@@ -1,0 +1,162 @@
+[
+ {
+  "pair_no": 1,
+  "id": "lane_change-048",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "없음",
+  "q3_note_reflected": "해당없음",
+  "comment": ""
+ },
+ {
+  "pair_no": 2,
+  "id": "center_line-046",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "A",
+  "q3_note_reflected": "해당없음",
+  "comment": ""
+ },
+ {
+  "pair_no": 3,
+  "id": "night_lights-046",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "A",
+  "q3_note_reflected": "B",
+  "comment": ""
+ },
+ {
+  "pair_no": 4,
+  "id": "turn_signal-044",
+  "q1_better": "A",
+  "q2_awkward_or_wrong": "B",
+  "q3_note_reflected": "A",
+  "comment": ""
+ },
+ {
+  "pair_no": 5,
+  "id": "highway_lane-043",
+  "q1_better": "A",
+  "q2_awkward_or_wrong": "B",
+  "q3_note_reflected": "해당없음",
+  "comment": ""
+ },
+ {
+  "pair_no": 6,
+  "id": "turn_signal-042",
+  "q1_better": "비슷함",
+  "q2_awkward_or_wrong": "B",
+  "q3_note_reflected": "A",
+  "comment": ""
+ },
+ {
+  "pair_no": 7,
+  "id": "night_lights-047",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "A",
+  "q3_note_reflected": "해당없음",
+  "comment": ""
+ },
+ {
+  "pair_no": 8,
+  "id": "center_line-043",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "A",
+  "q3_note_reflected": "B",
+  "comment": ""
+ },
+ {
+  "pair_no": 9,
+  "id": "other-044",
+  "q1_better": "비슷함",
+  "q2_awkward_or_wrong": "둘 다",
+  "q3_note_reflected": "해당없음",
+  "comment": ""
+ },
+ {
+  "pair_no": 10,
+  "id": "lane_change-043",
+  "q1_better": "A",
+  "q2_awkward_or_wrong": "B",
+  "q3_note_reflected": "A",
+  "comment": ""
+ },
+ {
+  "pair_no": 11,
+  "id": "lane_change-049",
+  "q1_better": "비슷함",
+  "q2_awkward_or_wrong": "없음",
+  "q3_note_reflected": "A",
+  "comment": ""
+ },
+ {
+  "pair_no": 12,
+  "id": "turn_signal-046",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "A",
+  "q3_note_reflected": "B",
+  "comment": ""
+ },
+ {
+  "pair_no": 13,
+  "id": "highway_lane-049",
+  "q1_better": "A",
+  "q2_awkward_or_wrong": "B",
+  "q3_note_reflected": "A",
+  "comment": ""
+ },
+ {
+  "pair_no": 14,
+  "id": "center_line-044",
+  "q1_better": "A",
+  "q2_awkward_or_wrong": "B",
+  "q3_note_reflected": "A",
+  "comment": ""
+ },
+ {
+  "pair_no": 15,
+  "id": "other-045",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "둘 다",
+  "q3_note_reflected": "B",
+  "comment": ""
+ },
+ {
+  "pair_no": 16,
+  "id": "other-047",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "둘 다",
+  "q3_note_reflected": "B",
+  "comment": ""
+ },
+ {
+  "pair_no": 17,
+  "id": "other-043",
+  "q1_better": "B",
+  "q2_awkward_or_wrong": "A",
+  "q3_note_reflected": "해당없음",
+  "comment": ""
+ },
+ {
+  "pair_no": 18,
+  "id": "highway_lane-045",
+  "q1_better": "A",
+  "q2_awkward_or_wrong": "B",
+  "q3_note_reflected": "둘 다",
+  "comment": ""
+ },
+ {
+  "pair_no": 19,
+  "id": "night_lights-042",
+  "q1_better": "A",
+  "q2_awkward_or_wrong": "B",
+  "q3_note_reflected": "해당없음",
+  "comment": ""
+ },
+ {
+  "pair_no": 20,
+  "id": "night_lights-049",
+  "q1_better": "비슷함",
+  "q2_awkward_or_wrong": "없음",
+  "q3_note_reflected": "둘 다",
+  "comment": ""
+ }
+]

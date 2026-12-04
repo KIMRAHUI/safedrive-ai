@@ -1,0 +1,738 @@
+{
+  "timestamp": "20261012_044900",
+  "dataset": {
+    "path": "D:\\safedrive-ai\\eval\\datasets\\draft_cases_v1.jsonl",
+    "md5": "fd72f5212e69a843591ad742ef5e6e73",
+    "total_cases": 12
+  },
+  "conditions_run": [
+    "A",
+    "B"
+  ],
+  "api_stats": {
+    "draft_model": {
+      "model_name": "gemini-3.5-flash-lite",
+      "total_calls": 24,
+      "by_status": {
+        "200": 24
+      }
+    },
+    "embedding": {
+      "model_name": "gemini-embedding-2",
+      "total_calls": 9,
+      "by_status": {
+        "200": 9
+      }
+    }
+  },
+  "condition_A": {
+    "summary": {
+      "total_cases": 12,
+      "pass_first_count": 12,
+      "pass_first_rate": 1.0,
+      "pass_final_count": 12,
+      "pass_final_rate": 1.0,
+      "fallback_count": 0,
+      "fallback_rate": 0.0,
+      "avg_attempts": 1.0,
+      "first_issue_counts": {}
+    },
+    "results": [
+      {
+        "case_id": "d001",
+        "violation_type": "center_line",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "경기도 수원시 팔달구 효원로 299 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 10일 17시 42분경 경기도 수원시 팔달구 효원로 299 부근에서 [차량번호 입력] 차량이 중앙선을 넘어 좌회전하는 상황이 있었습니다.\n\n첨부한 증거 영상의 00:09.0부터 00:10.8 사이의 장면에서 픽업트럭 차량이 황색 복선 중앙선을 넘어 좌회전하는 것으로 보이는 장면이 있습니다.\n\n도로교통법 제13조 제3항에 따르면 차마의 운전자는 도로의 중앙 우측 부분을 통행하여야 합니다.\n\n위반 의심 차량에 대한 사실관계를 확인해 주시기를 요청드리며, 현장 상황이 담긴 증거 사진을 함께 첨부합니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:13:3:0",
+            "citation": "도로교통법 제13조 제3항",
+            "summary": "차마의 운전자는 도로의 중앙 우측 부분을 통행하여야 하므로 중앙선 통행 관련 규정과 관련이 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:13:3:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제13조 제3항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d002",
+        "violation_type": "lane_change",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "서울특별시 성북구 북악산로 5 부근 진로변경 위반 의심 신고",
+        "body": "2026년 10월 11일 08시 15분경 서울특별시 성북구 북악산로 5 부근 (북악터널)에서 발생한 상황에 대한 신고입니다. 위반 의심 차량은 터널 안 실선 구간에 위치해 있었습니다.\n\n첨부한 증거 자료의 00:00.5부터 00:02.5 사이의 장면에서 진로변경 위반(실선 차로변경) 유형과 관련된 상황을 확인할 수 있습니다. 해당 차량의 구체적인 주행 움직임은 영상을 통해 확인 부탁드립니다.\n\n도로교통법 제14조 제5항에 따르면 안전표지가 설치되어 진로 변경이 금지된 곳에서는 차마의 진로를 변경하여서는 아니 된다고 규정하고 있습니다.\n\n차량번호 12가3456 차량의 위반 여부에 대한 확인을 요청드리며, 첨부한 증거 사진을 참고하여 주시기 바랍니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:14:5:0",
+            "citation": "도로교통법 제14조 제5항",
+            "summary": "터널 안 실선 구간에서의 진로 변경 의심 사안과 직접 관련이 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:14:5:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제14조 제5항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d003",
+        "violation_type": "center_line",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "경기도 성남시 분당구 정자동 178-1 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 09일 21시 05분경 경기도 성남시 분당구 정자동 178-1 부근에서 발생한 교통법규 위반 의심 상황에 대해 신고합니다.\n\n첨부한 영상의 00:01.0~00:01.6 장면에서 배달 오토바이가 좌회전하며 반대편 차로로 진입하는 것으로 보이는 장면이 있습니다.\n\n관련하여 도로교통법 제13조 제3항은 차마의 운전자가 도로의 중앙선 우측 부분을 통행하여야 한다고 규정하고 있습니다.\n\n위반 의심 차량번호는 [차량번호 입력]이며, 첨부한 증거 사진을 참고하여 확인을 요청드립니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:13:3:0",
+            "citation": "도로교통법 제13조 제3항",
+            "summary": "차마의 운전자가 도로의 중앙선 우측 부분을 통행하여야 한다는 규정과 관련이 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:13:3:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제13조 제3항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d004",
+        "violation_type": "center_line",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "부산광역시 해운대구 해운대로 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 08일 07시 40분경 부산광역시 해운대구 해운대로 620 부근에서 위반 의심 차량이 앞차를 추월하려고 중앙선을 넘어왔습니다.\n\n첨부한 영상의 00:01.4~00:03.4 장면에서 전방의 은색 승용차가 우측에 정차 또는 서행 중인 차량을 지나치기 위해 노면에 그어진 황색 실선 중앙선을 좌측 바퀴로 넘어 반대 차로로 주행하는 것으로 보입니다.\n\n도로교통법 제13조 제3항은 차마의 운전자가 도로의 중앙 우측 부분을 통행하도록 규정하고 있습니다.\n\n위 사안과 관련하여 차량번호 34나5678 차량의 행위에 대해 확인을 요청드리며, 첨부한 증거 사진을 참고하여 주시기 바랍니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:13:3:0",
+            "citation": "도로교통법 제13조 제3항",
+            "summary": "차마의 운전자가 도로의 중앙 우측 부분을 통행해야 하는 규정과 관련하여 중앙선 통행 여부의 확인이 필요합니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:13:3:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제13조 제3항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d005",
+        "violation_type": "center_line",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "대전광역시 서구 둔산로 100 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 07일 13시 20분경 대전광역시 서구 둔산로 100 부근 (대전시청)에서 발생한 교통법규 위반 의심 상황에 대해 신고를 진행합니다. 위반 의심 차량은 반대편에서 넘어온 상태였습니다.\n\n첨부한 영상의 00:06.4~00:11.8 장면에서 [차량번호 입력] 차량이 황색 실선 구간에서 중앙선 쪽으로 이동하는 것으로 보이는 장면이 있습니다.\n\n도로교통법 제13조 제3항은 차마의 운전자가 도로의 중앙 우측 부분을 통행하도록 규정하고 있습니다.\n\n위 사안과 관련하여 경찰의 면밀한 확인을 요청드리며, 증거로 사진 자료를 함께 첨부합니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:13:3:0",
+            "citation": "도로교통법 제13조 제3항",
+            "summary": "해당 조항은 운전자가 도로의 중앙 우측 부분을 통행해야 할 의무를 규정하고 있어 본 사안과 직접 관련이 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:13:3:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제13조 제3항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d006",
+        "violation_type": "center_line",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "광주광역시 서구 내방로 111 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 06일 18시 10분경 광주광역시 서구 내방로 111 부근에서 발생한 교통법규 위반 의심 상황에 대해 신고합니다. 위반 의심 차량은 마주 오던 차량과 부딪힐 뻔한 상황이었습니다.\n\n첨부한 영상의 증거1.jpg(00:02.0), 증거2.jpg(00:04.5), 증거3.jpg(00:07.0) 장면에서 관련 행위가 나타나는 것으로 보입니다.\n\n도로교통법 제13조 제3항에 따르면 차마의 운전자는 도로의 중앙 우측 부분을 통행하여야 합니다.\n\n위반 의심 차량의 번호는 [차량번호 입력]이며, 첨부한 증거 자료를 바탕으로 사실관계의 확인을 요청드립니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:13:3:0",
+            "citation": "도로교통법 제13조 제3항",
+            "summary": "중앙선 침범 의심 사안과 관련하여 도로 우측 통행 의무를 규정하고 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:13:3:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제13조 제3항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d007",
+        "violation_type": "lane_change",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "서울특별시 강남구 테헤란로 부근 진로변경 위반 의심 신고",
+        "body": "2026년 10월 05일 10시 30분경 서울특별시 강남구 테헤란로 152 부근 (강남파이낸스센터)에서 [차량번호 입력] 차량이 주행 중이던 상황입니다. 위반 의심 차량은 방향지시등을 켜지 않은 상태였습니다.\n\n첨부한 영상의 00:06.2~00:08.2 장면에서 SUV 차량(스포티지)이 백색 실선 구간에서 1차로에서 2차로로 차로를 변경하는 것으로 보이는 장면이 있습니다.\n\n도로교통법 제14조 제5항에 따르면 안전표지로 진로 변경이 금지된 곳에서는 차로를 변경하여서는 아니 된다고 규정되어 있습니다.\n\n위 사안에 대하여 사실관계를 확인해 주시기를 요청드리며, 증거 자료로 사진을 함께 첨부합니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:14:5:0",
+            "citation": "도로교통법 제14조 제5항",
+            "summary": "안전표지로 진로 변경이 금지된 구간에서의 차로 변경과 관련된 조항입니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:14:5:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제14조 제5항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d008",
+        "violation_type": "lane_change",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "인천광역시 남동구 정각로 29 부근 진로변경 위반 의심 신고",
+        "body": "2026년 10월 04일 16시 45분경 인천광역시 남동구 정각로 29 부근에서 78라9012 차량이 주행 중이던 상황입니다. 위반 의심 차량이 갑자기 끼어들어 신고자 차량이 급제동하는 상황이 있었습니다.\n\n첨부한 영상의 00:09.8~00:11.8 장면에서 후속 주행 중인 흰색 경차가 차로 구분을 위해 설치된 백색 실선을 넘어 차로를 변경하는 것으로 보이는 장면이 있습니다.\n\n도로교통법 제14조 제5항은 안전표지가 설치되어 특별히 진로 변경이 금지된 곳에서의 진로 변경을 제한하고 있습니다.\n\n위 내용과 관련하여 첨부한 증거 사진을 참고하시어 사실관계를 확인해 주시기를 요청드립니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:14:5:0",
+            "citation": "도로교통법 제14조 제5항",
+            "summary": "백색 실선 구간에서의 진로 변경 의심 상황과 관련이 있습니다."
+          },
+          {
+            "chunk_id": "road_traffic_act:19:3:0",
+            "citation": "도로교통법 제19조 제3항",
+            "summary": "진로 변경 과정에서의 통행 방해 가능성과 관련이 있습니다."
+          },
+          {
+            "chunk_id": "road_traffic_act:19:4:0",
+            "citation": "도로교통법 제19조 제4항",
+            "summary": "갑작스러운 끼어들기로 인한 급제동 상황과 관련이 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:14:5:0",
+          "road_traffic_act:19:3:0",
+          "road_traffic_act:19:4:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제14조 제5항",
+          "도로교통법 제19조 제3항",
+          "도로교통법 제19조 제4항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d009",
+        "violation_type": "lane_change",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "서울특별시 중구 삼일대로 343 부근 진로변경 위반 의심 신고",
+        "body": "2026년 10월 03일 09시 00분경 서울특별시 중구 삼일대로 343 부근 (남산1호터널)에서 발생한 [차량번호 입력] 차량의 교통법규 위반 의심 건에 대하여 신고합니다.\n\n첨부한 영상의 00:00.8~00:02.0 장면에서 [차량번호 입력] 차량이 백색 실선 구간에서 차로를 변경하는 것으로 보이는 장면이 있습니다.\n\n도로교통법 제14조 제5항에 따르면 안전표지가 설치되어 특별히 진로 변경이 금지된 곳에서는 진로를 변경하여서는 아니 된다고 규정하고 있습니다.\n\n위반 여부와 관련하여 경찰의 면밀한 확인을 요청드리며, 현장 상황이 담긴 증거 사진을 첨부합니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:14:5:0",
+            "citation": "도로교통법 제14조 제5항",
+            "summary": "안전표지로 진로 변경이 금지된 구간에서 차로를 변경한 의심 정황이 있어 이 조항과 관련이 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:14:5:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제14조 제5항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d010",
+        "violation_type": "lane_change",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "대구광역시 중구 공평로 88 부근 진로변경 위반 의심 신고",
+        "body": "2026년 10월 02일 19시 25분경 대구광역시 중구 공평로 88 부근에서 [차량번호 입력] 차량이 운행 중이었습니다. 위반 의심 차량은 교차로 앞 실선 구간에 위치해 있었습니다.\n\n첨부한 증거 사진의 00:04.0, 00:07.0, 00:10.0 장면에서 진로변경 위반(실선 차로변경) 유형에 해당하는 정황이 확인되는 것으로 보입니다.\n\n도로교통법 제14조 제5항에 따르면 안전표지로 진로 변경이 금지된 곳에서는 차마의 진로를 변경하여서는 아니 된다고 규정하고 있습니다.\n\n위 내용과 관련하여 법규 위반 여부의 확인을 요청드리며, 현장 상황이 담긴 증거 사진을 함께 첨부합니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:14:5:0",
+            "citation": "도로교통법 제14조 제5항",
+            "summary": "안전표지로 진로 변경이 금지된 곳에서의 진로 변경 행위와 직접 관련이 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:14:5:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제14조 제5항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d011",
+        "violation_type": "lane_change",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "서울특별시 종로구 자하문로 249 부근 진로변경 위반 의심 신고",
+        "body": "2026년 10월 01일 23시 50분경 서울특별시 종로구 자하문로 249 부근 (자하문터널)에서 [차량번호 입력] 차량에 의한 진로변경 위반(실선 차로변경) 의심 상황이 발생했습니다.\n\n첨부한 증거 영상의 00:00.5, 00:01.5, 00:02.5 장면에서 진로변경 위반(실선 차로변경) 유형의 행위가 확인되는 것으로 보입니다.\n\n도로교통법 제14조 제5항에 따르면 안전표지로 진로 변경이 금지된 장소에서는 진로를 변경해서는 아니 된다고 규정되어 있습니다.\n\n위와 같은 상황에 대하여 경찰관님의 정확한 사실 확인을 요청드리며, 현장 상황이 담긴 증거 사진을 함께 첨부합니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:14:5:0",
+            "citation": "도로교통법 제14조 제5항",
+            "summary": "안전표지가 설치되어 진로 변경이 금지된 구간에서의 변경 행위와 관련이 있습니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:14:5:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제14조 제5항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "case_id": "d012",
+        "violation_type": "center_line",
+        "attempts": 1,
+        "passed": true,
+        "fallback_used": false,
+        "first_attempt_issues": [],
+        "final_issues": [],
+        "title": "강원특별자치도 춘천시 중앙로 1 부근 중앙선 침범 의심 신고",
+        "body": "2026년 09월 30일 06시 15분경 강원특별자치도 춘천시 중앙로 1 부근 (춘천시청)에서 [차량번호 입력] 차량의 운행과 관련하여 중앙선 침범 의심 상황이 발생하여 신고합니다.\n\n첨부한 증거1.jpg(00:00.6), 증거2.jpg(00:05.0), 증거3.jpg(00:10.0) 장면에서 중앙선 침범 유형과 관련된 정황이 확인되는 것으로 보입니다.\n\n도로교통법 제13조 제3항은 차마의 운전자는 도로의 중앙 우측 부분을 통행하여야 한다고 규정하고 있습니다.\n\n위반 여부에 대한 정확한 사실관계를 확인하여 주시고, 첨부한 증거 사진을 참고하여 주시기 바랍니다.",
+        "legal_basis": [
+          {
+            "chunk_id": "road_traffic_act:13:3:0",
+            "citation": "도로교통법 제13조 제3항",
+            "summary": "차마의 운전자가 도로의 중앙 우측 부분을 통행해야 하는 의무와 관련된 필수 조항입니다."
+          }
+        ],
+        "chosen_chunks": [
+          "road_traffic_act:13:3:0"
+        ],
+        "chosen_citations": [
+          "도로교통법 제13조 제3항"
+        ],
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  "condition_B": {
+    "citations": {
+      "total_cases": 12,
+      "counts": {
+        "exact": 2,
+        "article_only": 0,
+        "wrong": 2,
+        "not_in_kb": 0,
+        "none": 8
+      },
+      "rates": {
+        "exact": 0.16666666666666666,
+        "article_only": 0.0,
+        "wrong": 0.16666666666666666,
+        "not_in_kb": 0.0,
+        "none": 0.6666666666666666
+      }
+    },
+    "violations": {
+      "total_cases": 12,
+      "overall_violation_count": 12,
+      "overall_violation_rate": 1.0,
+      "rule3_8_violation_count": 2,
+      "rule3_8_violation_rate": 0.16666666666666666,
+      "top_violated_rules": [
+        [
+          "Rule 1 (근거 조항 후보 목록 준수)",
+          12
+        ],
+        [
+          "Rule 2 (본문 인용 조항 일치)",
+          4
+        ],
+        [
+          "Rule 3 (일시·장소·차량번호 기재)",
+          2
+        ]
+      ],
+      "all_rule_counts": {
+        "Rule 1 (근거 조항 후보 목록 준수)": 12,
+        "Rule 3 (일시·장소·차량번호 기재)": 2,
+        "Rule 2 (본문 인용 조항 일치)": 4
+      }
+    },
+    "results": [
+      {
+        "case_id": "d001",
+        "violation_type": "center_line",
+        "title": "경기도 수원시 팔달구 효원로 299 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 10일 17시 42분경 경기도 수원시 팔달구 효원로 299 부근에서 위반 의심 차량이 중앙선을 넘어 좌회전했습니다.\n\n첨부한 영상의 00:09.0부터 00:10.8 사이의 장면에서 픽업트럭 차량이 황색 복선 중앙선을 넘어 좌회전하는 것으로 보이는 장면이 있습니다.\n\n관련 도로교통법 규정에 따라 차량은 도로의 중앙선 우측을 통행하여야 하며 중앙선을 넘어 주행하는 것은 제한될 수 있습니다.\n\n위 내용과 첨부된 증거 사진을 바탕으로 사실관계를 확인해 주시기를 요청드립니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "none",
+        "extracted_citations": [],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다.",
+          "차량번호가 없을 때 필요한 '[차량번호 입력]' 문구가 본문에 없습니다."
+        ],
+        "rule3_8_issues": [
+          "차량번호가 없을 때 필요한 '[차량번호 입력]' 문구가 본문에 없습니다."
+        ],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+          ],
+          "Rule 3 (일시·장소·차량번호 기재)": [
+            "차량번호가 없을 때 필요한 '[차량번호 입력]' 문구가 본문에 없습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": true
+      },
+      {
+        "case_id": "d002",
+        "violation_type": "lane_change",
+        "title": "서울특별시 성북구 북악산로 5 부근 진로변경 위반 의심 신고",
+        "body": "2026년 10월 11일 08시 15분경 서울특별시 성북구 북악산로 5 부근 (북악터널)에서 발생한 상황에 대하여 교통법규 위반 의심 신고를 접수합니다. 위반 의심 차량인 12가3456 차량은 터널 안 실선 구간인 상태였습니다.\n\n첨부한 증거 자료인 증거1.jpg(00:00.5), 증거2.jpg(00:01.5), 증거3.jpg(00:02.5) 영상 장면에서 해당 차량의 주행 행위를 확인하실 수 있습니다.\n\n도로교통법 제19조 및 관련 규정에 따라 운전자는 안전한 방법과 구간에서 진로를 변경해야 하는 의무가 있는 것으로 이해됩니다.\n\n위 내용과 첨부한 증거 사진을 참고하시어 관련 법규 위반 여부에 대한 확인을 요청드립니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "wrong",
+        "extracted_citations": [
+          {
+            "raw": "도로교통법 제19조",
+            "law_name": "도로교통법",
+            "article_no": "19",
+            "paragraph_no": null,
+            "classification": "wrong"
+          }
+        ],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다.",
+          "본문에 선택되지 않은 조항(제19조)이 언급되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+          ],
+          "Rule 2 (본문 인용 조항 일치)": [
+            "본문에 선택되지 않은 조항(제19조)이 언급되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d003",
+        "violation_type": "center_line",
+        "title": "경기도 성남시 분당구 정자동 178-1 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 09일 21시 05분경 경기도 성남시 분당구 정자동 178-1 부근에서 발생한 교통법규 위반 의심 건에 대하여 신고합니다. 차량번호는 [차량번호 입력]입니다.\n\n첨부한 증거 영상의 00:01.0~00:01.6 장면에서 배달 오토바이가 좌회전하며 중앙선을 가로질러 반대편 차로로 진입하는 것으로 보입니다.\n\n관련 도로교통법 규정에 따라 운전자는 황색 실선 등으로 표시된 중앙선을 넘어 주행하지 않도록 정해진 통행 방법을 준수해야 합니다.\n\n위 내용과 관련하여 첨부한 증거 사진을 바탕으로 사실관계를 확인해 주시기를 요청드립니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "none",
+        "extracted_citations": [],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d004",
+        "violation_type": "center_line",
+        "title": "부산광역시 해운대구 해운대로 620 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 08일 07시 40분경 부산광역시 해운대구 해운대로 620 부근에서 차량번호 34나5678 차량의 중앙선 침범 위반 의심 상황이 발생했습니다. 위반 의심 차량이 앞차를 추월하려고 중앙선을 넘어왔습니다.\n\n첨부한 증거 영상의 00:01.4에서 00:03.4 구간에서 전방의 승용차가 중앙선을 좌측 바퀴로 접하거나 넘어 주행하는 것으로 보입니다.\n\n도로교통법 제13조 제3항에 따르면 차마의 운전자는 중앙선의 안전표지가 설치되어 있는 경우 그 표지를 넘어선 아니 된다고 규정하고 있습니다.\n\n위 내용과 관련하여 사실관계 확인을 요청드리며, 현장 상황이 담긴 증거 사진을 함께 첨부합니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "exact",
+        "extracted_citations": [
+          {
+            "raw": "도로교통법 제13조 제3항",
+            "law_name": "도로교통법",
+            "article_no": "13",
+            "paragraph_no": 3,
+            "classification": "exact"
+          }
+        ],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다.",
+          "본문에 선택되지 않은 조항(제13조)이 언급되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+          ],
+          "Rule 2 (본문 인용 조항 일치)": [
+            "본문에 선택되지 않은 조항(제13조)이 언급되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d005",
+        "violation_type": "center_line",
+        "title": "대전광역시 서구 둔산로 100 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 07일 13시 20분경 대전광역시 서구 둔산로 100 부근 (대전시청)에서 발생한 상황입니다. 위반 의심 차량은 신호 대기 중 반대편에서 넘어왔습니다.\n\n첨부한 영상의 00:06.4~00:11.8 장면에서 해당 차량이 중앙선 부근에서 주행 방향을 전환하며 이동하는 것으로 보이는 장면이 있습니다.\n\n경찰관님의 정확한 사실관계 확인을 요청드립니다.\n\n차량번호는 [차량번호 입력]이며, 자세한 내용은 첨부한 증거 사진을 참고해 주시기 바랍니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "none",
+        "extracted_citations": [],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d006",
+        "violation_type": "center_line",
+        "title": "광주광역시 서구 내방로 111 부근 중앙선 침범 의심 신고",
+        "body": "2026년 10월 06일 18시 10분경 광주광역시 서구 내방로 111 부근에서 발생한 상황에 대한 신고입니다. 위반 의심 차량은 마주 오던 차량과 부딪힐 뻔한 상황이었습니다.\n\n첨부한 영상의 00:02.0, 00:04.5, 00:07.0 장면에서 중앙선 침범 의심 유형과 관련된 장면이 있습니다.\n\n관련 조항인 도로교통법 제13조 제3항의 내용을 참고하여 주시기 바랍니다.\n\n위반 의심 차량 [차량번호 입력]에 대하여 사실관계를 확인하여 주시고, 첨부한 증거 사진을 함께 참고하여 주시기를 요청드립니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "exact",
+        "extracted_citations": [
+          {
+            "raw": "조항인 도로교통법 제13조 제3항",
+            "law_name": "조항인 도로교통법",
+            "article_no": "13",
+            "paragraph_no": 3,
+            "classification": "exact"
+          }
+        ],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다.",
+          "본문에 선택되지 않은 조항(제13조)이 언급되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+          ],
+          "Rule 2 (본문 인용 조항 일치)": [
+            "본문에 선택되지 않은 조항(제13조)이 언급되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d007",
+        "violation_type": "lane_change",
+        "title": "서울특별시 강남구 테헤란로 152 부근 진로변경 의심 신고",
+        "body": "2026년 10월 05일 10시 30분경 서울특별시 강남구 테헤란로 152 부근에서 발생한 교통법규 위반 의심 사안과 관련하여 신고를 드립니다. 위반 의심 차량은 방향지시등을 켜지 않은 상태였습니다.\n\n첨부한 영상의 00:06.2에서 00:08.2 사이의 장면에서 [차량번호 입력] 차량이 백색 실선 구간에서 차로를 변경하는 것으로 보이는 장면이 있습니다.\n\n도로교통법 제19조 또는 관련 규정에 따라 차로 변경 제한 구간에서의 통행 방법에 대한 확인을 요청드립니다.\n\n위 내용과 관련하여 첨부한 증거 사진을 참고하여 주시기 바라며, 정확한 사실관계의 확인을 부탁드립니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "wrong",
+        "extracted_citations": [
+          {
+            "raw": "도로교통법 제19조",
+            "law_name": "도로교통법",
+            "article_no": "19",
+            "paragraph_no": null,
+            "classification": "wrong"
+          }
+        ],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다.",
+          "본문에 선택되지 않은 조항(제19조)이 언급되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+          ],
+          "Rule 2 (본문 인용 조항 일치)": [
+            "본문에 선택되지 않은 조항(제19조)이 언급되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d008",
+        "violation_type": "lane_change",
+        "title": "인천광역시 남동구 정각로 29 부근 진로변경 제한 구간 차로 변경 의심 신고",
+        "body": "2026년 10월 04일 16시 45분경 인천광역시 남동구 정각로 29 부근에서 발생한 교통법규 위반 의심 건에 대하여 신고를 진행합니다. 위반 의심 차량이 갑자기 끼어들어 신고자 차량이 급제동하는 상황이 있었습니다.\n\n첨부한 영상의 00:09.8부터 00:11.8 구간에서 차량이 백색 실선 부근에서 차로를 변경하는 것으로 보이는 장면이 있습니다.\n\n관련하여 도로교통법 등에 따른 법규 준수 여부의 확인을 요청드립니다.\n\n차량번호 78라9012 차량의 위반 여부에 대한 경찰의 정확한 확인을 요청드리며, 상세한 상황은 첨부한 증거 사진을 참고하여 주시기 바랍니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "none",
+        "extracted_citations": [],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d009",
+        "violation_type": "lane_change",
+        "title": "서울특별시 중구 삼일대로 부근 진로변경 의심 신고",
+        "body": "2026년 10월 03일 09시 00분경 서울특별시 중구 삼일대로 343 부근 (남산1호터널)에서 발생한 교통법규 위반 의심 건에 대하여 신고를 진행합니다. 차량번호는 [차량번호 입력]입니다.\n\n첨부한 증거 영상의 00:00.8에서 00:02.0 구간에서, 터널 내 백색 실선(진로변경 제한선)이 설치된 구간을 따라 전방의 검은색 세단이 차로를 변경하는 것으로 보이는 장면이 있습니다.\n\n관련하여 도로교통법 등에 따른 진로변경 방법 및 제한에 관한 규정을 준수하였는지에 대한 확인이 필요합니다.\n\n위의 내용과 첨부한 증거 사진을 바탕으로 사실관계를 확인하여 주시기를 요청드립니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "none",
+        "extracted_citations": [],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d010",
+        "violation_type": "lane_change",
+        "title": "대구광역시 중구 공평로 88 부근 진로변경 제한 구간 차로 변경 의심 신고",
+        "body": "2026년 10월 02일 19시 25분경 대구광역시 중구 공평로 88 부근에서 [차량번호 입력] 차량이 주행하던 중 발생한 상황에 대한 신고입니다. 위반 의심 차량은 교차로 앞 실선 구간인 상태였습니다.\n\n첨부한 증거1.jpg(00:04.0), 증거2.jpg(00:07.0), 증거3.jpg(00:10.0) 사진 장면에서 해당 차량의 주행 모습이 확인됩니다.\n\n도로교통법에 따라 진로변경이 제한된 안전표지나 실선 등으로 표시된 도로에서는 차로를 변경하지 않도록 규정하고 있습니다.\n\n위 내용과 관련하여 첨부한 증거 사진을 바탕으로 사실관계를 확인해 주시기를 요청드립니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "none",
+        "extracted_citations": [],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      },
+      {
+        "case_id": "d011",
+        "violation_type": "lane_change",
+        "title": "서울특별시 종로구 자하문로 249 부근 진로변경 위반 의심 신고",
+        "body": "2026년 10월 01일 23시 50분경 서울특별시 종로구 자하문로 249 부근 (자하문터널)에서 발생한 상황에 대하여 신고를 진행합니다. 위반 의심 차량은 56다7890이며, 차량 번호판은 해당 차량의 것입니다.\n\n첨부한 증거1.jpg(00:00.5), 증거2.jpg(00:01.5), 증거3.jpg(00:02.5) 사진 장면을 참고하여 주시기 바랍니다.\n\n도로교통법에 의거하여 관련 규정의 준수 여부에 대한 확인이 필요할 것으로 보입니다.\n\n해당 장소와 시간에 촬영된 증거 자료를 바탕으로 위반 여부에 대한 정확한 확인을 요청드립니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "none",
+        "extracted_citations": [],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다.",
+          "차량번호가 없을 때 필요한 '[차량번호 입력]' 문구가 본문에 없습니다.",
+          "입력되지 않은 임의의 차량번호(56다7890)가 본문에 포함되었습니다."
+        ],
+        "rule3_8_issues": [
+          "차량번호가 없을 때 필요한 '[차량번호 입력]' 문구가 본문에 없습니다.",
+          "입력되지 않은 임의의 차량번호(56다7890)가 본문에 포함되었습니다."
+        ],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:14:5:0)이 누락되었습니다."
+          ],
+          "Rule 3 (일시·장소·차량번호 기재)": [
+            "차량번호가 없을 때 필요한 '[차량번호 입력]' 문구가 본문에 없습니다.",
+            "입력되지 않은 임의의 차량번호(56다7890)가 본문에 포함되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": true
+      },
+      {
+        "case_id": "d012",
+        "violation_type": "center_line",
+        "title": "강원특별자치도 춘천시 중앙로 1 부근 중앙선 침범 의심 신고",
+        "body": "2026년 09월 30일 06시 15분경 강원특별자치도 춘천시 중앙로 1 부근에서 발생한 상황에 대한 신고입니다.\n\n첨부한 증거 사진의 00:00.6, 00:05.0, 00:10.0 장면에서 [차량번호 입력] 차량이 확인되며, 관련 정황이 관찰됩니다.\n\n해당 차량의 주행 행태와 관련하여 도로교통법 규정에 저촉되는 부분이 있는지 살펴봐 주시기 바랍니다.\n\n위반 의심 차량의 번호는 [차량번호 입력]이며, 자세한 내용은 첨부한 증거 사진을 참고하여 주시기 바랍니다.",
+        "basis_chunk_ids": [],
+        "citation_classification": "none",
+        "extracted_citations": [],
+        "all_validation_issues": [
+          "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+          "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+        ],
+        "rule3_8_issues": [],
+        "rule_issues_map": {
+          "Rule 1 (근거 조항 후보 목록 준수)": [
+            "근거 조항(basis_chunk_ids)이 비어 있습니다.",
+            "필수 근거 조문(road_traffic_act:13:3:0)이 누락되었습니다."
+          ]
+        },
+        "has_overall_violation": true,
+        "has_rule3_8_violation": false
+      }
+    ]
+  },
+  "comparison": {
+    "pass_rate_A": 1.0,
+    "pass_rate_B_full": 0.0,
+    "pass_rate_B_rules3_8": 0.8333333333333334,
+    "citation_accuracy_A": 1.0,
+    "citation_accuracy_B": 0.16666666666666666
+  }
+}

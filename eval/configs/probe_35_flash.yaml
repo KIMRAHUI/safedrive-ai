@@ -1,0 +1,13 @@
+experiment: probe_35_flash
+model: gemini-3.5-flash
+split: dev
+fps: 5
+media_resolution: low
+prompt_version: v1
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 20
+max_requests: 3
+clip_ids:
+  - 20230222_중앙선주황색실선위반_0000000012
+  - 20230222_터널내진로변경위반_0000000008

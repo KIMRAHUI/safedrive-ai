@@ -1,0 +1,503 @@
+{
+  "config": {
+    "experiment": "e1b_flash38_try2",
+    "model": "gemini-3.8-flash",
+    "split": "dev",
+    "fps": 5,
+    "media_resolution": "high",
+    "prompt_version": "v2",
+    "type_hint_file": "eval/datasets/video_v1_type_hints.json",
+    "confidence_threshold": 0.5,
+    "concurrency": 1,
+    "inter_request_delay": 13,
+    "max_requests": 2
+  },
+  "model_name": "gemini-3.8-flash",
+  "dataset_md5": "1a33ca41a192bdf65d7f4035acfbe476",
+  "type_hint_file": "eval/datasets/video_v1_type_hints.json",
+  "type_hint_md5": "3c5f88b0f8b2b6e5b7bdd1b3aaa422f6",
+  "is_partial": true,
+  "stop_reason": "Daily rate limit 429 hit",
+  "processed_clips": 7,
+  "total_target_clips": 56,
+  "total_api_calls": 1,
+  "actual_processing_order": [
+    "20230222_중앙선주황색실선위반_0000000012",
+    "20230222_중앙선주황색실선위반_0000000013",
+    "20230222_중앙선주황색실선위반_0000000014",
+    "20230222_중앙선주황색실선위반_0000000016",
+    "20230222_중앙선주황색실선위반_0000000018",
+    "20230222_중앙선주황색실선위반_0000000019",
+    "20230222_중앙선주황색이중실선위반_0000000013",
+    "20230222_중앙선주황색이중실선위반_0000000015"
+  ],
+  "aggregated_metrics": {
+    "total_clips": 7,
+    "valid_clips_count": 7,
+    "error_clips_count": 0,
+    "error_clip_ids": [],
+    "tp_count": 4,
+    "tn_count": 0,
+    "fn_count": 3,
+    "fp_count": 0,
+    "precision": 1.0,
+    "recall": 0.5714285714285714,
+    "f1": 0.7272727272727273,
+    "strict": {
+      "tp_count": 4,
+      "fn_count": 3,
+      "tn_count": 0,
+      "fp_count": 0,
+      "precision": 1.0,
+      "recall": 0.5714285714285714,
+      "f1": 0.7272727272727273
+    },
+    "iou_all_pos_avg": 0.27467709885742675,
+    "iou_tp_avg": 0.4806849230004968,
+    "iou_upper_bound_avg": 0.9287805286048847,
+    "start_error_mean": 0.35,
+    "end_error_mean": -3.2499999999999996,
+    "fpr_by_subtype": {
+      "same_scene": null,
+      "natural": null,
+      "other_category": null
+    },
+    "f1_by_road_type": {
+      "일반도로": 0.7272727272727273
+    },
+    "f1_by_subtype": {
+      "중앙선주황색실선위반": 0.8,
+      "중앙선주황색이중실선위반": 0.0
+    },
+    "total_requests": 0,
+    "total_retries": 0,
+    "total_http_requests": 1,
+    "status_code_counts": {
+      "429": 1
+    },
+    "deletion_failures_count": 0,
+    "prompt_tokens": 91859,
+    "candidates_tokens": 1258,
+    "total_tokens": 98242,
+    "latency_p50": 37.68697142601013,
+    "latency_p95": 151.85291392803188,
+    "total_cost": null
+  },
+  "clips": [
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000012",
+      "selected_type": "center_line",
+      "gt_type": "center_line",
+      "gt_start": 0.6,
+      "gt_end": 2.2,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 37.06978487968445,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 5957,
+      "candidates_tokens": 206,
+      "total_tokens": 7225,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:01.0",
+        "end_time": "00:01.6",
+        "confidence": 0.95,
+        "vehicle_box": [
+          408,
+          514,
+          601,
+          642
+        ],
+        "plate_boxes": [],
+        "lane_marking": "yellow_center",
+        "rationale": "황색 실선 중앙선이 그어진 도로에서 우측 차로를 주행하던 배달 오토바이가 좌회전하며 중앙선을 가로질러 반대편 차로로 진입합니다. 황색 중앙선을 침범하여 도로를 횡단하는 위반 행위입니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:01.0",
+          "end_time": "00:01.6",
+          "confidence": 0.95,
+          "vehicle_box": [
+            408,
+            514,
+            601,
+            642
+          ],
+          "plate_boxes": [],
+          "lane_marking": "yellow_center",
+          "rationale": "황색 실선 중앙선이 그어진 도로에서 우측 차로를 주행하던 배달 오토바이가 좌회전하며 중앙선을 가로질러 반대편 차로로 진입합니다. 황색 중앙선을 침범하여 도로를 횡단하는 위반 행위입니다."
+        }
+      ],
+      "box_iou": 0.9312759571952586,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.37500000000000006,
+      "start_error": 0.4,
+      "end_error": -0.6000000000000001,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.625
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000013",
+      "selected_type": "center_line",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 9.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 114.92608261108398,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 12557,
+      "candidates_tokens": 67,
+      "total_tokens": 13235,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "FN",
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000014",
+      "selected_type": "center_line",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 12.2,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 37.68697142601013,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 19157,
+      "candidates_tokens": 318,
+      "total_tokens": 20221,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:07.2",
+        "confidence": 0.95,
+        "vehicle_box": [
+          541,
+          294,
+          764,
+          513
+        ],
+        "plate_boxes": [
+          [
+            690,
+            460,
+            714,
+            498
+          ],
+          [
+            578,
+            477,
+            591,
+            509
+          ],
+          [
+            629,
+            568,
+            645,
+            577
+          ],
+          [
+            677,
+            345,
+            700,
+            380
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "반대편 차로에 위치하던 흰색 SUV 차량이 황색 중앙선을 침범하여 주행 방향 차로를 완전히 가로질러 우측으로 이동합니다. 중앙선 침범 금지 구역에서 불법으로 진로를 가로지르며 주행하여 중앙선 침범에 해당합니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:07.2",
+          "confidence": 0.95,
+          "vehicle_box": [
+            541,
+            294,
+            764,
+            513
+          ],
+          "plate_boxes": [
+            [
+              690,
+              460,
+              714,
+              498
+            ],
+            [
+              578,
+              477,
+              591,
+              509
+            ],
+            [
+              629,
+              568,
+              645,
+              577
+            ],
+            [
+              677,
+              345,
+              700,
+              380
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "반대편 차로에 위치하던 흰색 SUV 차량이 황색 중앙선을 침범하여 주행 방향 차로를 완전히 가로질러 우측으로 이동합니다. 중앙선 침범 금지 구역에서 불법으로 진로를 가로지르며 주행하여 중앙선 침범에 해당합니다."
+        }
+      ],
+      "box_iou": 0.9659359659914735,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.5901639344262296,
+      "start_error": 0.0,
+      "end_error": -4.999999999999999,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.9836065573770493
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000016",
+      "selected_type": "center_line",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 11.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 32.574352502822876,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 15197,
+      "candidates_tokens": 267,
+      "total_tokens": 15992,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:00.0",
+        "end_time": "00:07.2",
+        "confidence": 0.95,
+        "vehicle_box": [
+          507,
+          106,
+          760,
+          351
+        ],
+        "plate_boxes": [
+          [
+            615,
+            125,
+            651,
+            198
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "황색 실선 중앙선이 설치된 편도 1차로 도로에서 회색 승용차가 중앙선을 침범하여 반대 차로로 역주행 추월을 시도합니다. 이후 자차 전방으로 주행한 뒤 서서히 본 차로로 복귀하는 중앙선 침범 위반 행위가 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:00.0",
+          "end_time": "00:07.2",
+          "confidence": 0.95,
+          "vehicle_box": [
+            507,
+            106,
+            760,
+            351
+          ],
+          "plate_boxes": [
+            [
+              615,
+              125,
+              651,
+              198
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "황색 실선 중앙선이 설치된 편도 1차로 도로에서 회색 승용차가 중앙선을 침범하여 반대 차로로 역주행 추월을 시도합니다. 이후 자차 전방으로 주행한 뒤 서서히 본 차로로 복귀하는 중앙선 침범 위반 행위가 확인됩니다."
+        }
+      ],
+      "box_iou": 0.941142157930907,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.6545454545454545,
+      "start_error": 0.0,
+      "end_error": -3.8,
+      "pred_type": "center_line",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000018",
+      "selected_type": "center_line",
+      "gt_type": "center_line",
+      "gt_start": 0.0,
+      "gt_end": 9.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 33.859689712524414,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 12557,
+      "candidates_tokens": 64,
+      "total_tokens": 13274,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "FN",
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 1.0
+    },
+    {
+      "clip_id": "20230222_중앙선주황색실선위반_0000000019",
+      "selected_type": "center_line",
+      "gt_type": "center_line",
+      "gt_start": 0.4,
+      "gt_end": 7.0,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색실선위반",
+      "cached": true,
+      "latency": 167.67869877815247,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 9917,
+      "candidates_tokens": 259,
+      "total_tokens": 11171,
+      "primary": {
+        "violation_type": "center_line",
+        "start_time": "00:01.4",
+        "end_time": "00:03.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          575,
+          401,
+          768,
+          563
+        ],
+        "plate_boxes": [
+          [
+            714,
+            477,
+            737,
+            532
+          ]
+        ],
+        "lane_marking": "yellow_center",
+        "rationale": "전방의 은색 승용차가 우측에 정차/서행 중인 차량을 지나치기 위해 노면에 그어진 황색 실선 중앙선을 좌측 바퀴로 침범하여 반대 차로로 주행합니다. 중앙선을 침범하여 계속해서 진행하므로 중앙선 침범 위반에 해당합니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "center_line",
+          "start_time": "00:01.4",
+          "end_time": "00:03.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            575,
+            401,
+            768,
+            563
+          ],
+          "plate_boxes": [
+            [
+              714,
+              477,
+              737,
+              532
+            ]
+          ],
+          "lane_marking": "yellow_center",
+          "rationale": "전방의 은색 승용차가 우측에 정차/서행 중인 차량을 지나치기 위해 노면에 그어진 황색 실선 중앙선을 좌측 바퀴로 침범하여 반대 차로로 주행합니다. 중앙선을 침범하여 계속해서 진행하므로 중앙선 침범 위반에 해당합니다."
+        }
+      ],
+      "box_iou": 0.9449695707034722,
+      "decision_strict": "TP",
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.30303030303030304,
+      "start_error": 0.9999999999999999,
+      "end_error": -3.6,
+      "pred_type": "center_line",
+      "iou_upper_bound": 0.9428571428571428
+    },
+    {
+      "clip_id": "20230222_중앙선주황색이중실선위반_0000000013",
+      "selected_type": "center_line",
+      "gt_type": "center_line",
+      "gt_start": 3.0,
+      "gt_end": 6.8,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "중앙선주황색이중실선위반",
+      "cached": true,
+      "latency": 58.57679843902588,
+      "requests_used": 0,
+      "retries_used": 0,
+      "prompt_tokens": 16517,
+      "candidates_tokens": 77,
+      "total_tokens": 17124,
+      "primary": null,
+      "raw_detections": [],
+      "box_iou": null,
+      "decision_strict": "FN",
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.95
+    }
+  ]
+}

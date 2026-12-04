@@ -1,0 +1,12 @@
+# v4a 프롬프트 실험 (e4b_lite35_v2_high_hint_dev에서 prompt_version만 v4a로 변경)
+experiment: v4a_lite35_dev
+model: gemini-3.5-flash-lite
+split: dev
+fps: 5
+media_resolution: high
+prompt_version: v4a
+type_hint_file: eval/datasets/video_v1_type_hints.json
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 5
+max_requests: 90

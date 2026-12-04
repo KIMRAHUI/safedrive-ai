@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+backend/.venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.eslintcache
+
+# Environment & Secrets
+.env
+*.env.local
+*.pem
+
+# Data & Temp files
+data/raw/
+data/eval/
+data/law/raw/
+data/law/embeddings/
+*.mp4
+*.mov
+*.jpg
+*.png
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private study notes (interview prep, never commit)
+docs/interview_private/
+
+# Model weights and temporary experiment artifacts (added 2026-11-30)
+*.pt
+data/tmp/
+
+# Execution logs (may contain project/host identifiers)
+docs/agent/logs/
+backend/pytest_last_run*.log
+
+# README screenshots are intentionally tracked (exception to *.png / *.jpg above)
+!docs/assets/readme/
+!docs/assets/readme/*.png
+!docs/assets/readme/*.jpg
+
+# 추가 환경파일, 임시 테스트·패키징 산출물
+.env.*
+!.env.example
+.pytest_tmp/
+*.tgz
+
+# 로컬 작업 가이드, 디자인 시안, 테스트 에셋
+AGENTS.md
+design/
+test_assets/
+
+# 내부 작업·실험·학습 문서 제외
+docs/TASKS.md
+docs/NEXT_PLAN_*
+docs/SPEC.md
+docs/troubleshooting.md
+docs/decisions/
+docs/archive/
+docs/experiments/
+docs/learning/
+
+# 테스트 결과 문서는 일부 비교 보고서만 추적
+docs/test/*
+!docs/test/compare_gemini_vs_lora_48_20261021.md
+!docs/test/compare_gemini_vs_lora_v7_20261103.md
+
+# 대용량 모델 가중치·임베딩 캐시·에이전트 로그·임시/백업 파일 제외
+*.safetensors
+eval/rag_lab/cache/
+docs/agent/
+data/drafts/
+data/manual_test/
+data/law/chunks/*.prev.jsonl
+*.bak
+frontend/tests/visual/*.png
+
+# 실행 로그
+*.log

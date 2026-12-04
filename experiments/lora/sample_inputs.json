@@ -1,0 +1,5 @@
+[
+  {"violation_type": "진로변경 위반(실선 차로변경)", "occurred_at": "2026년 10월 12일(일) 오후 3시 20분", "location": "서울특별시 중구 세종대로 110 부근", "plate_number": "[차량번호]", "extra_note": "터널 안 실선 구간이었습니다."},
+  {"violation_type": "방향지시등 미점등", "occurred_at": "2026년 10월 14일(수) 오전 8시 5분", "location": "[장소]", "plate_number": "[차량번호]", "extra_note": "위반 의심 차량은 방향지시등을 켜지 않은 채 차로를 변경했습니다."},
+  {"violation_type": "그 밖의 위반", "occurred_at": "2026년 10월 15일(목) 오후 9시 40분", "location": "[장소]", "plate_number": "[차량번호]", "extra_note": "교차로에서 적색 신호에 그대로 직진했습니다."}
+]

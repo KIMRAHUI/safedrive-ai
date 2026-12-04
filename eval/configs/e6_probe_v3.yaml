@@ -1,0 +1,17 @@
+# E1c 프롬프트 v3: 차량 궤적 먼저 기록 후 판정 (Claude 작성, 2026-10-12)
+# E4b(3.5-flash-lite, v2, 힌트)와 같은 조건에서 prompt_version만 v3로 바꾼다.
+# 사전 확인 2클립(사람 눈으로 분명히 보이는데 v2가 놓친 클립). 비교 기준은 E4b 캐시(799e2e6b99e8)의 같은 클립.
+experiment: e6_probe_v3
+model: gemini-3.5-flash-lite
+split: dev
+fps: 5
+media_resolution: high
+prompt_version: v3
+type_hint_file: eval/datasets/video_v1_type_hints.json
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 5
+max_requests: 2
+clip_ids:
+  - "20230222_터널내진로변경위반_0000000014"
+  - "20230222_일반도로진로변경위반_0000000017"

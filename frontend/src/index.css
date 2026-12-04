@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Pretendard GOV';
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src: url('pretendard-gov/dist/web/variable/woff2/PretendardGOVVariable.woff2') format('woff2-variations');
+}
+
+html, body {
+  margin: 0;
+  font-family: 'Pretendard GOV', sans-serif;
+  color: #1e2124;
+  background-color: #f4f5f6;
+  line-height: normal;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, h5, h6, p, span, label, button, a, strong, div, li {
+  line-height: inherit;
+}
+
+a {
+  color: #0b50d0;
+}
+a:hover {
+  color: #083891;
+}
+
+.sd-chatlog {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.sd-chatlog::-webkit-scrollbar {
+  display: none;
+}
+
+.sd-hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.sd-hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+button:focus,
+button:focus-visible,
+a:focus,
+a:focus-visible,
+[role="button"]:focus,
+[role="button"]:focus-visible {
+  outline: none;
+}
+
+.sd-card {
+  border: 1px solid #e6e8ea;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 6px 20px rgba(15, 23, 42, 0.04);
+}
+
+.sd-step-card {
+  border: 1px solid #e6e8ea;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+.sd-step-card:hover {
+  transform: translateY(-2px);
+  border-color: #c8dafc;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.sd-btn-primary {
+  transition: background-color 150ms ease, box-shadow 150ms ease, transform 120ms ease;
+}
+.sd-btn-primary:hover:not(:disabled) {
+  background-color: #1a5ee0 !important;
+  box-shadow: 0 4px 12px rgba(11, 80, 208, 0.28) !important;
+}
+.sd-btn-primary:active:not(:disabled) {
+  transform: translateY(0.5px);
+}
+
+.sd-btn-secondary {
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+.sd-btn-secondary:hover:not(:disabled) {
+  background-color: #f8f9fa !important;
+  border-color: #aeb6be !important;
+}
+
+.sd-dropzone {
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+.sd-dropzone:hover {
+  background-color: #eef4ff !important;
+  border-color: #256ef4 !important;
+}
+
+.sd-chip {
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+.sd-chip:hover {
+  border-color: #93b4f8 !important;
+}
+
+.sd-scenes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .sd-scenes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sd-header-inner {
+    padding: 8px 16px !important;
+    gap: 4px 16px !important;
+  }
+
+  .sd-touch-target-mobile {
+    min-height: 44px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+
+  .sd-scenes-actions {
+    flex-direction: column-reverse !important;
+    align-items: stretch !important;
+  }
+
+  .sd-scenes-actions > button {
+    width: 100% !important;
+    justify-content: center !important;
+    margin-right: 0 !important;
+  }
+}
+

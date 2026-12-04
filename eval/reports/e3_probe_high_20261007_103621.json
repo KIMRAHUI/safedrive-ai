@@ -1,0 +1,175 @@
+{
+  "config": {
+    "experiment": "e3_probe_high",
+    "model": "gemini-3.5-flash-lite",
+    "split": "dev",
+    "fps": 5,
+    "media_resolution": "high",
+    "prompt_version": "v1",
+    "confidence_threshold": 0.5,
+    "concurrency": 1,
+    "inter_request_delay": 5,
+    "max_requests": 4,
+    "clip_ids": [
+      "20230222_일반도로진로변경위반_0000000013",
+      "20230222_터널내진로변경위반_0000000008"
+    ]
+  },
+  "model_name": "gemini-3.5-flash-lite",
+  "dataset_md5": "1a33ca41a192bdf65d7f4035acfbe476",
+  "is_partial": false,
+  "stop_reason": "",
+  "processed_clips": 2,
+  "total_target_clips": 2,
+  "total_api_calls": 2,
+  "actual_processing_order": [
+    "20230222_일반도로진로변경위반_0000000013",
+    "20230222_터널내진로변경위반_0000000008"
+  ],
+  "aggregated_metrics": {
+    "total_clips": 2,
+    "valid_clips_count": 2,
+    "error_clips_count": 0,
+    "error_clip_ids": [],
+    "tp_count": 1,
+    "tn_count": 0,
+    "fn_count": 1,
+    "fp_count": 0,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666,
+    "iou_all_pos_avg": 0.15384615384615383,
+    "iou_tp_avg": 0.30769230769230765,
+    "iou_upper_bound_avg": 0.8927927927927928,
+    "start_error_mean": 0.19999999999999996,
+    "end_error_mean": -1.6,
+    "fpr_by_subtype": {
+      "same_scene": null,
+      "natural": null,
+      "other_category": null
+    },
+    "f1_by_road_type": {
+      "일반도로": 0.0,
+      "터널": 1.0
+    },
+    "f1_by_subtype": {
+      "일반도로진로변경위반": 0.0,
+      "터널내진로변경위반": 1.0
+    },
+    "total_requests": 2,
+    "total_retries": 0,
+    "total_http_requests": 2,
+    "status_code_counts": {
+      "200": 2
+    },
+    "deletion_failures_count": 0,
+    "prompt_tokens": 20314,
+    "candidates_tokens": 360,
+    "total_tokens": 20674,
+    "latency_p50": 18.386067390441895,
+    "latency_p95": 18.625905799865723,
+    "total_cost": null
+  },
+  "clips": [
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000013",
+      "gt_type": "lane_change",
+      "gt_start": 3.6,
+      "gt_end": 10.8,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": false,
+      "latency": 18.652554512023926,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 16127,
+      "candidates_tokens": 69,
+      "total_tokens": 16196,
+      "primary": null,
+      "raw_detections": [],
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.918918918918919
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000008",
+      "gt_type": "lane_change",
+      "gt_start": 0.4,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": false,
+      "latency": 18.119580268859863,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 4187,
+      "candidates_tokens": 291,
+      "total_tokens": 4478,
+      "primary": {
+        "violation_type": "lane_change",
+        "start_time": "00:00.6",
+        "end_time": "00:01.4",
+        "confidence": 0.95,
+        "vehicle_box": [
+          237,
+          132,
+          408,
+          310
+        ],
+        "plate_boxes": [
+          [
+            362,
+            155,
+            392,
+            234
+          ]
+        ],
+        "lane_marking": "white_solid",
+        "rationale": "전방 검은색 세단 차량이 백색 실선(진로변경 제한선)을 가로질러 차로를 변경하였습니다. 00:00.6 시점에서 차선에 접촉하기 시작해 00:01.4 시점에 완전히 차선을 넘어 주행하는 모습이 확인됩니다."
+      },
+      "raw_detections": [
+        {
+          "violation_type": "lane_change",
+          "start_time": "00:00.6",
+          "end_time": "00:01.4",
+          "confidence": 0.95,
+          "vehicle_box": [
+            237,
+            132,
+            408,
+            310
+          ],
+          "plate_boxes": [
+            [
+              362,
+              155,
+              392,
+              234
+            ]
+          ],
+          "lane_marking": "white_solid",
+          "rationale": "전방 검은색 세단 차량이 백색 실선(진로변경 제한선)을 가로질러 차로를 변경하였습니다. 00:00.6 시점에서 차선에 접촉하기 시작해 00:01.4 시점에 완전히 차선을 넘어 주행하는 모습이 확인됩니다."
+        }
+      ],
+      "decision": "TP",
+      "is_tp": true,
+      "is_tn": false,
+      "is_fn": false,
+      "is_fp": false,
+      "iou": 0.30769230769230765,
+      "start_error": 0.19999999999999996,
+      "end_error": -1.6,
+      "pred_type": "lane_change",
+      "iou_upper_bound": 0.8666666666666667
+    }
+  ]
+}

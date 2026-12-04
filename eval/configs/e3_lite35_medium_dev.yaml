@@ -1,0 +1,11 @@
+# E3 해상도: e1_lite35_dev와 해상도만 다르다(low -> medium). dev 전체 56클립, 캐시 없음(새 요청 56개).
+experiment: e3_lite35_medium_dev
+model: gemini-3.5-flash-lite
+split: dev
+fps: 5
+media_resolution: medium
+prompt_version: v1
+confidence_threshold: 0.5
+concurrency: 1
+inter_request_delay: 5
+max_requests: 90

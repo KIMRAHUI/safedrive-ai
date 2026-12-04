@@ -1,0 +1,131 @@
+{
+  "config": {
+    "experiment": "e3_probe_high",
+    "model": "gemini-3.5-flash-lite",
+    "split": "dev",
+    "fps": 5,
+    "media_resolution": "high",
+    "prompt_version": "v1",
+    "confidence_threshold": 0.5,
+    "concurrency": 1,
+    "inter_request_delay": 5,
+    "max_requests": 4,
+    "clip_ids": [
+      "20230222_일반도로진로변경위반_0000000013",
+      "20230222_터널내진로변경위반_0000000008"
+    ]
+  },
+  "model_name": "gemini-3.5-flash-lite",
+  "dataset_md5": "1a33ca41a192bdf65d7f4035acfbe476",
+  "is_partial": false,
+  "stop_reason": "",
+  "processed_clips": 2,
+  "total_target_clips": 2,
+  "total_api_calls": 2,
+  "actual_processing_order": [
+    "20230222_일반도로진로변경위반_0000000013",
+    "20230222_터널내진로변경위반_0000000008"
+  ],
+  "aggregated_metrics": {
+    "total_clips": 2,
+    "valid_clips_count": 2,
+    "error_clips_count": 0,
+    "error_clip_ids": [],
+    "tp_count": 0,
+    "tn_count": 0,
+    "fn_count": 2,
+    "fp_count": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "iou_all_pos_avg": 0.0,
+    "iou_tp_avg": 0.0,
+    "iou_upper_bound_avg": 0.8927927927927928,
+    "start_error_mean": 0.0,
+    "end_error_mean": 0.0,
+    "fpr_by_subtype": {
+      "same_scene": null,
+      "natural": null,
+      "other_category": null
+    },
+    "f1_by_road_type": {
+      "일반도로": 0.0,
+      "터널": 0.0
+    },
+    "f1_by_subtype": {
+      "일반도로진로변경위반": 0.0,
+      "터널내진로변경위반": 0.0
+    },
+    "total_requests": 2,
+    "total_retries": 0,
+    "total_http_requests": 2,
+    "status_code_counts": {
+      "200": 2
+    },
+    "deletion_failures_count": 0,
+    "prompt_tokens": 5434,
+    "candidates_tokens": 135,
+    "total_tokens": 5569,
+    "latency_p50": 17.57775616645813,
+    "latency_p95": 17.58370895385742,
+    "total_cost": null
+  },
+  "clips": [
+    {
+      "clip_id": "20230222_일반도로진로변경위반_0000000013",
+      "gt_type": "lane_change",
+      "gt_start": 3.6,
+      "gt_end": 10.8,
+      "road_type": "일반도로",
+      "negative_kind": null,
+      "source_subtype": "일반도로진로변경위반",
+      "cached": false,
+      "latency": 17.584370374679565,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 4247,
+      "candidates_tokens": 80,
+      "total_tokens": 4327,
+      "primary": null,
+      "raw_detections": [],
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.918918918918919
+    },
+    {
+      "clip_id": "20230222_터널내진로변경위반_0000000008",
+      "gt_type": "lane_change",
+      "gt_start": 0.4,
+      "gt_end": 3.0,
+      "road_type": "터널",
+      "negative_kind": null,
+      "source_subtype": "터널내진로변경위반",
+      "cached": false,
+      "latency": 17.571141958236694,
+      "requests_used": 1,
+      "retries_used": 0,
+      "prompt_tokens": 1187,
+      "candidates_tokens": 55,
+      "total_tokens": 1242,
+      "primary": null,
+      "raw_detections": [],
+      "decision": "FN",
+      "is_tp": false,
+      "is_tn": false,
+      "is_fn": true,
+      "is_fp": false,
+      "iou": 0.0,
+      "start_error": null,
+      "end_error": null,
+      "pred_type": "none",
+      "iou_upper_bound": 0.8666666666666667
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+experiment: smoke
+fps: 5.0
+media_resolution: low
+prompt_version: v1
+split: dev
+confidence_threshold: 0.5
+concurrency: 1
+max_requests: 12
+inter_request_delay: 20
+enable_langfuse: false
+
+clip_ids:
+  - 20230222_일반도로진로변경위반_0000000013
+  - 20230222_터널내진로변경위반_0000000008
+  - 20230222_중앙선주황색실선위반_0000000012
+  - 20230222_중앙선주황색이중실선위반_0000000013
+  - 20230222_중앙선주황색이중실선위반_0000000013__neg
+  - 20230222_적색신호시좌회전_0000000003
